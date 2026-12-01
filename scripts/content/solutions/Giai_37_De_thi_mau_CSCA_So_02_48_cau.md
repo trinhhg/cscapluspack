@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải chi tiết (4 Lớp) — File 37 & 37B: Đề thi mẫu CSCA Số 02 (48 câu)
+# Đáp án & Hướng dẫn giải chi tiết — File 37 & 37B: Đề thi mẫu CSCA Số 02 (48 câu)
 
 > Dùng chung cho `37_[DE-EN]_De_thi_mau_CSCA_So_02_kem_giai.pdf` và `37_[ZH-VI]_De_thi_mau_CSCA_So_02_48_cau.pdf`. Đã chuyển ngữ 100% sang Tiếng Việt, gắn **mã Công thức Sổ tay 02** và **mẹo tính tay không máy tính**.
 
@@ -19,7 +19,7 @@
 
 ---
 
-## Hướng dẫn giải chi tiết 4 lớp (Câu 1 – Câu 48)
+## Hướng dẫn Hướng dẫn giải chi tiết (Câu 1 – Câu 48)
 
 ### Câu 1
 - **1. Đáp án đúng:** **C** ($\{1, 2\}$)

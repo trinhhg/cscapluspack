@@ -1,6 +1,6 @@
 # Sổ Tay Công Thức Giải Nhanh & Cẩm Nang Tính Tay CSCA (CT #1 – #136)
 
-> **Nguyên tắc sử dụng Sổ tay:** **KHÔNG học suông** một lượt cả 136 công thức ở Ngày 01! Mỗi chương bên dưới đều được gắn thẳng mã ngày học (`Ngày 02 → Ngày 14`). Học tới ngày nào, mở đúng **Mục 2.x** của ngày đó, đọc **Quy trình tính tay** ở Phần 3 rồi làm ngay bài tập áp dụng kèm lời giải 4 lớp.
+> **Nguyên tắc sử dụng Sổ tay:** **KHÔNG học suông** một lượt cả 136 công thức ở Ngày 01! Mỗi chương bên dưới đều được gắn thẳng mã ngày học (`Ngày 02 → Ngày 14`). Học tới ngày nào, mở đúng **Mục 2.x** của ngày đó, đọc **Quy trình tính tay** ở Phần 3 rồi làm ngay bài tập áp dụng kèm lời Hướng dẫn giải.
 
 ---
 

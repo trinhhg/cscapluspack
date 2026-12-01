@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải 4 lớp — File 34: XSTK, Giải tích & Số phức bổ sung (58 câu)
+# Đáp án & Hướng dẫn Hướng dẫn giải — File 34: XSTK, Giải tích & Số phức bổ sung (58 câu)
 
 > Dùng cho `34_[EN]_On_tap_tong_hop_CSCA_Phan_03.pdf` và bản song ngữ `34_[ZH-VI]_XSTK_Giai_tich_So_phuc_58_cau.pdf`. Gồm: Xác suất & Thống kê (20 câu), Giải tích (19 câu — gốc bỏ Q13), Số phức (19 câu — gốc bỏ Q3).
 

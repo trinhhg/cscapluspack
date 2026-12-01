@@ -1,5 +1,5 @@
 > **Bộ bài tập Song ngữ Trung–Việt: Lũy thừa, Logarit & Hàm số Mũ–Log (60 câu)**  
-> Khớp hoàn toàn với `11_[VI]`, `12_[VI]` và lời giải 4 lớp `Giai_11_12_Luy_thua_Logarit_60_cau.md`.
+> Khớp hoàn toàn với `11_[VI]`, `12_[VI]` và lời Hướng dẫn giải `Giai_11_12_Luy_thua_Logarit_60_cau.md`.
 
 ## 核心公式速查 (Công thức Lũy thừa & Logarit cốt lõi)
 - **指数运算 (Lũy thừa):** $a^m a^n = a^{m+n}$; $\frac{a^m}{a^n} = a^{m-n}$; $(a^m)^n = a^{mn}$; $a^{-n} = \frac{1}{a^n}$; $\sqrt[n]{a^m} = a^{\frac{m}{n}}\ (a>0)$.

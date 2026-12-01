@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải chi tiết (4 Lớp) — File 50: Đề thi thật CSCA 03/2026 (48 câu)
+# Đáp án & Hướng dẫn giải chi tiết — File 50: Đề thi thật CSCA 03/2026 (48 câu)
 
 > Dùng cho `50_[DE-THAT-ZH]_De_thi_that_CSCA_03_2026_Phan_01.pdf` (`2026 年 3 月 CSCA 数学`).
 > **Lưu ý kiểm toán bản PDF gốc:** Trang 11 của PDF gốc có bảng đáp án 48 câu (`1C, 2C, ...`), tuy nhiên có 3 lỗi dịch máy / in ấn cần chú ý ở **Câu 1**, **Câu 32** (`导线方程` là dịch máy sai của `准线方程` — đường chuẩn, và C thiếu dấu âm `y=-1`), và **Câu 34** (thiếu ký tự in công thức góc). Tất cả đã được giải thích minh bạch dưới đây.
@@ -27,7 +27,7 @@
 
 ---
 
-## Hướng dẫn giải chi tiết 4 lớp từng câu
+## Hướng dẫn Hướng dẫn giải chi tiết từng câu
 
 ### Câu 1
 - **1. Đáp án đúng:** **C** (theo bảng đáp án PDF) / **D** cũng đúng toán học *(⚠️ Đính chính đề gốc: Với $A=\{x \mid -2 < x \le 3\}$, cả $3 \in A$ và $2 \in A$ đều đúng; đề gốc có thể định in D là $2 \notin A$ hoặc $4 \in A$)*

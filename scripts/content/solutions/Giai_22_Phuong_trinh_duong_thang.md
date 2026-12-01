@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải chi tiết (4 Lớp) — File 22 & 22B: Phương trình Đường thẳng (Oxy & Oxyz)
+# Đáp án & Hướng dẫn giải chi tiết — File 22 & 22B: Phương trình Đường thẳng (Oxy & Oxyz)
 
 > Dùng chung cho `22_[ZH-VI]_Phuong_trinh_duong_thang_Core.pdf` (12 câu Oxy trọng tâm CSCA + 10 câu tinh tuyển Oxyz) và phần tương ứng trong `22_[VI]_Phuong_trinh_duong_thang.pdf`.
 
@@ -16,7 +16,7 @@
 
 ---
 
-## Phần A: Giải chi tiết 4 lớp — Đường thẳng $Oxy$ (12 Câu)
+## Phần A: Hướng dẫn giải chi tiết — Đường thẳng $Oxy$ (12 Câu)
 
 ### Câu 1
 - **1. Đáp án đúng:** **A** ($5$)
@@ -92,7 +92,7 @@
 
 ---
 
-## Phần B: Giải chi tiết 4 lớp — Đường thẳng $Oxyz$ (10 Câu Tinh Tuyển)
+## Phần B: Hướng dẫn giải chi tiết — Đường thẳng $Oxyz$ (10 Câu Tinh Tuyển)
 
 1. **Câu 1 (ĐA: C):** Đọc trực tiếp mẫu số của $\frac{x-1}{3}=\frac{y-3}{2}=\frac{z-3}{1} \implies \vec{u} = (3, 2, 1)$ (**Mục 2.5**).
 2. **Câu 2 (ĐA: A*):** Đường thẳng vuông góc mặt phẳng $(\alpha)$ nhận vectơ pháp tuyến của $(\alpha)$ làm VTCP. *(Lưu ý trong bản gốc File 22 là $(\alpha): x + 2z + 3 = 0 \implies \vec{n} = (1, 0, 2)$ — ĐA A; nếu là $2x+z+3=0$ thì $\vec{n}=(2,0,1)$)*.

@@ -191,8 +191,19 @@ pre { padding: 12px 14px; overflow-x: auto; border: 1px solid var(--border-subtl
 .doc-card th { background: var(--bg-surface-subtle); color: var(--text-primary); font-weight: 700; }
 .doc-card details { margin: 8px 0; padding: 6px 10px; border: 1px solid var(--border-subtle); border-radius: 8px; background: var(--bg-surface-subtle); }
 .doc-card summary { cursor: pointer; font-weight: 700; color: var(--accent-primary); }
-.katex-display { overflow-x: auto; overflow-y: hidden; padding: 6px 0; }
-.katex { font-size: 1.04em; }
+.katex-display { max-width: 100%; overflow-x: auto; overflow-y: hidden; padding: 6px 0; }
+.katex { font-size: 1.03em; white-space: nowrap; }
+.doc-card p, .doc-card li, .doc-card blockquote, .formula-item, .cbt-exp-box, .cbt-qcard, .cbt-opt {
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+.doc-card p, .doc-card li, .formula-item, .cbt-exp-box {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+}
+.doc-card ul li, .cbt-exp-box li { margin-bottom: 6px; line-height: 1.6; }
+.cbt-stem-line { margin-bottom: 4px; }
 
 @media print {
   body { background: #fff !important; color: #000 !important; }

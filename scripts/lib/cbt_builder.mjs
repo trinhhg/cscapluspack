@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { renderInlineText } from './render_html.mjs';
+import { renderInlineText, renderMathMarkdown } from './render_html.mjs';
 import { RETYPESET_SOURCES } from '../content/bilingual_pdfs/gen_retypeset_1.mjs';
 import { extractFormulaIdsFromText } from './handbook_index.mjs';
 
@@ -10,9 +10,44 @@ const ROOT = path.resolve(__dirname, '../..');
 const SRC_DIR = path.join(ROOT, 'scripts', 'content', 'bilingual_pdfs', 'sources');
 const SOL_DIR = path.join(ROOT, 'scripts', 'content', 'solutions');
 const CP_DIR = path.join(ROOT, 'scripts', 'content', 'checkpoints');
+const VOCAB_RAW = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', 'vocab_data.json'), 'utf8'));
+// Sort longest Chinese term first so multi-character terms match before substrings
+const VOCAB_LOOKUP = [...VOCAB_RAW]
+  .filter((v) => v && v.zh && /[\u4e00-\u9fff]/.test(v.zh))
+  .sort((a, b) => b.zh.length - a.zh.length);
+
+function extractVocabHints(rawText) {
+  if (!rawText || !/[\u4e00-\u9fff]/.test(rawText)) return [];
+  const hits = [];
+  const seen = new Set();
+  for (const v of VOCAB_LOOKUP) {
+    if (seen.has(v.zh)) continue;
+    // Skip very common 1-char structural words unless distinct
+    if (v.zh.length === 1 && !/^[和差积商圆球根集线角面]$/.test(v.zh)) continue;
+    if (rawText.includes(v.zh)) {
+      seen.add(v.zh);
+      hits.push({ zh: v.zh, py: v.pinyin || '', vi: v.vi || '' });
+      if (hits.length >= 10) break;
+    }
+  }
+  return hits;
+}
+
+function makeSlug(raw) {
+  return String(raw || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/đ/g, 'd')
+    .replace(/Đ/g, 'D')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 64);
+}
 
 // Maps file num -> compiled markdown question source filename or retypeset key
 const NUM_TO_MD_SOURCE = {
+  '03B': { type: 'file', file: '03B_ZH_VI_Tap_hop_Ly_thuyet_va_24_cau.md', timeMin: 40 },
   '04': { type: 'retypeset', key: '04', timeMin: 40 },
   '06': { type: 'retypeset', key: '06', timeMin: 50 },
   '08': { type: 'retypeset', key: '08', timeMin: 50 },
@@ -33,10 +68,21 @@ const NUM_TO_MD_SOURCE = {
   '34B': { type: 'file', file: '34_ZH_VI_XSTK_Giai_tich_So_phuc_58_cau.md', timeMin: 60 },
   '35B': { type: 'file', file: '35_ZH_VI_De_thi_mau_CSCA_So_01_48_cau.md', timeMin: 60 },
   '37B': { type: 'file', file: '37_ZH_VI_De_thi_mau_CSCA_So_02_48_cau.md', timeMin: 60 },
+  '39_PART4': { type: 'part4_47', file: '47_ZH_Tuyen_tap_De_thi_thu_Tong_hop.md', timeMin: 60 },
   '41B': { type: 'file', file: '41_ZH_VI_De_thi_thu_CSCA_So_03_47_cau.md', timeMin: 60 },
   '42B': { type: 'file', file: '42_ZH_VI_Bo_03_De_Mock_CSCA_144_cau.md', timeMin: 180 },
+  '46B': { type: 'file', file: '46_ZH_VI_De_thi_thu_CSCA_So_03_48_cau.md', timeMin: 60 },
   '47': { type: 'file', file: '47_ZH_Tuyen_tap_De_thi_thu_Tong_hop.md', timeMin: 180 },
   '49': { type: 'file', file: '49_Dec2025_Real_Exam_va_Syllabus.md', timeMin: 60 },
+  '50B': { type: 'file', file: '50_ZH_VI_De_thi_that_03_2026_48_cau.md', timeMin: 60 },
+  '45_01': { type: 'file', file: '45_01_ZH_VI_Bo_08_De_So_01.md', timeMin: 60 },
+  '45_02': { type: 'file', file: '45_02_ZH_VI_Bo_08_De_So_02.md', timeMin: 60 },
+  '45_03': { type: 'file', file: '45_03_ZH_VI_Bo_08_De_So_03.md', timeMin: 60 },
+  '45_04': { type: 'file', file: '45_04_ZH_VI_Bo_08_De_So_04.md', timeMin: 60 },
+  '45_05': { type: 'file', file: '45_05_ZH_VI_Bo_08_De_So_05.md', timeMin: 60 },
+  '45_06': { type: 'file', file: '45_06_ZH_VI_Bo_08_De_So_06.md', timeMin: 60 },
+  '45_07': { type: 'file', file: '45_07_ZH_VI_Bo_08_De_So_07.md', timeMin: 60 },
+  '45_08': { type: 'file', file: '45_08_ZH_VI_Bo_08_De_So_08.md', timeMin: 60 },
 };
 
 // Extract A/B/C/D options from a question block safely
@@ -56,7 +102,7 @@ function extractOptions(blockText) {
     const iD = iC >= 0 ? findOptStart(cleaned, letters[3], iC + 2) : -1;
     if (iB < 0 || iC < 0 || iD < 0) return null;
 
-    const trimOpt = (s) => s.replace(/^\*?\*?[A-Da-d]\.\*?\*?\s*/, '').trim();
+    const trimOpt = (s) => s.replace(/^\*?\*?[A-Da-d]\.\*?\*?\s*/, '').replace(/\s*\*\*$/, '').trim();
     const stemPart = cleaned.slice(0, iA).replace(/^\s*\*\*\s*$/, '').trim();
     const optA = trimOpt(cleaned.slice(iA, iB));
     const optB = trimOpt(cleaned.slice(iB, iC));
@@ -90,13 +136,18 @@ function parseQuestionsFromMarkdown(mdText, options = {}) {
     // Ignore non-question items (e.g., theory numbered lists in 04/08/30 before exercises start)
     const parsedOpts = extractOptions(rawBody);
     const stemMd = parsedOpts ? parsedOpts.stemMd : rawBody;
+    const stemLines = stemMd.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+    const stemHtml = stemLines.length <= 1
+      ? renderInlineText(stemLines[0] || '')
+      : stemLines.map((l) => `<div class="cbt-stem-line">${renderInlineText(l)}</div>`).join('');
     items.push({
       seq: items.length + 1,
       qNum: cur.qNum,
       section: cur.section,
       type: parsedOpts ? 'mcq' : 'essay',
-      stemHtml: renderInlineText(stemMd.replace(/\s*\n\s*/g, '<br>')),
+      stemHtml,
       options: parsedOpts ? parsedOpts.options : [],
+      vocabHints: extractVocabHints(rawBody),
     });
     cur = null;
   };
@@ -194,7 +245,7 @@ function parseSolutionData(solFile) {
       qNum: cur.qNum,
       ans,
       formulaIds,
-      html: renderInlineText(body.replace(/\s*\n\s*/g, '<br>')),
+      html: renderMathMarkdown(body),
     });
     cur = null;
   };
@@ -276,7 +327,10 @@ function buildCheckpointSet(cpFile, dayNum) {
 
 // Trim preamble theory items when a source begins with numbered theory rules before questions
 function filterExerciseItems(num, items) {
-  const dropTheory = (it) => !/TÓM TẮT|核心概念|核心知识|Lý thuyết cốt lõi|单调性核心|核心词汇|公式速览|Ghi nhớ|Chú ý tính tay/i.test(it.section);
+  const dropTheory = (it) => !/TÓM TẮT|核心概念|核心知识|核心理论|Lý thuyết cốt lõi|单调性核心|核心词汇|公式速览|Ghi nhớ|Chú ý tính tay|Phần I:/i.test(it.section);
+  if (num === '03B') {
+    return items.filter(dropTheory);
+  }
   if (num === '04') {
     return items.filter((it) => !/一、核心概念/.test(it.section));
   }
@@ -289,8 +343,66 @@ function filterExerciseItems(num, items) {
   return items;
 }
 
+const SIBLING_SOURCE_MAP = {
+  '03': '03B',
+  '05': '06',
+  '07': '08',
+  '09': '09B',
+  '10': '10B',
+  '11': '11B',
+  '12': '11B',
+  '13': '13B',
+  '15': '15B',
+  '16': '16B',
+  '21': '21B',
+  '22': '22B',
+  '23': '25',
+  '24': '25',
+  '26': '26B',
+  '27': '26B',
+  '28': '29',
+  '30': '30B',
+  '31': '31B',
+  '32': '32B',
+  '33': '32B',
+  '34': '34B',
+  '35': '35B',
+  '36': '35B',
+  '37': '37B',
+  '38': '49',
+  '39': '39_PART4',
+  '40': '49',
+  '41': '41B',
+  '42': '42B',
+  '43': '49',
+  '44': '39_PART4',
+  '46': '46B',
+  '50': '50B',
+  '51': '49',
+};
+
+function loadSourceMarkdown(srcSpec) {
+  if (srcSpec.type === 'retypeset') return RETYPESET_SOURCES[srcSpec.key];
+  const raw = fs.readFileSync(path.join(SRC_DIR, srcSpec.file), 'utf8');
+  if (srcSpec.type === 'part4_47') {
+    const idx = raw.indexOf('# 第四部分');
+    return idx >= 0 ? raw.slice(idx) : raw;
+  }
+  return raw;
+}
+
 export function buildCbtBank(daysData, allRecords) {
   const cbtSets = {};
+  const usedSlugs = new Set();
+  const assignSlug = (base) => {
+    let s = makeSlug(base) || 'bai-thi';
+    if (!usedSlugs.has(s)) { usedSlugs.add(s); return s; }
+    let i = 2;
+    while (usedSlugs.has(`${s}-${i}`)) i++;
+    usedSlugs.add(`${s}-${i}`);
+    return `${s}-${i}`;
+  };
+
   const solutionCache = new Map();
   const getSol = (sf) => {
     if (!sf) return { quickAnswers: [], detailed: [] };
@@ -298,110 +410,68 @@ export function buildCbtBank(daysData, allRecords) {
     return solutionCache.get(sf);
   };
 
-  // Build Checkpoints
+  // Build Checkpoints (zero OMR)
   for (const d of daysData) {
     if (d.checkpointFile) {
       const cpSet = buildCheckpointSet(d.checkpointFile, d.day);
+      cpSet.slug = assignSlug(`checkpoint-ngay-${String(d.day).padStart(2, '0')}`);
       cbtSets[cpSet.id] = cpSet;
     }
   }
 
-  // Build File CBT / OMR Sets
+  // Build Digital File CBT Sets (zero OMR fallback!)
   for (const rec of allRecords) {
-    // Only exercise/exam/solution-linked files get CBT mode (skip pure vocabulary/handbook/index guides)
     if (!rec.solutionFile) continue;
     const sol = getSol(rec.solutionFile);
-
-    // Pair EN files with their compiled bilingual/clean sibling when identical exercise set
-    const pairedSourceKey =
-      NUM_TO_MD_SOURCE[rec.num] ? rec.num
-      : (rec.num === '05' ? '06'
-      : rec.num === '09' ? '09B'
-      : rec.num === '10' ? '10B'
-      : rec.num === '13' ? '13B'
-      : rec.num === '24' ? '25'
-      : rec.num === '28' ? '29'
-      : rec.num === '35' ? '35B'
-      : rec.num === '37' ? '37B'
-      : rec.num === '41' ? '41B'
-      : null);
-
+    const pairedSourceKey = NUM_TO_MD_SOURCE[rec.num] ? rec.num : (SIBLING_SOURCE_MAP[rec.num] || null);
     const srcSpec = pairedSourceKey ? NUM_TO_MD_SOURCE[pairedSourceKey] : null;
-    if (srcSpec) {
-      const mdRaw = srcSpec.type === 'retypeset'
-        ? RETYPESET_SOURCES[srcSpec.key]
-        : fs.readFileSync(path.join(SRC_DIR, srcSpec.file), 'utf8');
-      const parsed = filterExerciseItems(pairedSourceKey, parseQuestionsFromMarkdown(mdRaw));
-      if (parsed.length > 0) {
-        // Align sequentially with detailed / quickAnswers when counts closely match; fallback by qNum
-        const useSeqQuick = sol.quickAnswers.length >= Math.floor(parsed.length * 0.7);
-        const useSeqDet = sol.detailed.length >= Math.floor(parsed.length * 0.7);
-        const detByQNum = new Map(sol.detailed.map((d) => [d.qNum, d]));
-        const qaByQNum = new Map(sol.quickAnswers.map((a) => [a.qNum, a.ans]));
-
-        const questions = parsed.map((q, idx) => {
-          const det = useSeqDet ? sol.detailed[idx] : detByQNum.get(q.qNum);
-          const qa = useSeqQuick ? (sol.quickAnswers[idx] && sol.quickAnswers[idx].ans) : qaByQNum.get(q.qNum);
-          const answer = (det && det.ans) || qa || '';
-          return {
-            ...q,
-            seq: idx + 1,
-            answer,
-            explainHtml: det ? det.html : '',
-            formulaIds: det ? det.formulaIds : [],
-          };
-        });
-
-        cbtSets[`FILE_${rec.num}`] = {
-          id: `FILE_${rec.num}`,
-          fileNum: rec.num,
-          day: rec.day,
-          mode: 'full',
-          title: rec.cleanName,
-          solHtmlRel: rec.solHtmlRel,
-          pdfUrl: rec.relFromRoot,
-          timeMin: srcSpec.timeMin || 45,
-          questions,
-        };
-        continue;
-      }
+    if (!srcSpec) {
+      throw new Error(`No extracted digital CBT source mapped for file #${rec.num} (${rec.cleanName})! OMR mode is disabled.`);
     }
 
-    // Fallback OMR Split-screen PDF + Answer Sheet for raw image/external PDFs (e.g. 38, 39, 43, 46, 50, 51, 42...)
-    if (sol.quickAnswers.length > 0 || sol.detailed.length > 0) {
-      const count = Math.max(sol.quickAnswers.length, sol.detailed.length);
-      const uniqueDet = new Set(sol.detailed.map((d) => d.qNum)).size === sol.detailed.length;
-      const detByQ = uniqueDet ? new Map(sol.detailed.map((d) => [d.qNum, d])) : null;
-      const questions = [];
-      for (let idx = 0; idx < count; idx++) {
-        const qa = sol.quickAnswers[idx];
-        const qNum = (qa && qa.qNum) || (sol.detailed[idx] && sol.detailed[idx].qNum) || (idx + 1);
-        const det = detByQ ? detByQ.get(qNum) : sol.detailed[idx];
-        const ans = (qa && qa.ans) || (det && det.ans) || '';
-        questions.push({
-          seq: idx + 1,
-          qNum,
-          section: 'Phiếu tô đáp án PDF',
-          type: ans ? 'mcq' : 'essay',
-          stemHtml: `<strong>Câu ${qNum}</strong> <em>(Xem đề gốc trên khung PDF bên trái)</em>`,
-          options: ['A', 'B', 'C', 'D'].map((k) => ({ key: k, html: k })),
-          answer: ans,
-          explainHtml: det ? det.html : '',
-          formulaIds: det ? det.formulaIds : [],
-        });
+    const mdRaw = loadSourceMarkdown(srcSpec);
+    const parsed = filterExerciseItems(pairedSourceKey, parseQuestionsFromMarkdown(mdRaw));
+    if (parsed.length === 0) {
+      throw new Error(`Parsed 0 CBT questions for file #${rec.num} from source ${pairedSourceKey}`);
+    }
+
+    const useSeqQuick = sol.quickAnswers.length >= Math.floor(parsed.length * 0.7);
+    const useSeqDet = sol.detailed.length >= Math.floor(parsed.length * 0.7);
+    const detByQNum = new Map(sol.detailed.map((d) => [d.qNum, d]));
+    const qaByQNum = new Map(sol.quickAnswers.map((a) => [a.qNum, a.ans]));
+
+    const questions = parsed.map((q, idx) => {
+      const det = useSeqDet ? sol.detailed[idx] : detByQNum.get(q.qNum);
+      const qa = useSeqQuick ? (sol.quickAnswers[idx] && sol.quickAnswers[idx].ans) : qaByQNum.get(q.qNum);
+      const answer = (det && det.ans) || qa || '';
+      const solHints = det ? extractVocabHints(det.html.replace(/<[^>]+>/g, ' ')) : [];
+      const mergedHints = [...(q.vocabHints || [])];
+      for (const h of solHints) {
+        if (!mergedHints.some((m) => m.zh === h.zh) && mergedHints.length < 10) mergedHints.push(h);
       }
-      cbtSets[`FILE_${rec.num}`] = {
-        id: `FILE_${rec.num}`,
-        fileNum: rec.num,
-        day: rec.day,
-        mode: 'omr',
-        title: rec.cleanName,
-        solHtmlRel: rec.solHtmlRel,
-        pdfUrl: rec.isExternalOnWeb ? rec.externalUrl : rec.relFromRoot,
-        timeMin: count >= 45 ? 60 : 40,
-        questions,
+      return {
+        ...q,
+        seq: idx + 1,
+        answer,
+        explainHtml: det ? det.html : '',
+        formulaIds: det ? det.formulaIds : [],
+        vocabHints: mergedHints,
       };
-    }
+    });
+
+    const slugBase = `de-${rec.num}-${rec.cleanName.replace(/\.pdf$/i, '')}`;
+    cbtSets[`FILE_${rec.num}`] = {
+      id: `FILE_${rec.num}`,
+      fileNum: rec.num,
+      day: rec.day,
+      mode: 'full',
+      slug: assignSlug(slugBase),
+      title: rec.cleanName,
+      solHtmlRel: rec.solHtmlRel,
+      pdfUrl: rec.isExternalOnWeb ? rec.externalUrl : rec.relFromRoot,
+      timeMin: srcSpec.timeMin || 45,
+      questions,
+    };
   }
 
   return cbtSets;

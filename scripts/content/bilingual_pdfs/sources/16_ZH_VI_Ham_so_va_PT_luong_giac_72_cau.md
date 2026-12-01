@@ -1,6 +1,6 @@
 # 三角恒等变换与三角方程（72题）· Hàm số & Phương trình lượng giác (Song ngữ ZH – VI)
 
-> **Tài liệu song ngữ Trung – Việt** biên soạn đầy đủ từ `16_[VI]_Ham_so_va_Phuong_trinh_luong_giac.pdf` (72 câu gồm 4 phần). Công thức sạch KaTeX giúp luyện đọc thuật ngữ lượng giác chuẩn đề CSCA Tiếng Trung. Tra giải 4 lớp chi tiết tại `Giai_16_Ham_so_va_PT_luong_giac.md`.
+> **Tài liệu song ngữ Trung – Việt** biên soạn đầy đủ từ `16_[VI]_Ham_so_va_Phuong_trinh_luong_giac.pdf` (72 câu gồm 4 phần). Công thức sạch KaTeX giúp luyện đọc thuật ngữ lượng giác chuẩn đề CSCA Tiếng Trung. Tra Hướng dẫn giải chi tiết tại `Giai_16_Ham_so_va_PT_luong_giac.md`.
 
 ---
 

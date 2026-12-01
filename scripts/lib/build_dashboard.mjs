@@ -19,7 +19,7 @@ export function buildDashboardHtml(payload, escapeHtml) {
 })();
 </script>
 <style>
-  .wrap { max-width: 1400px; margin: 0 auto; padding: 14px 18px 68px; }
+  .wrap { width: 100%; max-width: none; margin: 0 auto; padding: 14px 20px 68px; }
   .top-utility {
     position: sticky; top: 8px; z-index: 45;
     background: var(--bg-surface); border: 1px solid var(--border-subtle);
@@ -66,33 +66,39 @@ export function buildDashboardHtml(payload, escapeHtml) {
   input.search:focus, select.select:focus { border-color: var(--accent-primary); }
 
   /* Workspace 2-Column Tree Layout */
-  .ws-grid { display: grid; grid-template-columns: 310px minmax(0, 1fr); gap: 16px; align-items: start; }
+  .ws-grid { display: grid; grid-template-columns: minmax(300px, 340px) minmax(0, 1fr); gap: 18px; align-items: start; }
   .ws-sidebar {
-    position: sticky; top: 68px; max-height: calc(100vh - 84px); overflow-y: auto;
+    position: sticky; top: 68px; max-height: calc(100vh - 84px); overflow-y: auto; overflow-x: hidden;
     background: var(--bg-surface); border: 1px solid var(--border-subtle);
     border-radius: var(--card-radius); padding: 12px; box-shadow: var(--card-shadow);
   }
   .ws-side-hdr { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-bottom: 8px; margin-bottom: 8px; border-bottom: 1px solid var(--border-subtle); font-weight: 700; font-size: 0.88rem; color: var(--accent-fg); }
-  .tree-phase { margin-bottom: 8px; }
+  .tree-phase { margin-bottom: 8px; min-width: 0; }
   .tree-phase-btn {
     width: 100%; text-align: left; border: none; background: var(--accent-soft); color: var(--accent-fg);
     padding: 7px 10px; border-radius: 9px; font-weight: 700; font-size: 0.8rem; cursor: pointer;
     display: flex; align-items: center; gap: 6px;
   }
-  .tree-days { padding-left: 8px; margin-top: 4px; border-left: 2px solid var(--border-subtle); display: grid; gap: 3px; }
+  .tree-days { padding-left: 8px; margin-top: 4px; border-left: 2px solid var(--border-subtle); display: grid; gap: 3px; min-width: 0; }
+  .tree-days > div { min-width: 0; }
   .tree-day-btn {
-    width: 100%; text-align: left; border: 1px solid transparent; background: transparent; color: var(--text-secondary);
+    width: 100%; min-width: 0; text-align: left; border: 1px solid transparent; background: transparent; color: var(--text-secondary);
     padding: 6px 8px; border-radius: 8px; font-size: 0.8rem; cursor: pointer;
-    display: flex; align-items: center; justify-content: space-between; gap: 6px;
+    display: flex; align-items: flex-start; gap: 6px;
+  }
+  .tree-day-title {
+    min-width: 0; flex: 1; white-space: normal; line-height: 1.32;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
   }
   .tree-day-btn:hover { background: var(--bg-surface-hover); color: var(--text-primary); }
   .tree-day-btn.selected { background: var(--accent-soft); border-color: var(--accent-primary); color: var(--accent-fg); font-weight: 700; }
   .tree-day-btn.done .tree-dot { background: var(--accent-primary); color: #fff; border-color: var(--accent-primary); }
-  .tree-dot { width: 16px; height: 16px; border-radius: 999px; border: 1.5px solid var(--border-strong); display: inline-flex; align-items: center; justify-content: center; font-size: 0.68rem; flex-shrink: 0; }
-  .tree-steps { padding-left: 16px; margin: 3px 0 6px; border-left: 1.5px dashed var(--border-strong); display: grid; gap: 2px; }
+  .tree-dot { width: 17px; height: 17px; margin-top: 1px; border-radius: 999px; border: 1.5px solid var(--border-strong); display: inline-flex; align-items: center; justify-content: center; font-size: 0.68rem; flex-shrink: 0; }
+  .tree-steps { padding-left: 14px; margin: 3px 0 6px; border-left: 1.5px dashed var(--border-strong); display: grid; gap: 2px; min-width: 0; }
   .tree-step-link {
+    width: 100%; border: none; background: transparent; text-align: left; cursor: pointer;
     display: flex; align-items: center; gap: 6px; text-decoration: none; font-size: 0.76rem;
-    color: var(--text-muted); padding: 4px 8px; border-radius: 6px;
+    color: var(--text-muted); padding: 4px 8px; border-radius: 6px; font-family: inherit;
   }
   .tree-step-link:hover { background: var(--bg-surface-subtle); color: var(--accent-primary); }
   .mob-tree-btn { display: none; }
@@ -163,7 +169,7 @@ export function buildDashboardHtml(payload, escapeHtml) {
   .cp-banner { padding: 12px 14px; border-radius: 10px; background: var(--status-warn-bg); color: var(--status-warn-fg); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; font-size: 0.86rem; }
   .day-footer-nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding-top: 12px; margin-top: 12px; border-top: 1px solid var(--border-subtle); }
 
-  .table-card { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--card-radius); padding: 16px 18px; margin-bottom: 14px; box-shadow: var(--card-shadow); }
+  .table-card { background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--card-radius); padding: 16px 18px; margin-bottom: 14px; box-shadow: var(--card-shadow); min-width: 0; max-width: 100%; overflow-x: hidden; }
   .sym-table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 0.84rem; }
   .sym-table th, .sym-table td { border: 1px solid var(--border-subtle); padding: 7px 9px; text-align: left; vertical-align: middle; }
   .sym-table th { background: var(--bg-surface-subtle); color: var(--text-primary); font-weight: 700; }
@@ -174,7 +180,7 @@ export function buildDashboardHtml(payload, escapeHtml) {
   .v-stat { font-weight: 700; font-size: 0.79rem; padding: 3px 7px; border-radius: 6px; display: inline-block; white-space: nowrap; }
   .v-stat.ok { background: var(--status-ok-bg); color: var(--status-ok-fg); }
   .v-stat.bad { background: var(--status-bad-bg); color: var(--status-bad-fg); }
-  .reveal-btn { border: 1px solid var(--border-strong); background: var(--accent-soft); color: var(--accent-primary); padding: 4px 9px; border-radius: 7px; cursor: pointer; font-weight: 600; font-size: 0.79rem; display: inline-flex; align-items: center; gap: 4px; }
+  .reveal-btn { border: 1px solid var(--border-strong); background: var(--accent-soft); color: var(--accent-primary); padding: 4px 9px; border-radius: 7px; cursor: pointer; font-weight: 600; font-size: 0.79rem; display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; flex-shrink: 0; }
   .reveal-text { font-weight: 600; color: var(--accent-primary); font-size: 0.86rem; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; }
   .star-btn { border: none; background: transparent; cursor: pointer; padding: 2px 4px; color: #f59e0b; display: inline-flex; align-items: center; }
   .hanzi-hidden { filter: blur(6px); user-select: none; }
@@ -198,55 +204,32 @@ export function buildDashboardHtml(payload, escapeHtml) {
   .fc-hint { font-size: 0.78rem; color: var(--text-muted); }
   .fc-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 
-  /* CBT Exam & OMR Modal */
+  /* Document Reader Modal + Mobile-Safe Mistake Cards */
   .modal-backdrop { position: fixed; inset: 0; background: rgba(6, 24, 18, 0.76); z-index: 90; display: none; align-items: center; justify-content: center; padding: 12px; }
   .modal-backdrop.open { display: flex; }
-  .modal-dialog { width: min(1240px, 100%); height: min(92vh, 960px); background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 16px; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,0.45); }
+  .modal-dialog { width: min(1380px, 100%); height: min(92vh, 960px); background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 16px; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,0.45); }
   .modal-header { padding: 10px 14px; border-bottom: 1px solid var(--border-subtle); display: flex; align-items: center; justify-content: space-between; gap: 10px; background: var(--bg-surface-subtle); }
   .modal-title { font-weight: 700; font-size: 0.94rem; color: var(--text-primary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .modal-frame { flex: 1; width: 100%; border: none; background: #fff; }
 
-  .cbt-body { flex: 1; overflow: hidden; display: grid; grid-template-columns: 260px minmax(0, 1fr); }
-  .cbt-body.omr-mode { grid-template-columns: 1.15fr 0.85fr; }
-  .cbt-nav-pane { border-right: 1px solid var(--border-subtle); background: var(--bg-surface-subtle); padding: 12px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; }
-  .cbt-qgrid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; }
-  .cbt-qpill { border: 1px solid var(--border-subtle); background: var(--bg-surface); color: var(--text-primary); border-radius: 7px; padding: 6px 0; font-size: 0.78rem; font-weight: 700; cursor: pointer; position: relative; }
-  .cbt-qpill.ans { background: var(--accent-soft); border-color: var(--accent-primary); color: var(--accent-fg); }
-  .cbt-qpill.ok { background: var(--status-ok-bg); border-color: var(--accent-primary); color: var(--status-ok-fg); }
-  .cbt-qpill.bad { background: var(--status-bad-bg); border-color: var(--p-rose-600); color: var(--status-bad-fg); }
-  .cbt-qpill.flagged::after { content: ''; position: absolute; top: 2px; right: 2px; width: 6px; height: 6px; border-radius: 99px; background: #f59e0b; }
-
-  .cbt-main-pane { padding: 16px 20px; overflow-y: auto; display: grid; gap: 12px; align-content: start; }
-  .cbt-qcard { padding: 14px 16px; border: 1px solid var(--border-subtle); border-radius: 12px; background: var(--bg-surface-subtle); }
+  .cbt-qcard { padding: 14px 16px; border: 1px solid var(--border-subtle); border-radius: 12px; background: var(--bg-surface-subtle); min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
   .cbt-qcard.is-bad { border-color: var(--p-rose-600); }
-  .cbt-qcard.is-ok { border-color: var(--accent-primary); }
-  .cbt-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 7px; margin-top: 10px; }
-  .cbt-opt { text-align: left; border: 1px solid var(--border-subtle); background: var(--bg-surface); color: var(--text-primary); padding: 8px 11px; border-radius: 9px; cursor: pointer; font-size: 0.86rem; display: flex; align-items: baseline; gap: 7px; }
-  .cbt-opt:hover { border-color: var(--accent-primary); }
-  .cbt-opt.picked { background: var(--accent-soft); border-color: var(--accent-primary); font-weight: 700; }
-  .cbt-opt.right-key { background: var(--status-ok-bg); border-color: var(--accent-primary); color: var(--status-ok-fg); font-weight: 700; }
-  .cbt-opt.wrong-key { background: var(--status-bad-bg); border-color: var(--p-rose-600); color: var(--status-bad-fg); }
-  .cbt-exp-box { margin-top: 10px; padding: 10px 12px; border-radius: 9px; background: var(--bg-surface); border-left: 3px solid var(--accent-primary); font-size: 0.84rem; color: var(--text-secondary); }
-  .omr-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 10px; border-bottom: 1px solid var(--border-subtle); }
-  .omr-btns { display: flex; gap: 5px; }
-  .omr-b { width: 34px; height: 30px; border-radius: 7px; border: 1px solid var(--border-strong); background: var(--bg-surface); color: var(--text-primary); font-weight: 700; cursor: pointer; }
-  .omr-b.picked { background: var(--accent-primary); color: #fff; border-color: var(--accent-primary); }
-  .omr-b.right-key { background: var(--status-ok-bg); color: var(--status-ok-fg); border-color: var(--accent-primary); }
-  .omr-b.wrong-key { background: var(--status-bad-bg); color: var(--status-bad-fg); border-color: var(--p-rose-600); }
+  .cbt-exp-box { margin-top: 10px; padding: 10px 12px; border-radius: 9px; background: var(--bg-surface); border-left: 3px solid var(--accent-primary); font-size: 0.84rem; color: var(--text-secondary); max-width: 100%; overflow-x: auto; overflow-wrap: anywhere; }
+  .score-kpi-pill { display: inline-flex; align-items: center; gap: 6px; padding: 4px 11px; border-radius: 999px; font-size: 0.8rem; font-weight: 700; border: 1px solid var(--kpi-border); background: var(--kpi-bg); color: var(--accent-fg); }
+  .score-kpi-pill.ok { background: var(--status-ok-bg); color: var(--status-ok-fg); }
 
   @media (max-width: 980px) {
     .ws-grid { grid-template-columns: 1fr; }
     .mob-tree-btn { display: inline-flex; }
     .ws-sidebar { display: none; position: static; max-height: 60vh; }
     .ws-sidebar.mob-open { display: block; margin-bottom: 8px; }
-    .cbt-body, .cbt-body.omr-mode { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
-    .cbt-nav-pane { max-height: 170px; border-right: none; border-bottom: 1px solid var(--border-subtle); }
   }
   @media (max-width: 780px) {
     .wrap { padding: 10px 10px 56px; }
     .top-utility { position: static; }
     .hero { padding: 15px; }
     .hero h1 { font-size: 1.2rem; }
+    .table-card, .cbt-qcard { padding: 12px 11px; }
     input.search { width: 100%; min-width: 0; }
     .modal-backdrop { padding: 0; }
     .modal-dialog { width: 100%; height: 100vh; border-radius: 0; }
@@ -289,8 +272,8 @@ export function buildDashboardHtml(payload, escapeHtml) {
     </div>
     <div class="stats">
       <div class="stat"><div class="num" id="stat-files">${payload.stats.totalFiles} tài liệu</div><div class="lbl">${payload.stats.totalMB} MB • Chế độ 3 ngôn ngữ / Việt–Trung</div></div>
-      <div class="stat"><div class="num">${payload.stats.cbtCount} Đề CBT trên máy</div><div class="lbl">Tự chấm trắc nghiệm + OMR PDF gốc</div></div>
-      <div class="stat"><div class="num">${payload.stats.solCount} Giải 4 Lớp</div><div class="lbl">Kèm công thức KaTeX trích nguyên văn</div></div>
+      <div class="stat"><div class="num">${payload.stats.cbtCount} Phòng thi CBT</div><div class="lbl">100% Trắc nghiệm &amp; Tự luận số hóa (Mở tab mới)</div></div>
+      <div class="stat"><div class="num">${payload.stats.solCount} Hướng dẫn giải</div><div class="lbl">Kèm công thức KaTeX trích nguyên văn</div></div>
       <div class="stat"><div class="num">${payload.stats.vocabCount} Từ + 50 Mẫu câu</div><div class="lbl">Gõ bảng Excel + Flashcard theo ngày</div></div>
     </div>
   </div>
@@ -298,6 +281,7 @@ export function buildDashboardHtml(payload, escapeHtml) {
   <div class="progress-box">
     <strong id="prog-text">Tiến độ: 0 / 21 ngày (0%)</strong>
     <div class="progress-track"><div class="progress-fill" id="prog-fill"></div></div>
+    <span class="score-kpi-pill" id="score-kpi-badge">CBT 75+ KPI: 0 đề</span>
     <button class="btn" type="button" onclick="resetProgress()" style="padding:5px 10px;font-size:0.8rem;">Đặt lại tiến độ</button>
   </div>
 
@@ -338,26 +322,6 @@ export function buildDashboardHtml(payload, escapeHtml) {
   </div>
 </div>
 
-<!-- CBT Simulator / OMR Modal -->
-<div class="modal-backdrop" id="cbt-backdrop" onclick="if(event.target===this) closeCbt()">
-  <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="cbt-title">
-    <div class="modal-header">
-      <div style="display:flex;align-items:center;gap:10px;min-width:0;">
-        <span class="badge step" id="cbt-mode-badge">CBT</span>
-        <span class="modal-title" id="cbt-title">Thi trên máy</span>
-      </div>
-      <div class="utility-group">
-        <span class="timer-pill" style="padding:3px 9px;">${ICONS.clock(14)} <strong id="cbt-clock" class="timer-clock" style="min-width:48px;">00:00</strong></span>
-        <a class="link-pill" id="cbt-pdf-link" href="#" target="_blank" style="display:none;">${ICONS.filePdf(14)} Mở PDF</a>
-        <a class="link-pill sol" id="cbt-sol-link" href="#" target="_blank" style="display:none;">${ICONS.solution(14)} Giải 4 lớp</a>
-        <button class="btn primary" id="cbt-submit-btn" type="button" onclick="submitCbt()" style="padding:5px 11px;">${ICONS.check(14)} Nộp bài &amp; Chấm</button>
-        <button class="btn" type="button" onclick="closeCbt()" style="padding:5px 10px;">${ICONS.close(14)} Đóng</button>
-      </div>
-    </div>
-    <div id="cbt-content" class="cbt-body"></div>
-  </div>
-</div>
-
 <script src="./assets/cbt_data.js"></script>
 <script>
 const DATA = ${JSON.stringify(payload)};
@@ -368,6 +332,7 @@ const STORAGE_THEME = 'csca_theme_v1';
 const STORAGE_STARS = 'csca_starred_vocab_v1';
 const STORAGE_FC = 'csca_fc_mastered_v1';
 const STORAGE_MISTAKES = 'csca_mistakes_v1';
+const STORAGE_SCORES = 'csca_scores_v1';
 const STORAGE_SEL_DAY = 'csca_selected_day_v1';
 
 let currentView = 'days';
@@ -395,22 +360,70 @@ let fcFlipped = false;
 let fcReverse = false;
 let fcShuffledIndices = null;
 
-// Persisted User State
+// Persisted User State + Clean Query/Slug Route Init (?ngay=...&view=...)
 let routeMode = 'all';
 try { routeMode = localStorage.getItem(STORAGE_ROUTE) || 'all'; } catch {}
 try { const sd = Number(localStorage.getItem(STORAGE_SEL_DAY)); if (sd >= 1 && sd <= 21) selectedDay = sd; } catch {}
+try {
+  const sp = new URLSearchParams(window.location.search);
+  const vParam = sp.get('view');
+  if (vParam && ['days', 'vocab', 'patterns', 'mistakes', 'topics', 'langs'].includes(vParam)) currentView = vParam;
+  const ngayParam = sp.get('ngay') || '';
+  const pathMatch = (window.location.pathname || '').match(/ngay-0*(\d+)/i);
+  const ngayNumMatch = ngayParam.match(/ngay[_-]?0*(\d+)/i);
+  const urlDay = ngayParam ? (Number(ngayParam) || (ngayNumMatch && Number(ngayNumMatch[1]))) : (pathMatch && Number(pathMatch[1]));
+  if (urlDay >= 1 && urlDay <= 21) selectedDay = urlDay;
+  else if (ngayParam) {
+    const hitDay = DATA.days.find(d => d.folder.toLowerCase() === ngayParam.toLowerCase());
+    if (hitDay) selectedDay = hitDay.day;
+  }
+} catch {}
 let starredSet = new Set();
 try { starredSet = new Set(JSON.parse(localStorage.getItem(STORAGE_STARS) || '[]')); } catch {}
 let fcMastered = new Set();
 try { fcMastered = new Set(JSON.parse(localStorage.getItem(STORAGE_FC) || '[]')); } catch {}
 let mistakeBank = {};
 try { mistakeBank = JSON.parse(localStorage.getItem(STORAGE_MISTAKES) || '{}'); } catch {}
+let scoreBank = {};
+try { scoreBank = JSON.parse(localStorage.getItem(STORAGE_SCORES) || '{}'); } catch {}
+
+function syncUrlState() {
+  try {
+    if (window.location.protocol === 'file:') return;
+    const dObj = DATA.days.find(x => x.day === selectedDay);
+    const sp = new URLSearchParams();
+    if (currentView !== 'days') sp.set('view', currentView);
+    if (dObj && currentView === 'days') sp.set('ngay', dObj.folder);
+    const qStr = sp.toString();
+    const nextUrl = qStr ? ('?' + qStr) : window.location.pathname;
+    window.history.replaceState(null, '', nextUrl);
+  } catch {}
+}
+
+function loadUserBanks() {
+  try { mistakeBank = JSON.parse(localStorage.getItem(STORAGE_MISTAKES) || '{}'); } catch {}
+  try { scoreBank = JSON.parse(localStorage.getItem(STORAGE_SCORES) || '{}'); } catch {}
+}
 
 function saveMistakes() { try { localStorage.setItem(STORAGE_MISTAKES, JSON.stringify(mistakeBank)); } catch {} }
 function updateMistakeBadge() {
   const cnt = Object.keys(mistakeBank).length;
   const btn = document.getElementById('tab-mistakes-btn');
   if (btn) btn.innerHTML = ICO.repeat + ' Sổ Lỗi Sai (' + cnt + ')';
+}
+function updateScoreKpiBadge() {
+  const el = document.getElementById('score-kpi-badge');
+  if (!el) return;
+  const rows = Object.values(scoreBank || {});
+  if (!rows.length) {
+    el.className = 'score-kpi-pill';
+    el.textContent = 'CBT 75+ KPI: Chưa có bài thi';
+    return;
+  }
+  const avg = Math.round(rows.reduce((s, r) => s + (r.bestScore100 || r.score100 || 0), 0) / rows.length);
+  const passCnt = rows.filter(r => (r.bestScore100 || r.score100 || 0) >= 75).length;
+  el.className = 'score-kpi-pill' + (avg >= 75 ? ' ok' : '');
+  el.textContent = \`CBT: \${rows.length} đề · TB \${avg}/100 (\${passCnt} đạt ≥75+)\`;
 }
 
 function getTheme() { return document.documentElement.getAttribute('data-theme') || 'light'; }
@@ -500,6 +513,7 @@ function selectDay(day, anchorId) {
     currentView = 'days';
     document.querySelectorAll('[data-view]').forEach(b => b.classList.toggle('active', b.dataset.view === 'days'));
   }
+  syncUrlState();
   render();
   if (anchorId) {
     setTimeout(() => {
@@ -551,14 +565,13 @@ function getCbtMeta(id) {
   return meta[id] || null;
 }
 
-function loadCbtSet(id, cb) {
-  window.CSCA_CBT_DATA = window.CSCA_CBT_DATA || {};
-  if (window.CSCA_CBT_DATA[id]) { cb(window.CSCA_CBT_DATA[id]); return; }
-  const s = document.createElement('script');
-  s.src = './assets/cbt/' + encodeURIComponent(id) + '.js';
-  s.onload = () => { if (window.CSCA_CBT_DATA[id]) cb(window.CSCA_CBT_DATA[id]); };
-  s.onerror = () => alert('Không tải được bộ đề ' + id);
-  document.head.appendChild(s);
+function cbtUrl(cbt) {
+  if (!cbt || !cbt.slug) return '#';
+  return DATA.isWebTarget ? ('./thi-cbt/' + encodeURIComponent(cbt.slug) + '/') : ('./thi-cbt/' + encodeURIComponent(cbt.slug) + '/index.html');
+}
+
+function mistakeCbtUrl() {
+  return DATA.isWebTarget ? './thi-cbt/so-loi-sai/' : './thi-cbt/so-loi-sai/index.html';
 }
 
 function fileRowHtml(f, stepPrefix = '', showDay = false) {
@@ -566,8 +579,9 @@ function fileRowHtml(f, stepPrefix = '', showDay = false) {
   const solHref = f.solHtmlRel ? encodeURI(f.solHtmlRel) : '';
   const cbtId = 'FILE_' + f.num;
   const cbt = getCbtMeta(cbtId);
-  const openLabel = f.isExternalOnWeb ? (ICO.download + ' Tải Release (44.8 MB)') : (ICO.filePdf + ' Mở PDF');
-  const cbtLabel = cbt ? (cbt.mode === 'omr' ? 'Tô OMR + PDF' : \`Làm trên máy (\${cbt.count} câu)\`) : '';
+  const sc = scoreBank[cbtId];
+  const openLabel = f.isExternalOnWeb ? (ICO.download + ' Tải ngoài (PDF)') : (ICO.filePdf + ' Mở PDF');
+  const cbtLabel = cbt ? \`Làm trên máy (\${cbt.count} câu)\` : '';
   return \`
     <div class="file-row">
       <div class="file-row-top">
@@ -575,12 +589,13 @@ function fileRowHtml(f, stepPrefix = '', showDay = false) {
           \${stepPrefix ? \`<span class="badge step">\${stepPrefix}</span>\` : ''}
           <span class="badge \${f.lang}">\${langFlagHtml(f.lang)} #\${f.num} · \${f.langLabel}</span>
           \${f.extra ? '<span class="badge extra">Mở rộng</span>' : ''}
+          \${sc ? \`<span class="badge \${sc.bestScore100 >= 75 ? 'VI' : 'ZH'}">\${sc.bestScore100}/100\${sc.bestScore100 >= 75 ? ' KPI' : ''}</span>\` : ''}
           <a class="file-name" href="\${href}" target="_blank" rel="noopener">\${f.cleanName}</a>
           <span class="file-meta">\${f.pages ? f.pages + ' tr · ' : ''}\${f.sizeHuman}\${showDay ? ' · Ngày ' + String(f.day).padStart(2,'0') : ''}</span>
         </div>
         <div class="file-actions">
-          \${cbt ? \`<button class="link-pill cbt" type="button" onclick="openCbt('\${cbtId}')">\${ICO.play} \${cbtLabel}</button>\` : ''}
-          \${solHref ? \`<a class="link-pill sol" href="\${solHref}" onclick="return openModal(this.href, 'Lời giải 4 lớp — \${f.cleanName.replace(/'/g,'')}')">\${ICO.solution} Giải 4 lớp</a>\` : ''}
+          \${cbt ? \`<a class="link-pill cbt" href="\${cbtUrl(cbt)}" target="_blank" rel="noopener">\${ICO.play} \${cbtLabel} \${ICO.external}</a>\` : ''}
+          \${solHref ? \`<a class="link-pill sol" href="\${solHref}" onclick="return openModal(this.href, 'Hướng dẫn giải — \${f.cleanName.replace(/'/g,'')}')">\${ICO.solution} Hướng dẫn giải</a>\` : ''}
           <a class="link-pill primary" href="\${href}" target="_blank" rel="noopener">\${openLabel}</a>
         </div>
       </div>
@@ -655,18 +670,18 @@ function renderDaysWorkspace() {
             const shortTitle = d.title.replace(/^Bài \\d+:\\s*/, '');
             return \`
               <div>
-                <button class="tree-day-btn \${isSel ? 'selected' : ''} \${isDone ? 'done' : ''}" type="button" onclick="selectDay(\${d.day})">
-                  <span style="display:flex;align-items:center;gap:6px;min-width:0;">
+                <button class="tree-day-btn \${isSel ? 'selected' : ''} \${isDone ? 'done' : ''}" type="button" onclick="selectDay(\${d.day})" title="Ngày \${String(d.day).padStart(2,'0')} · \${shortTitle.replace(/"/g,'&quot;')}">
+                  <span style="display:flex;align-items:flex-start;gap:6px;min-width:0;width:100%;">
                     <span class="tree-dot">\${isDone ? ICO.check : d.day}</span>
-                    <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"><strong>N\${String(d.day).padStart(2,'0')}</strong> · \${shortTitle}</span>
+                    <span class="tree-day-title"><strong>N\${String(d.day).padStart(2,'0')}</strong> · \${shortTitle}</span>
                   </span>
                 </button>
                 \${isSel ? \`
                   <div class="tree-steps">
-                    <a class="tree-step-link" href="#step-1" onclick="selectDay(\${d.day},'step-1');return false;">1. Từ vựng &amp; Công thức</a>
-                    <a class="tree-step-link" href="#step-2" onclick="selectDay(\${d.day},'step-2');return false;">2. Lý thuyết trọng tâm</a>
-                    <a class="tree-step-link" href="#step-3" onclick="selectDay(\${d.day},'step-3');return false;">3. Thực hành &amp; Thi CBT</a>
-                    <a class="tree-step-link" href="#step-4" onclick="selectDay(\${d.day},'step-4');return false;">4. Checkpoint &amp; Chốt ngày</a>
+                    <button class="tree-step-link" type="button" onclick="selectDay(\${d.day},'step-1')">1. Từ vựng &amp; Công thức</button>
+                    <button class="tree-step-link" type="button" onclick="selectDay(\${d.day},'step-2')">2. Lý thuyết trọng tâm</button>
+                    <button class="tree-step-link" type="button" onclick="selectDay(\${d.day},'step-3')">3. Thực hành &amp; Thi CBT</button>
+                    <button class="tree-step-link" type="button" onclick="selectDay(\${d.day},'step-4')">4. Checkpoint &amp; Chốt ngày</button>
                   </div>\` : ''}
               </div>\`;
           }).join('')}
@@ -707,10 +722,10 @@ function renderDaysWorkspace() {
           <div><strong>Ngưỡng Đạt (KPI):</strong> \${d.kpiHtml.passScore} &middot; <strong>Phân bổ:</strong> \${d.kpiHtml.timeBudget}</div>
         </div>
         <div class="seq-nav">
-          <a class="seq-pill" href="#step-1">1. Từ vựng (\${dayVocabItems.length}) &amp; Công thức (\${(d.formulas||[]).length})</a>
-          <a class="seq-pill" href="#step-2">2. Lý thuyết &amp; Tài liệu (\${theoryFiles.length})</a>
-          <a class="seq-pill" href="#step-3">3. Bài tập tuần tự (\${coreDrills.length + extraDrills.length})</a>
-          <a class="seq-pill" href="#step-4">4. Checkpoint &amp; Tổng kết</a>
+          <button class="seq-pill" type="button" onclick="selectDay(\${d.day},'step-1')" style="cursor:pointer;">1. Từ vựng (\${dayVocabItems.length}) &amp; Công thức (\${(d.formulas||[]).length})</button>
+          <button class="seq-pill" type="button" onclick="selectDay(\${d.day},'step-2')" style="cursor:pointer;">2. Lý thuyết &amp; Tài liệu (\${theoryFiles.length})</button>
+          <button class="seq-pill" type="button" onclick="selectDay(\${d.day},'step-3')" style="cursor:pointer;">3. Bài tập tuần tự (\${coreDrills.length + extraDrills.length})</button>
+          <button class="seq-pill" type="button" onclick="selectDay(\${d.day},'step-4')" style="cursor:pointer;">4. Checkpoint &amp; Tổng kết</button>
         </div>
       </div>
 
@@ -827,7 +842,7 @@ function renderDaysWorkspace() {
           <div class="cp-banner">
             <div><strong>\${d.checkpointLabel}</strong></div>
             <div class="file-actions">
-              \${cpCbt ? \`<button class="link-pill cbt" type="button" onclick="openCbt('\${cpCbt.id}')">\${ICO.play} Thi Checkpoint trên máy (\${cpCbt.count} câu)</button>\` : ''}
+              \${cpCbt ? \`<a class="link-pill cbt" href="\${cbtUrl(cpCbt)}" target="_blank" rel="noopener">\${ICO.play} Thi Checkpoint trên máy (\${cpCbt.count} câu) \${ICO.external}</a>\` : ''}
               <a class="link-pill primary" href="\${cpHref}" onclick="return openModal(this.href, '\${d.checkpointLabel.replace(/'/g,'')}')">\${ICO.book} Xem bản in Đề &amp; ĐA</a>
             </div>
           </div>\` : '<p class="file-meta" style="margin:0;">Hôm nay không có bài Checkpoint riêng. Hãy rà soát lại các câu làm sai trong Sổ Lỗi Sai trước khi tích hoàn thành.</p>'}
@@ -1132,39 +1147,49 @@ function renderPatterns() {
     </div>\`;
 }
 
-// Mistake Notebook
+// Mistake Notebook & CBT Score History
 function removeMistake(mKey) { delete mistakeBank[mKey]; saveMistakes(); updateMistakeBadge(); render(); }
 function clearAllMistakes() { mistakeBank = {}; saveMistakes(); updateMistakeBadge(); render(); }
-function retryMistakesCbt() {
-  const entries = Object.values(mistakeBank);
-  if (entries.length === 0) return;
-  const setObj = {
-    id: 'MISTAKES_RETRY',
-    day: 0,
-    mode: 'full',
-    title: 'Ôn tập lại ' + entries.length + ' câu trong Sổ Lỗi Sai',
-    timeMin: Math.max(10, entries.length * 2),
-    questions: entries.map((m, idx) => ({
-      seq: idx + 1,
-      qNum: m.qNum,
-      section: m.setTitle,
-      type: (m.options && m.options.length === 4) ? 'mcq' : 'essay',
-      stemHtml: m.stemHtml,
-      options: m.options || [],
-      answer: m.answer || '',
-      explainHtml: m.explainHtml || '',
-      formulaIds: m.formulaIds || []
-    }))
-  };
-  startCbtSession(setObj);
+function clearAllScores() { scoreBank = {}; try { localStorage.removeItem(STORAGE_SCORES); } catch {} updateScoreKpiBadge(); render(); }
+
+function renderScoreSummaryCard() {
+  const rows = Object.values(scoreBank || {});
+  if (!rows.length) return '';
+  const avg = Math.round(rows.reduce((s, r) => s + (r.bestScore100 || r.score100 || 0), 0) / rows.length);
+  return \`
+    <div class="table-card">
+      <div class="vocab-controls">
+        <div>
+          <h3 style="margin:0;">Lịch sử điểm CBT &amp; Tiến độ KPI 75+ (\${rows.length} bài thi — TB \${avg}/100)</h3>
+          <span class="file-meta">Tự động lưu điểm cao nhất mỗi khi bạn nộp bài trên phòng thi CBT toàn màn hình.</span>
+        </div>
+        <button class="btn" type="button" onclick="clearAllScores()">Xóa lịch sử điểm</button>
+      </div>
+      <div style="overflow-x:auto;">
+        <table class="sym-table">
+          <thead><tr><th>Bài thi</th><th>Ngày</th><th>Số câu đúng</th><th>Điểm quy đổi /100</th><th>Trạng thái 75+</th></tr></thead>
+          <tbody>
+            \${rows.sort((a,b) => (a.day||99) - (b.day||99)).map(r => \`
+              <tr>
+                <td><strong>\${r.title || r.id}</strong></td>
+                <td>\${r.day ? 'Ngày ' + String(r.day).padStart(2,'0') : '-'}</td>
+                <td>\${r.correct}/\${r.total}</td>
+                <td><strong style="color:var(--accent-primary);">\${r.bestScore100}/100</strong></td>
+                <td><span class="badge \${r.bestScore100 >= 75 ? 'VI' : 'ZH'}">\${r.bestScore100 >= 75 ? 'Đạt 75+ ✓' : 'Cần ôn thêm'}</span></td>
+              </tr>\`).join('')}
+          </tbody>
+        </table>
+      </div>
+    </div>\`;
 }
 
 function renderMistakes() {
   const items = Object.entries(mistakeBank);
+  const scoreCard = renderScoreSummaryCard();
   if (items.length === 0) {
-    return '<div class="empty">Sổ Lỗi Sai đang trống. Khi bạn làm bài CBT trên máy hoặc Checkpoint mà chọn sai / cắm cờ, câu hỏi sẽ tự lưu về đây kèm lời giải 4 lớp để ôn lại.</div>';
+    return scoreCard + '<div class="empty">Sổ Lỗi Sai đang trống. Khi bạn làm bài CBT trên máy hoặc Checkpoint mà chọn sai / cắm cờ, câu hỏi sẽ tự lưu về đây kèm Hướng dẫn giải để ôn lại.</div>';
   }
-  return \`
+  return scoreCard + \`
     <div class="table-card">
       <div class="vocab-controls">
         <div>
@@ -1172,231 +1197,34 @@ function renderMistakes() {
           <span class="file-meta">Tự động gom khi bạn làm sai hoặc cắm cờ trong các bài thi CBT.</span>
         </div>
         <div class="utility-group">
-          <button class="btn primary" type="button" onclick="retryMistakesCbt()">\${ICO.play} Làm lại \${items.length} câu này (Mini-CBT)</button>
+          <a class="btn primary" href="\${mistakeCbtUrl()}" target="_blank" rel="noopener" style="text-decoration:none;">\${ICO.play} Làm lại \${items.length} câu này (CBT Tab mới) \${ICO.external}</a>
           <button class="btn" type="button" onclick="clearAllMistakes()">Xóa toàn bộ sổ lỗi</button>
         </div>
       </div>
-      <div style="display:grid;gap:10px;">
+      <div style="display:grid;gap:10px;min-width:0;">
         \${items.map(([k, m]) => \`
           <div class="cbt-qcard is-bad">
-            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:6px;">
-              <div class="badges">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:6px;min-width:0;">
+              <div class="badges" style="min-width:0;max-width:100%;">
                 <span class="badge step">Ngày \${String(m.day || 0).padStart(2,'0')}</span>
-                <span class="badge">\${m.setTitle} · Câu \${m.qNum}</span>
+                <span class="badge" style="white-space:normal;overflow-wrap:anywhere;">\${m.setTitle} · Câu \${m.qNum}</span>
                 \${m.userAns ? \`<span class="badge ZH">Bạn chọn: \${m.userAns}</span>\` : ''}
                 \${m.answer ? \`<span class="badge VI">Đáp án đúng: \${m.answer}</span>\` : ''}
               </div>
               <button class="link-pill" type="button" onclick="removeMistake('\${k.replace(/'/g,"\\'")}')">\${ICO.check} Đã hiểu · Gỡ câu này</button>
             </div>
-            <div>\${m.stemHtml}</div>
+            <div style="overflow-x:auto;max-width:100%;">\${m.stemHtml}</div>
             \${m.explainHtml ? \`<div class="cbt-exp-box">\${m.explainHtml}</div>\` : ''}
           </div>\`).join('')}
       </div>
     </div>\`;
 }
 
-// CBT Exam Arena
-let cbtState = null;
-function openCbt(cbtId) {
-  loadCbtSet(cbtId, (setObj) => startCbtSession(setObj));
-}
-function startCbtSession(setObj) {
-  stopCbtTimer();
-  cbtState = {
-    set: setObj,
-    answers: {},
-    flagged: new Set(),
-    selfGrade: {}, // seq -> true | false for essay
-    submitted: false,
-    onlyWrong: false,
-    secLeft: (setObj.timeMin || 45) * 60,
-    timerId: null
-  };
-  document.getElementById('cbt-mode-badge').textContent = setObj.mode === 'omr' ? 'OMR + PDF' : 'CBT TRỰC TIẾP';
-  document.getElementById('cbt-title').textContent = setObj.title;
-  const pdfBtn = document.getElementById('cbt-pdf-link');
-  const solBtn = document.getElementById('cbt-sol-link');
-  if (setObj.pdfUrl) { pdfBtn.href = encodeURI(setObj.pdfUrl); pdfBtn.style.display = 'inline-flex'; } else pdfBtn.style.display = 'none';
-  if (setObj.solHtmlRel) { solBtn.href = encodeURI(setObj.solHtmlRel); solBtn.style.display = 'inline-flex'; } else solBtn.style.display = 'none';
-  document.getElementById('cbt-submit-btn').style.display = 'inline-flex';
-  cbtState.timerId = setInterval(() => {
-    if (!cbtState) return;
-    if (cbtState.secLeft > 0) cbtState.secLeft--;
-    else stopCbtTimer();
-    const el = document.getElementById('cbt-clock');
-    if (el) el.textContent = formatClock(cbtState.secLeft);
-  }, 1000);
-  const el = document.getElementById('cbt-clock');
-  if (el) el.textContent = formatClock(cbtState.secLeft);
-  document.getElementById('cbt-backdrop').classList.add('open');
-  renderCbt();
-}
-function stopCbtTimer() { if (cbtState && cbtState.timerId) { clearInterval(cbtState.timerId); cbtState.timerId = null; } }
-function closeCbt() { stopCbtTimer(); cbtState = null; document.getElementById('cbt-backdrop').classList.remove('open'); }
-function pickCbtAns(seq, key) { if (!cbtState || cbtState.submitted) return; cbtState.answers[seq] = key; renderCbt(); }
-function toggleCbtFlag(seq) { if (!cbtState) return; if (cbtState.flagged.has(seq)) cbtState.flagged.delete(seq); else cbtState.flagged.add(seq); renderCbt(); }
-function setEssayGrade(seq, ok) { if (!cbtState) return; cbtState.selfGrade[seq] = ok; if (!ok) { const q = cbtState.set.questions.find(x => x.seq === seq); if (q) logMistake(q, 'Tự luận sai'); } renderCbt(); }
-
-function logMistake(q, userAns) {
-  if (!cbtState) return;
-  const k = cbtState.set.id + '_' + q.seq;
-  mistakeBank[k] = {
-    day: cbtState.set.day || 0,
-    setTitle: cbtState.set.title,
-    qNum: q.qNum,
-    stemHtml: q.stemHtml,
-    options: q.options || [],
-    answer: q.answer || '',
-    userAns: userAns || '',
-    explainHtml: q.explainHtml || '',
-    formulaIds: q.formulaIds || []
-  };
-}
-
-function submitCbt() {
-  if (!cbtState) return;
-  stopCbtTimer();
-  cbtState.submitted = true;
-  document.getElementById('cbt-submit-btn').style.display = 'none';
-  for (const q of cbtState.set.questions) {
-    if (q.type === 'mcq' && q.answer) {
-      const picked = cbtState.answers[q.seq];
-      if (!picked || picked !== q.answer) {
-        logMistake(q, picked || 'Chưa chọn');
-      }
-    } else if (cbtState.flagged.has(q.seq)) {
-      logMistake(q, 'Cắm cờ xem lại');
-    }
-  }
-  saveMistakes();
-  updateMistakeBadge();
-  renderCbt();
-}
-
-function renderCbt() {
-  if (!cbtState) return;
-  const body = document.getElementById('cbt-content');
-  const qs = cbtState.set.questions;
-  const isOmr = cbtState.set.mode === 'omr';
-  body.className = 'cbt-body' + (isOmr ? ' omr-mode' : '');
-
-  const mcqGradable = qs.filter(q => q.type === 'mcq' && q.answer);
-  const mcqRight = mcqGradable.filter(q => cbtState.answers[q.seq] === q.answer).length;
-  const pct = mcqGradable.length ? Math.round((mcqRight / mcqGradable.length) * 100) : 0;
-
-  if (isOmr) {
-    const pdfHref = cbtState.set.pdfUrl ? encodeURI(cbtState.set.pdfUrl) : '';
-    const leftPane = pdfHref && !pdfHref.startsWith('http')
-      ? \`<iframe style="width:100%;height:100%;border:none;background:#f8fafc;" src="\${pdfHref}" title="PDF Đề thi"></iframe>\`
-      : \`<div style="padding:24px;"><h3>Tài liệu PDF nguồn ngoài</h3><p>Nhấn nút Mở PDF trên thanh tiêu đề để mở PDF ở tab bên cạnh, sau đó tô trực tiếp đáp án trên phiếu OMR bên phải.</p><a class="link-pill primary" href="\${pdfHref}" target="_blank">\${ICO.external} Mở PDF ngay</a></div>\`;
-
-    const rightPane = \`
-      <div class="cbt-main-pane" style="padding:12px 16px;">
-        \${cbtState.submitted ? \`
-          <div class="kpi-box" style="margin:0;">
-            <div><strong>Kết quả OMR: \${mcqRight} / \${mcqGradable.length} câu đúng (\${pct}%)</strong> — Đã tự lưu câu sai vào Sổ Lỗi Sai!</div>
-          </div>\` : \`<div class="file-meta">Đang chọn: <strong>\${Object.keys(cbtState.answers).length} / \${qs.length}</strong> câu. Tô đáp án tương ứng PDF bên trái rồi bấm <strong>Nộp bài &amp; Chấm</strong>.</div>\`}
-        <div>
-          \${qs.map(q => {
-            const picked = cbtState.answers[q.seq];
-            const isOk = cbtState.submitted && q.answer && picked === q.answer;
-            const isBad = cbtState.submitted && q.answer && picked !== q.answer;
-            return \`
-              <div class="omr-row">
-                <div><strong>Câu \${q.qNum}</strong> \${cbtState.submitted && q.answer ? \`<span class="badge \${isOk?'VI':'ZH'}">ĐA: \${q.answer}</span>\` : ''}</div>
-                <div class="omr-btns">
-                  \${['A','B','C','D'].map(k => {
-                    let cls = 'omr-b';
-                    if (cbtState.submitted) {
-                      if (k === q.answer) cls += ' right-key';
-                      else if (k === picked) cls += ' wrong-key';
-                    } else if (k === picked) cls += ' picked';
-                    return \`<button class="\${cls}" type="button" onclick="pickCbtAns(\${q.seq},'\${k}')">\${k}</button>\`;
-                  }).join('')}
-                </div>
-              </div>
-              \${(cbtState.submitted && q.explainHtml && isBad) ? \`<div class="cbt-exp-box" style="margin:4px 0 8px;">\${q.explainHtml}</div>\` : ''}\`;
-          }).join('')}
-        </div>
-      </div>\`;
-    body.innerHTML = leftPane + rightPane;
-    return;
-  }
-
-  // Full Question-by-Question CBT Mode
-  const navHtml = \`
-    <div class="cbt-nav-pane">
-      <div style="font-size:0.82rem;font-weight:700;color:var(--accent-fg);">Điều hướng \${qs.length} câu</div>
-      <div class="cbt-qgrid">
-        \${qs.map(q => {
-          const picked = cbtState.answers[q.seq];
-          let cls = 'cbt-qpill';
-          if (cbtState.submitted && q.answer) cls += picked === q.answer ? ' ok' : ' bad';
-          else if (picked) cls += ' ans';
-          if (cbtState.flagged.has(q.seq)) cls += ' flagged';
-          return \`<button class="\${cls}" type="button" onclick="document.getElementById('cbt-q-\${q.seq}').scrollIntoView({behavior:'smooth',block:'start'})">\${q.seq}</button>\`;
-        }).join('')}
-      </div>
-      \${cbtState.submitted ? \`
-        <div class="kpi-box" style="margin-top:4px;">
-          <div><strong>Điểm trắc nghiệm: \${mcqRight}/\${mcqGradable.length} (\${pct}%)</strong></div>
-          <label style="display:flex;align-items:center;gap:6px;cursor:pointer;margin-top:4px;">
-            <input type="checkbox" \${cbtState.onlyWrong ? 'checked' : ''} onchange="cbtState.onlyWrong=this.checked;renderCbt()"> Chỉ hiện câu sai
-          </label>
-        </div>\` : \`<div class="file-meta">Đã chọn: <strong>\${Object.keys(cbtState.answers).length}/\${qs.length}</strong> &middot; Cắm cờ: <strong>\${cbtState.flagged.size}</strong></div>\`}
-    </div>\`;
-
-  const visibleQs = cbtState.onlyWrong && cbtState.submitted
-    ? qs.filter(q => !q.answer || cbtState.answers[q.seq] !== q.answer)
-    : qs;
-
-  const listHtml = \`
-    <div class="cbt-main-pane">
-      \${visibleQs.length === 0 ? '<div class="empty">Tuyệt vời! Bạn đúng 100% các câu hỏi trắc nghiệm.</div>' : ''}
-      \${visibleQs.map(q => {
-        const picked = cbtState.answers[q.seq];
-        const isMcq = q.type === 'mcq' && q.options && q.options.length === 4;
-        const isOk = cbtState.submitted && isMcq && q.answer && picked === q.answer;
-        const isBad = cbtState.submitted && isMcq && q.answer && picked !== q.answer;
-        return \`
-          <div class="cbt-qcard \${isOk ? 'is-ok' : isBad ? 'is-bad' : ''}" id="cbt-q-\${q.seq}">
-            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;flex-wrap:wrap;">
-              <span class="badge step">Câu \${q.seq}\${q.section ? ' · ' + q.section : ''}</span>
-              <button class="link-pill \${cbtState.flagged.has(q.seq)?'prio':''}" type="button" onclick="toggleCbtFlag(\${q.seq})">\${ICO.flag} \${cbtState.flagged.has(q.seq) ? 'Đã cắm cờ' : 'Cắm cờ'}</button>
-            </div>
-            <div style="font-size:0.93rem;color:var(--text-primary);">\${q.stemHtml}</div>
-            \${isMcq ? \`
-              <div class="cbt-opts">
-                \${q.options.map(opt => {
-                  let cls = 'cbt-opt';
-                  if (cbtState.submitted && q.answer) {
-                    if (opt.key === q.answer) cls += ' right-key';
-                    else if (opt.key === picked) cls += ' wrong-key';
-                  } else if (opt.key === picked) cls += ' picked';
-                  return \`<button class="\${cls}" type="button" onclick="pickCbtAns(\${q.seq},'\${opt.key}')"><strong>\${opt.key}.</strong> <span>\${opt.html}</span></button>\`;
-                }).join('')}
-              </div>\` : \`
-              <div style="margin-top:8px;">
-                <input class="v-input" placeholder="Ghi nháp đáp số tự luận của bạn..." value="\${(cbtState.answers[q.seq]||'').replace(/"/g,'&quot;')}" oninput="cbtState.answers[\${q.seq}]=this.value">
-                \${cbtState.submitted ? \`
-                  <div class="utility-group" style="margin-top:6px;">
-                    <span class="file-meta">Tự đối chiếu lời giải bên dưới:</span>
-                    <button class="btn \${cbtState.selfGrade[q.seq]===true?'primary':''}" type="button" onclick="setEssayGrade(\${q.seq}, true)">\${ICO.check} Đúng</button>
-                    <button class="btn" type="button" onclick="setEssayGrade(\${q.seq}, false)">Sai (Lưu Sổ Lỗi Sai)</button>
-                  </div>\` : ''}
-              </div>\`}
-            \${cbtState.submitted && q.explainHtml ? \`<div class="cbt-exp-box">\${q.explainHtml}</div>\` : ''}
-          </div>\`;
-      }).join('')}
-    </div>\`;
-
-  body.innerHTML = navHtml + listHtml;
-}
-
 function render() {
   updateProgress();
   updateRouteButtons();
   updateMistakeBadge();
+  updateScoreKpiBadge();
   const visibleCount = routeMode === 'vi_zh' ? DATA.records.filter(r => r.lang !== 'EN').length : DATA.records.length;
   document.getElementById('stat-files').textContent = \`\${visibleCount} tài liệu\`;
   document.getElementById('lang-filters').style.display = (currentView === 'vocab' || currentView === 'patterns' || currentView === 'mistakes') ? 'none' : 'flex';
@@ -1410,7 +1238,7 @@ function render() {
 }
 
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') { closeModal(); closeCbt(); return; }
+  if (e.key === 'Escape') { closeModal(); return; }
   if (currentView === 'vocab' && vocabMode === 'flashcard' && !document.querySelector('.modal-backdrop.open')) {
     if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT')) return;
     if (e.code === 'Space') { e.preventDefault(); fcFlipped = !fcFlipped; render(); }
@@ -1420,10 +1248,12 @@ document.addEventListener('keydown', (e) => {
 });
 
 document.querySelectorAll('[data-view]').forEach(btn => {
+  btn.classList.toggle('active', btn.dataset.view === currentView);
   btn.addEventListener('click', () => {
     document.querySelectorAll('[data-view]').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
     currentView = btn.dataset.view;
+    syncUrlState();
     render();
   });
 });
@@ -1435,8 +1265,15 @@ document.querySelectorAll('[data-lang]').forEach(btn => {
     render();
   });
 });
+window.addEventListener('storage', (e) => {
+  if (e.key === STORAGE_MISTAKES || e.key === STORAGE_SCORES) {
+    loadUserBanks();
+    render();
+  }
+});
 document.getElementById('search').addEventListener('input', (e) => { query = e.target.value.trim(); render(); });
 updateTimerUi();
+syncUrlState();
 render();
 </script>
 </body>

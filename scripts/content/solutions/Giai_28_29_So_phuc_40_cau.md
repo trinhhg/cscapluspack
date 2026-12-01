@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải chi tiết (4 Lớp) — File 28 & 29: Số phức (40 câu)
+# Đáp án & Hướng dẫn giải chi tiết — File 28 & 29: Số phức (40 câu)
 
 > Dùng chung cho `28_[EN]_Bai_tap_So_phuc_40_cau.pdf` và `29_[ZH]_Bai_tap_So_phuc.pdf` (40 câu song ngữ Anh – Trung).
 
@@ -29,7 +29,7 @@
 
 ---
 
-## Hướng dẫn giải chi tiết 4 lớp từng câu
+## Hướng dẫn Hướng dẫn giải chi tiết từng câu
 
 ### Câu 1
 - **1. Đáp án đúng:** **B** ($3$)

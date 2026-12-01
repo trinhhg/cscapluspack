@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải chi tiết (4 Lớp) — File 10: Tập xác định & Tập giá trị (50 câu)
+# Đáp án & Hướng dẫn giải chi tiết — File 10: Tập xác định & Tập giá trị (50 câu)
 
 > Dùng cho `10_[EN]_Bai_tap_Tap_xac_dieu_va_Tap_gia_tri_50_cau.pdf` (và bản song ngữ `10_[ZH-VI]_Tap_xac_dinh_va_Tap_gia_tri_50_cau.pdf`).
 

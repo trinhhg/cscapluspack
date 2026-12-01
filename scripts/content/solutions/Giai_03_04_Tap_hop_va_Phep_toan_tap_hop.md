@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải chi tiết (4 Lớp) — File 03 & 04: Tập hợp & Bất đẳng thức cơ bản
+# Đáp án & Hướng dẫn giải chi tiết — File 03 & 04: Tập hợp & Bất đẳng thức cơ bản
 
 > Dùng chung cho `03_[VI]_Tap_hop_va_Phep_toan_tap_hop_Ly_thuyet.pdf` và `04_[ZH]_Tap_hop_va_Phep_toan_tap_hop_Luyen_tap.pdf` (**24 câu trắc nghiệm + 15 bài tự luận tổng hợp**).
 
@@ -15,7 +15,7 @@
 
 ---
 
-## Phần I: Hướng dẫn giải chi tiết 4 lớp (24 Câu Trắc Nghiệm)
+## Phần I: Hướng dẫn Hướng dẫn giải chi tiết (24 Câu Trắc Nghiệm)
 
 ### Câu 1
 - **1. Đáp án đúng:** **D** ($\{1,2,3,4,5,6\}$)

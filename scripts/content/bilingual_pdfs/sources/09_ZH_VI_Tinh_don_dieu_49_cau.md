@@ -1,5 +1,5 @@
 > **Bộ bài tập Song ngữ Trung–Việt: Tính đơn điệu của hàm số cơ bản (49 câu)**  
-> Khớp hoàn toàn với `07_[EN]`, `08_[ZH]` và lời giải 4 lớp `Giai_09_Tinh_don_dieu_co_ban_49_cau.md`.
+> Khớp hoàn toàn với `07_[EN]`, `08_[ZH]` và lời Hướng dẫn giải `Giai_09_Tinh_don_dieu_co_ban_49_cau.md`.
 
 ## Câu 1 – Câu 49 (Mỗi câu chọn 1 đáp án đúng)
 

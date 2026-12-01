@@ -1,6 +1,6 @@
 # CSCA 数学模拟试卷三（47题·含勘误说明）· Đề thi thử CSCA Số 03 (Song ngữ ZH – VI)
 
-> **Tài liệu song ngữ Trung – Việt** biên soạn đầy đủ từ `41_[DE-EN]_De_thi_thu_CSCA_Tong_hop_03.pdf` (**47 câu**: đánh số 1–14, nhảy qua 15, tiếp 16–48; cùng bộ đề với `46_[DE-ZH]` trang 1–8 và cụm 1 ở `47`). Kèm lưu ý đính chính Câu 12, Câu 34, Câu 37, Câu 38. Tra giải 4 lớp chi tiết tại `Giai_41_De_thi_thu_CSCA_So_03_47_cau.md`.
+> **Tài liệu song ngữ Trung – Việt** biên soạn đầy đủ từ `41_[DE-EN]_De_thi_thu_CSCA_Tong_hop_03.pdf` (**47 câu**: đánh số 1–14, nhảy qua 15, tiếp 16–48; cùng bộ đề với `46_[DE-ZH]` trang 1–8 và cụm 1 ở `47`). Kèm lưu ý đính chính Câu 12, Câu 34, Câu 37, Câu 38. Tra Hướng dẫn giải chi tiết tại `Giai_41_De_thi_thu_CSCA_So_03_47_cau.md`.
 
 ---
 

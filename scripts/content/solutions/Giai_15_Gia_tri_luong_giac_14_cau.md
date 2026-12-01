@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải chi tiết (4 Lớp) — File 15: Giá trị lượng giác của 1 góc lượng giác (14 câu)
+# Đáp án & Hướng dẫn giải chi tiết — File 15: Giá trị lượng giác của 1 góc lượng giác (14 câu)
 
 > Dùng cho `15_[VI]_Gia_tri_luong_giac_cua_mot_goc.pdf` (và bản song ngữ `15_[ZH-VI]_Gia_tri_luong_giac_14_cau.pdf`).
 
@@ -19,7 +19,7 @@
 
 ---
 
-## Hướng dẫn giải chi tiết 4 lớp từng câu
+## Hướng dẫn Hướng dẫn giải chi tiết từng câu
 
 ### Câu 1
 - **1. Đáp án đúng:** **C** ($\sin a > 0,\ \cos a < 0$)

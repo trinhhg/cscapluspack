@@ -130,9 +130,9 @@ export const DAYS = [
         lang: 'VI',
         langLabel: 'Tiếng Việt',
         topic: '03. Tập hợp & Bất phương trình',
-        role: 'Lý thuyết & Bài tập (có ĐA + Giải 4 lớp)',
+        role: 'Lý thuyết & Bài tập (có ĐA + Hướng dẫn giải)',
         pages: 21,
-        ansStatus: 'Có file giải 4 lớp kèm theo (Giai_03_04)',
+        ansStatus: 'Có file hướng dẫn giải kèm theo (Giai_03_04)',
         solutionFile: 'Giai_03_04_Tap_hop_va_Phep_toan_tap_hop.md',
         outcome: 'Phân biệt chính xác ∈ với ⊂, liệt kê phần tử từ điều kiện biểu thức, tính nhanh giao/hợp/phần bù trên trục số và áp dụng đúng CT #1 ($2^n$, $2^n - 1$).'
       },
@@ -146,7 +146,7 @@ export const DAYS = [
         topic: '03. Tập hợp & Bất phương trình',
         role: '24 TN + 15 Tự luận Tiếng Trung (kèm ĐA)',
         pages: 4,
-        ansStatus: 'Có bảng ĐA cuối PDF + Giải 4 lớp (Giai_03_04)',
+        ansStatus: 'Có bảng ĐA cuối PDF + Hướng dẫn giải (Giai_03_04)',
         solutionFile: 'Giai_03_04_Tap_hop_va_Phep_toan_tap_hop.md',
         outcome: 'Đọc hiểu trôi chảy câu hỏi tập hợp tiếng Trung: 自然数 (ℕ), 整数 (ℤ), 交集 (∩), 并集 (∪), 补集 (∁), 真子集 (tập con thực sự).'
       }
@@ -290,7 +290,7 @@ export const DAYS = [
         topic: '02. Tính đơn điệu & Hàm số',
         role: 'Bài giảng + 49 câu Tính đơn điệu (EN)',
         pages: 9,
-        ansStatus: 'Có file giải 4 lớp kèm theo (Giai_09)',
+        ansStatus: 'Có file hướng dẫn giải kèm theo (Giai_09)',
         solutionFile: 'Giai_09_Tinh_don_dieu_co_ban_49_cau.md',
         outcome: 'Nắm chắc định nghĩa đồng biến/nghịch biến và giải được bộ 49 câu xét tính đơn điệu kèm trong tài liệu bằng tiếng Anh.'
       },
@@ -304,7 +304,7 @@ export const DAYS = [
         topic: '02. Tính đơn điệu & Hàm số',
         role: '49 câu Tính đơn điệu Tiếng Trung (chế bản sạch)',
         pages: 5,
-        ansStatus: 'Có ĐA cuối PDF + Giải 4 lớp (Giai_09)',
+        ansStatus: 'Có ĐA cuối PDF + Hướng dẫn giải (Giai_09)',
         solutionFile: 'Giai_09_Tinh_don_dieu_co_ban_49_cau.md',
         outcome: 'Đọc được bộ từ vựng hàm số tiếng Trung: 定义域 (TXĐ), 值域 (TGT), 单调递增 (đồng biến), 单调递减 (nghịch biến) qua 49 câu chuẩn.'
       },
@@ -753,7 +753,7 @@ export const DAYS = [
         topic: '06. Phương trình đường thẳng',
         role: 'Lý thuyết & Bài tập Đường thẳng (có ĐA P11 + Giai_22)',
         pages: 50,
-        ansStatus: 'Có ĐA trong PDF (P11) + Giải 4 lớp (Giai_22)',
+        ansStatus: 'Có ĐA trong PDF (P11) + Hướng dẫn giải (Giai_22)',
         solutionFile: 'Giai_22_Phuong_trinh_duong_thang.md',
         outcome: 'Viết được PT đường thẳng qua 2 điểm / biết pháp tuyến, xét song song–vuông góc có tham số và áp dụng chuẩn CT #79, #80.'
       },
@@ -1190,10 +1190,10 @@ export const DAYS = [
       summary: 'Mỗi câu sai khi chấm đều đối chiếu đúng mã CT #... trong Giai_35 và Giai_37 để khắc phục ngay tận gốc.'
     },
     handCalcGuide: `**Vòng 1 (0–25p):** Làm nhanh 25 câu dễ dưới 45s/câu (Tập hợp, Số phức, Đường tròn, Góc đặc biệt).\n**Vòng 2 (25–50p):** Giải câu tính tay trung bình (AM–GM, CSC/CSN, Logarit, Conic) — ưu tiên thử giá trị đặc biệt và bộ Pitago.\n**Vòng 3 (50–60p):** Chốt 4–6 câu khó cuối đề & rà soát đáp án đã tô.`,
-    goal: 'Thi thử nghiêm túc 60 phút với Đề mẫu số 01 (`35`/`35B`), tự chấm bằng bộ lời giải 4 lớp Tiếng Việt (`Giai_35`), còn Đề mẫu 02 (`37`/`37B`) làm [Mở rộng tự luyện].',
+    goal: 'Thi thử nghiêm túc 60 phút với Đề mẫu số 01 (`35`/`35B`), tự chấm bằng bộ lời Hướng dẫn giải Tiếng Việt (`Giai_35`), còn Đề mẫu 02 (`37`/`37B`) làm [Mở rộng tự luyện].',
     kpi: {
-      drillTarget: 'Hoàn thành full Đề mẫu 01 (60 phút bấm giờ) + chữa lỗi 4 lớp 100% câu sai (Đề mẫu 02 gắn [Mở rộng tự luyện])',
-      timeBudget: '110 phút (60p thi Đề 01 + 35p chữa lỗi 4 lớp qua `Giai_35` + 15p ôn từ vựng đề Ngày 15)',
+      drillTarget: 'Hoàn thành full Đề mẫu 01 (60 phút bấm giờ) + chữa qua Hướng dẫn giải 100% câu sai (Đề mẫu 02 gắn [Mở rộng tự luyện])',
+      timeBudget: '110 phút (60p thi Đề 01 + 35p chữa qua Hướng dẫn giải qua `Giai_35` + 15p ôn từ vựng đề Ngày 15)',
       passScore: '≥ 36/48 câu đúng (≥ 75%) ở Đề mẫu 01'
     },
     theory: `### 1. Chiến thuật làm bài thi 48 câu trong 60 phút (≈ 1.25 phút/câu)
@@ -1224,7 +1224,7 @@ export const DAYS = [
         topic: '14. Kho đề & Lời giải (EN)',
         role: 'Đề mẫu chuẩn CSCA số 01 (48 câu)',
         pages: 9,
-        ansStatus: 'Có giải 21 trang (36) + Giải 4 lớp VI (Giai_35)',
+        ansStatus: 'Có giải 21 trang (36) + Hướng dẫn giải VI (Giai_35)',
         solutionFile: 'Giai_35_De_thi_mau_CSCA_So_01_48_cau.md',
         outcome: 'Trải nghiệm trọn vẹn nhịp độ và phân bổ độ khó của 1 đề CSCA chuẩn trong 60 phút.'
       },
@@ -1253,7 +1253,7 @@ export const DAYS = [
         role: '[Mở rộng tự luyện] Đề mẫu số 02 (trang 1–10) + Giải (11–30)',
         pages: 30,
         extra: true,
-        ansStatus: 'Có giải trong PDF (P11–30) + Giải 4 lớp VI (Giai_37)',
+        ansStatus: 'Có giải trong PDF (P11–30) + Hướng dẫn giải VI (Giai_37)',
         solutionFile: 'Giai_37_De_thi_mau_CSCA_So_02_48_cau.md',
         outcome: 'Tăng tốc phản xạ giải đề từ 48 câu mẫu số 02 và nhận diện các câu vận dụng cao.'
       }
@@ -1273,10 +1273,10 @@ export const DAYS = [
       summary: 'Chấm đối chiếu chuẩn 100% qua Giai_38_40_43_49_51 và Giai_39_44 để tránh lỗi khoanh tay của file 40/44.'
     },
     handCalcGuide: `**Bước 1:** Làm trọn Đề Tổng hợp 01 (\`38\`) trong 60 phút không máy tính.\n**Bước 2:** Phân loại mọi câu sai thành 3 nhóm: (a) Từ vựng ZH/EN, (b) Quên CT #... trong Sổ tay \`02\`, (c) Sai tính tay/dấu.\n**Bước 3:** Đề 02 (\`39\`) có thể làm tiếp trong ngày hoặc làm ở mục [Mở rộng tự luyện].`,
-    goal: 'Thi thử Đề tổng hợp 01 (`38`, 48 câu — chính là đề thật 12/2025), chữa lỗi 4 lớp kỹ lưỡng; Đề 02 (`39`) làm [Mở rộng tự luyện].',
+    goal: 'Thi thử Đề tổng hợp 01 (`38`, 48 câu — chính là đề thật 12/2025), chữa qua Hướng dẫn giải kỹ lưỡng; Đề 02 (`39`) làm [Mở rộng tự luyện].',
     kpi: {
       drillTarget: 'Hoàn thành Đề 01 (`38`, 48 câu / 60p) + chữa 100% câu sai qua `Giai_38_40_43_49_51` (Đề 02 `39` là [Mở rộng])',
-      timeBudget: '110 phút (60p Đề 01 + 35p chữa lỗi 4 lớp + 15p Từ vựng đề Ngày 16)',
+      timeBudget: '110 phút (60p Đề 01 + 35p chữa qua Hướng dẫn giải + 15p Từ vựng đề Ngày 16)',
       passScore: '≥ 36/48 câu đúng (≥ 75%)'
     },
     theory: `### 1. Lưu ý cực quan trọng về bộ Đề 01–04
@@ -1350,12 +1350,12 @@ export const DAYS = [
     handbookRefs: {
       section: 'Toàn bộ Sổ tay 02 (CT #1–#125)',
       codes: 'CT #1–#125',
-      summary: 'Mỗi câu trong Đề 03 (41) và Bộ 3 đề Mock (42 — 144 câu) đều đã có giải 4 lớp chi tiết kèm mã CT Sổ tay 02.'
+      summary: 'Mỗi câu trong Đề 03 (41) và Bộ 3 đề Mock (42 — 144 câu) đều đã có Hướng dẫn giải chi tiết kèm mã CT Sổ tay 02.'
     },
     handCalcGuide: `**Bước 1:** Chỉ chọn **1 đề trọng tâm** trong ngày để bấm giờ 60 phút: Đề 03 (\`41\`/\`41B\`, 47 câu) hoặc Mock 1 trong \`42\`/\`42B\`.\n**Bước 2:** Chữa triệt để mọi câu sai qua \`Giai_41\` và \`Giai_42\` (144 câu).\n**Bước 3:** Mock 2, Mock 3, file \`43\` & \`44\` để ở mục **[Mở rộng tự luyện]** làm rải những ngày cuối.`,
-    goal: 'Làm trọn 1 đề chính bấm giờ 60 phút (Đề 03 `41`/`41B`) + chữa lỗi 4 lớp; Bộ 3 đề Mock (`42`/`42B` 144 câu) chia vào mục [Mở rộng tự luyện] không dồn ép.',
+    goal: 'Làm trọn 1 đề chính bấm giờ 60 phút (Đề 03 `41`/`41B`) + chữa qua Hướng dẫn giải; Bộ 3 đề Mock (`42`/`42B` 144 câu) chia vào mục [Mở rộng tự luyện] không dồn ép.',
     kpi: {
-      drillTarget: 'Hoàn thành Đề 03 (`41`/`41B`, 47 câu / 60p) + chữa lỗi 4 lớp qua `Giai_41`; chọn thêm Mock 1 trong `42` nếu còn sức ([Mở rộng])',
+      drillTarget: 'Hoàn thành Đề 03 (`41`/`41B`, 47 câu / 60p) + chữa qua Hướng dẫn giải qua `Giai_41`; chọn thêm Mock 1 trong `42` nếu còn sức ([Mở rộng])',
       timeBudget: '110 phút (60p Đề 03 + 35p chữa `Giai_41` + 15p Từ vựng Ngày 17)',
       passScore: '≥ 36/47 câu đúng (≥ 76%)'
     },
@@ -1399,10 +1399,10 @@ export const DAYS = [
         lang: 'EN',
         langLabel: 'Tiếng Anh',
         topic: '14. Kho đề & Lời giải (EN)',
-        role: '[Mở rộng tự luyện] Bộ 3 đề Mock (144 câu + Giải 4 lớp)',
+        role: '[Mở rộng tự luyện] Bộ 3 đề Mock (144 câu + Hướng dẫn giải)',
         pages: 16,
         extra: true,
-        ansStatus: 'Có bảng ĐA trong PDF + Giải 4 lớp 144 câu (Giai_42)',
+        ansStatus: 'Có bảng ĐA trong PDF + Hướng dẫn giải 144 câu (Giai_42)',
         solutionFile: 'Giai_42_Bo_03_De_Mock_CSCA_144_cau.md',
         outcome: 'Luyện rải Bộ 3 đề Mock (mức 65/75/85) để tăng sức bền trước ngày thi.'
       },
@@ -1459,6 +1459,16 @@ export const DAYS = [
       passScore: '≥ 38/48 câu đúng (~80%)'
     },
     vocabDayFilter: 'Ngày 18',
+    solutionFiles: [
+      'Giai_45_01_Bo_08_De_So_01.md',
+      'Giai_45_02_Bo_08_De_So_02.md',
+      'Giai_45_03_Bo_08_De_So_03.md',
+      'Giai_45_04_Bo_08_De_So_04.md',
+      'Giai_45_05_Bo_08_De_So_05.md',
+      'Giai_45_06_Bo_08_De_So_06.md',
+      'Giai_45_07_Bo_08_De_So_07.md',
+      'Giai_45_08_Bo_08_De_So_08.md'
+    ],
     theory: `### 1. Thông tin đồng bộ tài liệu địa phương
 - Tài liệu bạn bổ sung từ \`D:\\Documents\\tài liệu csca\\BỘ 8 ĐỀ TỰ LUYỆN THI CSCA TOÁN HỌC_ĐỖ ĐỨC THỊNH (1).pdf\` đã được kiểm tra bằng hàm băm **SHA256** và xác nhận **trùng khớp 100% từng byte** với file \`45_[DE-VI]_Bo_08_De_tu_luyen_Toan_CSCA.pdf\` (244 trang, 23.26 MB). Vì vậy bộ đóng gói gộp gọn thành 1 file chuẩn hóa duy nhất để tránh lặp dung lượng.
 - **Cấu trúc 244 trang:**
@@ -1531,9 +1541,9 @@ export const DAYS = [
         lang: 'ZH',
         langLabel: 'Tiếng Trung',
         topic: '16. Đề & Giáo trình Tiếng Trung (ZH)',
-        role: 'Đề thi thử 03 ZH + Giải PDF & Giải 4 lớp VI (Giai_46)',
+        role: 'Đề thi thử 03 ZH + Giải PDF & Hướng dẫn giải VI (Giai_46)',
         pages: 24,
-        ansStatus: 'Có full giải PDF (P9–24) + Giải 4 lớp VI (Giai_46)',
+        ansStatus: 'Có full giải PDF (P9–24) + Hướng dẫn giải VI (Giai_46)',
         solutionFile: 'Giai_46_De_thi_thu_CSCA_So_03_ZH.md',
         outcome: 'Đọc hiểu và giải hết 1 đề thi thử Tiếng Trung trong 60 phút không bị khựng bởi từ mới.'
       },
@@ -1548,24 +1558,51 @@ export const DAYS = [
         role: '[Mở rộng tự luyện] Tuyển tập 4 phần ZH (chế bản sạch)',
         pages: 66,
         extra: true,
-        ansStatus: 'Có ĐA trong PDF + Giải 4 lớp (Giai_46, Giai_31, Giai_42, Giai_39_44)',
+        ansStatus: 'Có ĐA trong PDF + Hướng dẫn giải (Giai_46, Giai_31, Giai_42, Giai_39_44)',
         solutionFile: 'Giai_42_Bo_03_De_Mock_CSCA_144_cau.md',
         outcome: 'Rèn độ bền giải đề Tiếng Trung dài và đối chiếu chéo văn phong câu hỏi giữa các kỳ mock test.'
       },
       {
-        num: '48',
-        id: '1U4Px34YONb-BcJytt9yz9g3iaw8uOd15',
-        cleanName: '48_[ZH]_Giao_trinh_Toan_CSCA_Tinh_giang_tinh_luyen.pdf',
-        rawName: '数学精讲精练 (Tiu-Toán-Trung).pdf',
+        num: '48a',
+        id: '1U4Px34YONb-BcJytt9yz9g3iaw8uOd15_p1',
+        cleanName: '48a_[ZH]_Giao_trinh_Toan_CSCA_Phan_1_Tr001_070.pdf',
+        rawName: '数学精讲精练 (Phần 1/3 · Tr. 1–70)',
         lang: 'ZH',
         langLabel: 'Tiếng Trung',
         topic: '16. Đề & Giáo trình Tiếng Trung (ZH)',
-        role: '[Tra cứu chuyên sâu] Giáo trình 202 trang (scan)',
-        pages: 202,
+        role: '[Tra cứu chuyên sâu] Giáo trình Phần 1/3 (Tr. 1–70)',
+        pages: 70,
         extra: true,
-        externalOnWeb: true,
-        ansStatus: 'Tra mục lục theo Guide 48G (có bài mẫu & đáp án trong sách)',
-        outcome: 'Biết cách tra cứu mục lục sách giáo trình bản ngữ theo chuyên đề qua Guide 48G.'
+        ansStatus: 'Tra mục lục theo Guide 48G (bản tách <25MB tải trực tiếp 100%)',
+        outcome: 'Tra cứu trực tiếp Chương 1–4 Giáo trình Tiếng Trung (Tr. 1–70) ngay trên trình duyệt không cần tải file 46MB.'
+      },
+      {
+        num: '48b',
+        id: '1U4Px34YONb-BcJytt9yz9g3iaw8uOd15_p2',
+        cleanName: '48b_[ZH]_Giao_trinh_Toan_CSCA_Phan_2_Tr071_140.pdf',
+        rawName: '数学精讲精练 (Phần 2/3 · Tr. 71–140)',
+        lang: 'ZH',
+        langLabel: 'Tiếng Trung',
+        topic: '16. Đề & Giáo trình Tiếng Trung (ZH)',
+        role: '[Tra cứu chuyên sâu] Giáo trình Phần 2/3 (Tr. 71–140)',
+        pages: 70,
+        extra: true,
+        ansStatus: 'Tra mục lục theo Guide 48G (bản tách <25MB tải trực tiếp 100%)',
+        outcome: 'Tra cứu trực tiếp Chương 5–8 Giáo trình Tiếng Trung (Tr. 71–140) ngay trên trình duyệt.'
+      },
+      {
+        num: '48c',
+        id: '1U4Px34YONb-BcJytt9yz9g3iaw8uOd15_p3',
+        cleanName: '48c_[ZH]_Giao_trinh_Toan_CSCA_Phan_3_Tr141_202.pdf',
+        rawName: '数学精讲精练 (Phần 3/3 · Tr. 141–202)',
+        lang: 'ZH',
+        langLabel: 'Tiếng Trung',
+        topic: '16. Đề & Giáo trình Tiếng Trung (ZH)',
+        role: '[Tra cứu chuyên sâu] Giáo trình Phần 3/3 (Tr. 141–202)',
+        pages: 62,
+        extra: true,
+        ansStatus: 'Tra mục lục theo Guide 48G (bản tách <25MB tải trực tiếp 100%)',
+        outcome: 'Tra cứu trực tiếp Chương 9–11 & đáp án Giáo trình Tiếng Trung (Tr. 141–202) ngay trên trình duyệt.'
       }
     ]
   },
@@ -1626,9 +1663,9 @@ export const DAYS = [
         lang: 'ZH',
         langLabel: 'Tiếng Trung',
         topic: '17. Đề thi thật các đợt (2025–2026)',
-        role: 'Đề thi thật 03/2026 (48 câu + ĐA P11 + Giải 4 lớp)',
+        role: 'Đề thi thật 03/2026 (48 câu + ĐA P11 + Hướng dẫn giải)',
         pages: 11,
-        ansStatus: 'Có ĐA trang 11 + Giải 4 lớp 48/48 câu (Giai_50)',
+        ansStatus: 'Có ĐA trang 11 + Hướng dẫn giải 48/48 câu (Giai_50)',
         solutionFile: 'Giai_50_De_thi_that_03_2026_48_cau.md',
         outcome: 'Đo chính xác điểm số thực tế trên đề thi thật kỳ 03/2026 mới nhất dưới áp lực 60 phút.'
       },

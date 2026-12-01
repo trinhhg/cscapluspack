@@ -1,6 +1,19 @@
 // Metadata mapping generated bilingual ZH-VI PDFs & reading guides to their respective study days
 export const GENERATED_ADDONS = [
   {
+    day: 2,
+    num: '03B',
+    cleanName: '03_[ZH-VI]_Tap_hop_Ly_thuyet_va_24_cau.pdf',
+    rawName: '03_[VI]_Tap_hop_va_Phep_toan_tap_hop (Song ngữ ZH-VI)',
+    lang: 'ZH-VI',
+    langLabel: 'Song ngữ Trung–Việt',
+    topic: '01. Tập hợp & Bất phương trình',
+    role: 'Bản Song ngữ ZH–VI Tập hợp, Phép toán & 24 câu (#03)',
+    ansStatus: 'Dùng chung Giai_03_04 (24 trắc nghiệm + 15 tự luận · Hướng dẫn giải)',
+    solutionFile: 'Giai_03_04_Tap_hop_va_Phep_toan_tap_hop.md',
+    outcome: 'Đọc hiểu trực tiếp 集合/子集/交集/并集/补集 bằng Tiếng Trung và giải trọn 24 câu trắc nghiệm + 15 tự luận.'
+  },
+  {
     day: 4,
     num: '09B',
     cleanName: '09_[ZH-VI]_Tinh_don_dieu_49_cau.pdf',
@@ -9,7 +22,7 @@ export const GENERATED_ADDONS = [
     langLabel: 'Song ngữ Trung–Việt',
     topic: '02. Hàm số & Tính đơn điệu',
     role: 'Bản Song ngữ ZH–VI cho 49 câu Tính đơn điệu (#09)',
-    ansStatus: 'Dùng chung Giai_09 (49/49 câu 4 lớp)',
+    ansStatus: 'Dùng chung Giai_09 (49/49 câu chi tiết)',
     solutionFile: 'Giai_09_Tinh_don_dieu_co_ban_49_cau.md',
     outcome: 'Đọc hiểu trực tiếp 49 câu xét tính đơn điệu bằng Tiếng Trung (单调递增/递减) và nắm trọn bẫy miền xác định.'
   },
@@ -22,7 +35,7 @@ export const GENERATED_ADDONS = [
     langLabel: 'Song ngữ Trung–Việt',
     topic: '02. Hàm số & Tính đơn điệu',
     role: 'Bản Song ngữ ZH–VI cho 50 câu TXĐ & TGT (#10)',
-    ansStatus: 'Dùng chung Giai_10 (50/50 câu 4 lớp)',
+    ansStatus: 'Dùng chung Giai_10 (50/50 câu chi tiết)',
     solutionFile: 'Giai_10_Tap_xac_dinh_va_Tap_gia_tri_50_cau.md',
     outcome: 'Thành thạo cặp thuật ngữ 定义域 (TXĐ) & 值域 (TGT) qua trọn bộ 50 câu căn–phân thức–trị tuyệt đối.'
   },
@@ -35,7 +48,7 @@ export const GENERATED_ADDONS = [
     langLabel: 'Song ngữ Trung–Việt',
     topic: '03. Hàm số Mũ, Lũy thừa & Logarit',
     role: 'Tổng hợp Lý thuyết & 60 câu Mũ – Logarit Song ngữ ZH–VI',
-    ansStatus: 'Dùng chung Giai_11_12 (60/60 câu 4 lớp)',
+    ansStatus: 'Dùng chung Giai_11_12 (60/60 câu chi tiết)',
     solutionFile: 'Giai_11_12_Luy_thua_Logarit_60_cau.md',
     outcome: 'Thuộc nhanh công thức 指数 (Mũ) & 对数 (Logarit) và giải trọn 60 câu đối chiếu song ngữ Trung–Việt.'
   },
@@ -48,7 +61,7 @@ export const GENERATED_ADDONS = [
     langLabel: 'Song ngữ Trung–Việt',
     topic: '03. Hàm số Mũ, Lũy thừa & Logarit',
     role: 'Bản Song ngữ ZH–VI cho 50 câu Mũ & Lũy thừa (#13)',
-    ansStatus: 'Dùng chung Giai_13 (50/50 câu 4 lớp)',
+    ansStatus: 'Dùng chung Giai_13 (50/50 câu chi tiết)',
     solutionFile: 'Giai_13_Ham_so_mu_va_Luy_thua_50_cau.md',
     outcome: 'Phân biệt rành mạch điều kiện 幂函数 (Lũy thừa) và 指数函数 (Mũ) trên đề thi Tiếng Trung.'
   },
@@ -61,7 +74,7 @@ export const GENERATED_ADDONS = [
     langLabel: 'Song ngữ Trung–Việt',
     topic: '04. Lượng giác',
     role: 'Bản Song ngữ ZH–VI Giá trị lượng giác & 14 câu (#15)',
-    ansStatus: 'Dùng chung Giai_15 (14/14 câu 4 lớp)',
+    ansStatus: 'Dùng chung Giai_15 (14/14 câu chi tiết)',
     solutionFile: 'Giai_15_Gia_tri_luong_giac_14_cau.md',
     outcome: 'Nhớ nhanh 正弦/余弦/正切/余切 và quy tắc dấu 象限角 (góc phần tư) qua 14 câu cơ bản.'
   },
@@ -74,7 +87,7 @@ export const GENERATED_ADDONS = [
     langLabel: 'Song ngữ Trung–Việt',
     topic: '04. Lượng giác',
     role: 'Bản Song ngữ ZH–VI cho 72 câu Lượng giác tổng hợp (#16)',
-    ansStatus: 'Dùng chung Giai_16 (72/72 câu 4 lớp)',
+    ansStatus: 'Dùng chung Giai_16 (72/72 câu chi tiết)',
     solutionFile: 'Giai_16_Ham_so_va_PT_luong_giac.md',
     outcome: 'Áp dụng nhuần nhuyễn công thức cộng/nhân đôi/hạ bậc & giải phương trình lượng giác bằng Tiếng Trung.'
   },
@@ -87,7 +100,7 @@ export const GENERATED_ADDONS = [
     langLabel: 'Song ngữ Trung–Việt',
     topic: '05. Dãy số, Cấp số cộng & Cấp số nhân',
     role: 'Bản Song ngữ ZH–VI trọn 92 câu Dãy số, CSC, CSN (#21)',
-    ansStatus: 'Dùng chung Giai_21 (92/92 câu 4 lớp)',
+    ansStatus: 'Dùng chung Giai_21 (92/92 câu chi tiết)',
     solutionFile: 'Giai_21_Day_so_CSC_CSN_92_cau.md',
     outcome: 'Làm chủ 等差数列 (CSC) và 等比数列 (CSN) qua 92 bài tập song ngữ Trung–Việt.'
   },
@@ -100,7 +113,7 @@ export const GENERATED_ADDONS = [
     langLabel: 'Song ngữ Trung–Việt',
     topic: '06. Hình học Oxy & Không gian Oxyz',
     role: 'Tóm tắt trọng tâm Đường thẳng Oxy (CSCA) & Tinh tuyển Oxyz (#22)',
-    ansStatus: 'Có bảng đáp án trong PDF + Giải 4 lớp (Giai_22)',
+    ansStatus: 'Có bảng đáp án trong PDF + Hướng dẫn giải (Giai_22)',
     solutionFile: 'Giai_22_Phuong_trinh_duong_thang.md',
     outcome: 'Bù đúng phần Đường thẳng Oxy thi CSCA (倾斜角/斜率/点到直线距离) + nắm gọn khái niệm Oxyz từ File 22.'
   },
@@ -113,7 +126,7 @@ export const GENERATED_ADDONS = [
     langLabel: 'Song ngữ Trung–Việt',
     topic: '08. Ba đường Conic (Elip, Hypebol, Parabol)',
     role: 'Bản Song ngữ ZH–VI trọn bộ 102 câu Conic (#26 & #27)',
-    ansStatus: 'Dùng chung Giai_26_27 (102/102 câu 4 lớp)',
+    ansStatus: 'Dùng chung Giai_26_27 (102/102 câu chi tiết)',
     solutionFile: 'Giai_26_27_Ba_duong_Conic.md',
     outcome: 'Phân biệt nhanh 椭圆 (Elip), 双曲线 (Hypebol), 抛物线 (Parabol), 焦距 (2c) & 离心率 (e) qua 102 câu.'
   },
@@ -126,7 +139,7 @@ export const GENERATED_ADDONS = [
     langLabel: 'Song ngữ Trung–Việt',
     topic: '10. Xác suất & Thống kê',
     role: 'Bản Song ngữ ZH–VI Kỳ vọng, Phương sai & 7 câu Drill (#30)',
-    ansStatus: 'Dùng chung Giai_30 (7/7 câu 4 lớp)',
+    ansStatus: 'Dùng chung Giai_30 (7/7 câu chi tiết)',
     solutionFile: 'Giai_30_XSTK_7_cau_drill.md',
     outcome: 'Nắm vững 数学期望 $E(X)$, 方差 $D(aX+b)=a^2D(X)$ & 古典概型 (Xác suất cổ điển) bằng Tiếng Trung.'
   },
@@ -139,7 +152,7 @@ export const GENERATED_ADDONS = [
     langLabel: 'Song ngữ Trung–Việt',
     topic: '11. Tổng ôn 6 tuần chuyên đề',
     role: 'Bản Song ngữ ZH–VI 85 câu Weekly Drills 6 tuần (#31)',
-    ansStatus: 'Dùng chung Giai_31 (85/85 câu 4 lớp)',
+    ansStatus: 'Dùng chung Giai_31 (85/85 câu chi tiết)',
     solutionFile: 'Giai_31_Bai_tap_tuan_6_Chuong_trong_tam.md',
     outcome: 'Tổng rà soát 6 chương nền tảng bằng bộ 85 câu Song ngữ Trung–Việt chuẩn cấu trúc CSCA.'
   },
@@ -152,7 +165,7 @@ export const GENERATED_ADDONS = [
     langLabel: 'Song ngữ Trung–Việt',
     topic: '12. Tổng ôn 13 chuyên đề Fudan & SJTU',
     role: 'Bản Song ngữ ZH–VI 77 câu tuyển chọn Fudan & SJTU (#32–33)',
-    ansStatus: 'Dùng chung Giai_32_33 (77/77 câu 4 lớp)',
+    ansStatus: 'Dùng chung Giai_32_33 (77/77 câu chi tiết)',
     solutionFile: 'Giai_32_33_On_tap_tong_hop_CSCA.md',
     outcome: 'Chinh phục 77 câu đề SJTU/Fudan 2024–2025 với chú thích Trung–Việt sạch lỗi scan tay.'
   },
@@ -165,7 +178,7 @@ export const GENERATED_ADDONS = [
     langLabel: 'Song ngữ Trung–Việt',
     topic: '12. Tổng ôn 13 chuyên đề Fudan & SJTU',
     role: 'Bản Song ngữ ZH–VI 58 câu XSTK, Đạo hàm & Số phức (#34)',
-    ansStatus: 'Dùng chung Giai_34 (58/58 câu 4 lớp)',
+    ansStatus: 'Dùng chung Giai_34 (58/58 câu chi tiết)',
     solutionFile: 'Giai_34_Bo_sung_XSTK_Giai_tich_So_phuc.md',
     outcome: 'Luyện thông thạo 58 câu XSTK, Phân phối chuẩn 正态分布, Đạo hàm 导数 & Số phức 复数.'
   },
@@ -178,7 +191,7 @@ export const GENERATED_ADDONS = [
     langLabel: 'Song ngữ Trung–Việt',
     topic: '13. Đề thi mẫu CSCA (Sample Tests)',
     role: 'Bản Song ngữ ZH–VI Đề mẫu Số 01 (48 câu + Bảng ĐA)',
-    ansStatus: 'Có Bảng ĐA trong PDF + Giải 4 lớp Tiếng Việt (Giai_35)',
+    ansStatus: 'Có Bảng ĐA trong PDF + Hướng dẫn giải Tiếng Việt (Giai_35)',
     solutionFile: 'Giai_35_De_thi_mau_CSCA_So_01_48_cau.md',
     outcome: 'Thi thử trọn đề mẫu Số 01 hoàn toàn bằng Tiếng Trung (có Việt bên dưới để kiểm tra nghĩa).'
   },
@@ -191,7 +204,7 @@ export const GENERATED_ADDONS = [
     langLabel: 'Song ngữ Trung–Việt',
     topic: '13. Đề thi mẫu CSCA (Sample Tests)',
     role: 'Bản Song ngữ ZH–VI Đề mẫu Số 02 (48 câu + Bảng ĐA)',
-    ansStatus: 'Có Bảng ĐA trong PDF + Giải 4 lớp Tiếng Việt (Giai_37)',
+    ansStatus: 'Có Bảng ĐA trong PDF + Hướng dẫn giải Tiếng Việt (Giai_37)',
     solutionFile: 'Giai_37_De_thi_mau_CSCA_So_02_48_cau.md',
     outcome: 'Thi thử Đề mẫu Số 02 bằng Tiếng Trung trong 60 phút, nhận diện nhanh dạng tích phân & tam giác Dương Huy.'
   },
@@ -204,7 +217,7 @@ export const GENERATED_ADDONS = [
     langLabel: 'Song ngữ Trung–Việt',
     topic: '14. Kho đề thi thử tổng hợp',
     role: 'Bản Song ngữ ZH–VI Đề thử Số 03 (47 câu + Lưu ý đính chính)',
-    ansStatus: 'Dùng chung Giai_41 (47/47 câu 4 lớp)',
+    ansStatus: 'Dùng chung Giai_41 (47/47 câu chi tiết)',
     solutionFile: 'Giai_41_De_thi_thu_CSCA_So_03_47_cau.md',
     outcome: 'Làm Đề thi thử số 03 bằng văn phong Tiếng Trung chuẩn và tránh bẫy 2 câu lỗi in đề gốc.'
   },
@@ -217,7 +230,7 @@ export const GENERATED_ADDONS = [
     langLabel: 'Song ngữ Trung–Việt',
     topic: '14. Kho đề thi thử tổng hợp',
     role: 'Bản Song ngữ ZH–VI trọn Bộ 03 Đề Mock (144 câu + ĐA)',
-    ansStatus: 'Có đáp án 3 đề trong PDF + Giải 4 lớp 144 câu (Giai_42)',
+    ansStatus: 'Có đáp án 3 đề trong PDF + Hướng dẫn giải 144 câu (Giai_42)',
     solutionFile: 'Giai_42_Bo_03_De_Mock_CSCA_144_cau.md',
     outcome: 'Luyện sức bền liên hoàn 3 đề Mock (độ khó 65/75/85) bằng giao diện đề Tiếng Trung.'
   },
@@ -229,9 +242,38 @@ export const GENERATED_ADDONS = [
     lang: 'ZH-VI',
     langLabel: 'Hướng dẫn ZH–VI',
     topic: '15. Bộ 08 đề tự luyện (VI/ZH)',
-    role: 'Bảng tọa độ trang PDF cho 8 đề ZH/VI & Giải chi tiết (#45)',
+    role: 'Bảng tọa độ trang PDF cho 8 đề ZH/VI & Hướng dẫn giải (#45)',
     ansStatus: 'Mục lục điều hướng trang thực tế (PDF = Sách + 1)',
     outcome: 'Nhảy đúng trang Đề ZH (tr. 8–62), Đề VI (tr. 68–110) và Lời giải (tr. 112–233) chỉ trong 3 giây.'
+  },
+  ...Array.from({ length: 8 }, (_, idx) => {
+    const n = String(idx + 1).padStart(2, '0');
+    return {
+      day: 18,
+      num: `45_${n}`,
+      cleanName: `45_${n}_[ZH-VI]_Bo_08_De_So_${n}.pdf`,
+      rawName: `Bộ 08 Đề Tự Luyện — Đề Số ${n} (48 câu ZH)`,
+      lang: 'ZH-VI',
+      langLabel: 'Song ngữ Trung–Việt',
+      topic: '15. Bộ 08 đề tự luyện (VI/ZH)',
+      role: `Đề Số ${n} chế bản sạch Tiếng Trung & Hướng dẫn giải (48 câu · #45)`,
+      ansStatus: `Đầy đủ 48/48 đáp án & Hướng dẫn giải Việt chi tiết (Giai_45_${n})`,
+      solutionFile: `Giai_45_${n}_Bo_08_De_So_${n}.md`,
+      outcome: `Thi thật trên máy Đề ${n}/08 (48 câu ZH trong 60 phút) kèm Soi từ khóa Pinyin và đối chiếu lời giải Việt.`
+    };
+  }),
+  {
+    day: 19,
+    num: '46B',
+    cleanName: '46_[ZH-VI]_De_thi_thu_CSCA_So_03_48_cau.pdf',
+    rawName: '46_[DE-ZH]_De_thi_thu_CSCA_So_03 (Bản sạch ZH-VI)',
+    lang: 'ZH-VI',
+    langLabel: 'Song ngữ Trung–Việt',
+    topic: '16. Đề & Giáo trình Tiếng Trung (ZH)',
+    role: 'Bản chế bản sạch Đề thi thử CSCA Số 03 Tiếng Trung (48 câu · #46)',
+    ansStatus: 'Đầy đủ 48/48 đáp án & Hướng dẫn giải chi tiết (Giai_46)',
+    solutionFile: 'Giai_46_De_thi_thu_CSCA_So_03_ZH.md',
+    outcome: 'Luyện trực tiếp 48 câu Đề Số 03 Tiếng Trung trên CBT (kèm mô tả đồ thị Câu 6, 11, 21, 42).'
   },
   {
     day: 19,
@@ -244,5 +286,18 @@ export const GENERATED_ADDONS = [
     role: 'Mục lục Song ngữ & Cảnh báo 4 chương thiếu của Giáo trình #48',
     ansStatus: 'Bảng quy đổi trang thực tế (PDF = Sách + 9)',
     outcome: 'Tra đúng Chương 1–11 bằng công thức PDF = Sách + 9 và biết 4 phần thiếu (Số phức, Vectơ, HHKG, XSTK).'
+  },
+  {
+    day: 20,
+    num: '50B',
+    cleanName: '50_[ZH-VI]_De_thi_that_03_2026_48_cau.pdf',
+    rawName: '50_[DE-THAT-ZH]_De_thi_that_03_2026 (Bản sạch ZH-VI)',
+    lang: 'ZH-VI',
+    langLabel: 'Song ngữ Trung–Việt',
+    topic: '17. Kho Đề thi thật CSCA 2025–2026',
+    role: 'Bản chế bản sạch Đề thi thật CSCA 03/2026 (48 câu · Xóa watermark · #50)',
+    ansStatus: 'Đầy đủ 48/48 đáp án & Hướng dẫn giải chi tiết (Giai_50)',
+    solutionFile: 'Giai_50_De_thi_that_03_2026_48_cau.md',
+    outcome: 'Luyện full Đề thi thật 03/2026 trên CBT (sửa sạch phân số tách dòng & đính chính Câu 1, 13, 19).'
   }
 ];

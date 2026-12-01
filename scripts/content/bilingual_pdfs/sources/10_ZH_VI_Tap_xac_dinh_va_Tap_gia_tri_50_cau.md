@@ -1,5 +1,5 @@
 > **Bộ bài tập Song ngữ Trung–Việt: Tập xác định & Tập giá trị (50 câu)**  
-> Khớp hoàn toàn với `10_[EN]` và lời giải 4 lớp `Giai_10_Tap_xac_dinh_va_Tap_gia_tri_50_cau.md`.
+> Khớp hoàn toàn với `10_[EN]` và lời Hướng dẫn giải `Giai_10_Tap_xac_dinh_va_Tap_gia_tri_50_cau.md`.
 
 ## 第一部分：定义域 — Tìm Tập xác định (第 1–25 题)
 > **提醒 (Nhắc nhở):** 分母 $\ne 0$ (Mẫu $\ne 0$)，偶次根号内 $\ge 0$ (Biểu thức trong căn bậc chẵn $\ge 0$)。

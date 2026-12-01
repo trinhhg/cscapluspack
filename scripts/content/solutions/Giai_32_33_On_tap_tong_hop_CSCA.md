@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải 4 lớp — File 32 & 33: Ôn tập tổng hợp CSCA (59 câu)
+# Đáp án & Hướng dẫn Hướng dẫn giải — File 32 & 33: Ôn tập tổng hợp CSCA (59 câu)
 
 > Dùng chung cho `32_[EN]_On_tap_tong_hop_CSCA_Phan_01.pdf`, `33_[EN]_On_tap_tong_hop_CSCA_Phan_02.pdf` và bản song ngữ `32_33_[ZH-VI]_On_tap_tong_hop_CSCA_59_cau.pdf`. Bao quát toàn bộ 13 chuyên đề (SJTU, CSCA Sample, Fudan University).
 

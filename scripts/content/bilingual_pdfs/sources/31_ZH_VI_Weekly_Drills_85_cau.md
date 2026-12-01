@@ -1,6 +1,6 @@
 # CSCA 数学每周专项训练（1–6周，85题）· Weekly Drills Tuần 1–6 (Song ngữ ZH – VI)
 
-> **Tài liệu song ngữ Trung – Việt** biên soạn từ `31_[EN]_Bai_tap_tuan_6_Chuong_trong_tam.pdf` (**85 câu**, gồm 6 tuần: Tập hợp 14, Bất đẳng thức 15, Mũ–Logarit–Lũy thừa 16, Tính chất hàm số 14, Lượng giác 13, Dãy số 13). Tra giải 4 lớp chi tiết tại `Giai_31_Bai_tap_tuan_6_Chuong_trong_tam.md`.
+> **Tài liệu song ngữ Trung – Việt** biên soạn từ `31_[EN]_Bai_tap_tuan_6_Chuong_trong_tam.pdf` (**85 câu**, gồm 6 tuần: Tập hợp 14, Bất đẳng thức 15, Mũ–Logarit–Lũy thừa 16, Tính chất hàm số 14, Lượng giác 13, Dãy số 13). Tra Hướng dẫn giải chi tiết tại `Giai_31_Bai_tap_tuan_6_Chuong_trong_tam.md`.
 
 ---
 

@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải chi tiết (4 Lớp) — File 46: Đề thi thử CSCA Số 03 Tiếng Trung (48 câu)
+# Đáp án & Hướng dẫn giải chi tiết — File 46: Đề thi thử CSCA Số 03 Tiếng Trung (48 câu)
 
 > Dùng cho `46_[DE-ZH]_De_thi_thu_CSCA_So_03.pdf` (`CSCA 数学模拟卷 3` — file gốc có đáp án giải bằng Tiếng Trung trang 9–24; bảng dưới đây chuẩn hóa đầy đủ công thức, tham chiếu bài học và giải thích song ngữ Việt–Trung).
 
@@ -26,7 +26,7 @@
 
 ---
 
-## Hướng dẫn giải chi tiết 4 lớp từng câu
+## Hướng dẫn Hướng dẫn giải chi tiết từng câu
 
 ### Câu 1
 - **1. Đáp án đúng:** **B** ($\{-1, 1\}$)

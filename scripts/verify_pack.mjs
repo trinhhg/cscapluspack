@@ -184,13 +184,30 @@ if (!dataMatch) {
       }
     };
     let totalCbtQ = 0;
+    let omrCount = 0;
+    let cbtBrLeaks = 0;
+    let missingSlugs = 0;
     for (const sid of setIds) {
+      if (metaObj[sid].mode === 'omr') {
+        omrCount++;
+        fail(`Legacy OMR mode forbidden: ${sid}`);
+      }
+      const slug = metaObj[sid].slug;
+      const slugPage = slug ? path.join(OUT_ROOT, 'thi-cbt', slug, 'index.html') : '';
+      if (!slug || !fs.existsSync(slugPage)) {
+        missingSlugs++;
+        fail(`Missing full-screen CBT slug page for ${sid}: ${slugPage}`);
+      }
       const fPath = path.join(cbtDirPath, `${sid}.js`);
       if (!fs.existsSync(fPath)) {
         fail(`Missing lazy CBT file: assets/cbt/${sid}.js`);
         continue;
       }
       const raw = fs.readFileSync(fPath, 'utf8');
+      if (raw.includes('&lt;br&gt;')) {
+        cbtBrLeaks++;
+        fail(`Literal escaped &lt;br&gt; leaked in assets/cbt/${sid}.js`);
+      }
       const eqIdx = raw.indexOf('] = ');
       if (eqIdx < 0) { fail(`Malformed CBT JS: ${sid}.js`); continue; }
       const setObj = JSON.parse(raw.slice(eqIdx + 4).replace(/;\s*$/, ''));
@@ -201,7 +218,15 @@ if (!dataMatch) {
         scanCbt(`${sid}.q${q.seq}.exp`, q.explainHtml);
       }
     }
-    if (cbtMathFails === 0) pass(`CBT Bank audit passed: ${setIds.length} lazy exam sets (${totalCbtQ} questions), 0 KaTeX errors`);
+    if (!fs.existsSync(path.join(OUT_ROOT, 'thi-cbt', 'so-loi-sai', 'index.html'))) {
+      fail('Missing thi-cbt/so-loi-sai/index.html mistake runner page');
+    }
+    if (/Giải 4 [Ll]ớp/i.test(indexHtml)) {
+      fail('Legacy label "Giải 4 lớp" still present in index.html');
+    }
+    if (cbtMathFails === 0 && omrCount === 0 && cbtBrLeaks === 0 && missingSlugs === 0) {
+      pass(`CBT Bank audit passed: ${setIds.length} digital CBT exam sets (${totalCbtQ} Qs), 0 OMR, 0 <br> leaks, 0 missing slug pages, 0 KaTeX errors`);
+    }
   }
 }
 
@@ -230,7 +255,7 @@ for (const d of DAYS) {
     }
   }
 }
-if (missingSols === 0) pass('100% exercise/exam files across curriculum have valid built 4-layer solutions');
+if (missingSols === 0) pass('100% exercise/exam files across curriculum have valid built Hướng dẫn giải solutions');
 
 // Watermark hygiene across filenames & generated text
 const wmRegex = /(Subscribe to DeepL|Made in Azerbaijan|Loigiaihay|0334360203|EliteXCSCA|Nguyễn Hải Hà|Nguyen Hai Ha|阮海哈|Đỗ Đức Thịnh|của Mạnh|Tiu-Toán-Trung)/i;
@@ -340,9 +365,11 @@ if (IS_WEB) {
   } else {
     pass(`Cloudflare Pages size check passed: all ${allFiles.length} files in web_dist/ are < 25 MiB`);
   }
-  const has48 = allFiles.some((f) => path.basename(f).startsWith('48_') && !path.basename(f).includes('Muc_luc'));
-  if (has48) fail('Oversized #48 PDF must NOT be inside web_dist/');
-  else pass('Oversized #48 PDF cleanly excluded from web_dist/ (served via GitHub Release link)');
+  const has48Raw = allFiles.some((f) => path.basename(f) === '48_[ZH]_Giao_trinh_Toan_CSCA_Tinh_giang_tinh_luyen.pdf');
+  const split48Ok = ['48a_', '48b_', '48c_'].every((p) => allFiles.some((f) => path.basename(f).startsWith(p)));
+  if (has48Raw) fail('Unsplit oversized #48 PDF must NOT be inside web_dist/');
+  else if (!split48Ok) fail('Split #48a/#48b/#48c PDFs missing from web_dist/');
+  else pass('Split #48a/#48b/#48c (<25 MiB) verified directly inside web_dist/ (zero 404)');
 } else {
   if (!fs.existsSync(ZIP_OUT)) {
     fail(`Missing ZIP file: ${ZIP_OUT}`);

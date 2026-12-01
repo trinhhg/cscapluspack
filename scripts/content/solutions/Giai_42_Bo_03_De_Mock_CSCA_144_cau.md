@@ -1,6 +1,6 @@
-# Đáp án & Hướng dẫn giải chi tiết (4 Lớp) — File 42 & 42B: Bộ 03 Đề Mock CSCA (144 câu)
+# Đáp án & Hướng dẫn giải chi tiết — File 42 & 42B: Bộ 03 Đề Mock CSCA (144 câu)
 
-> Dùng chung cho `42_[DE-EN]_Bo_03_De_Mock_CSCA_kem_dap_an.pdf`, `42_[ZH-VI]_Bo_03_De_Mock_CSCA_144_cau.pdf` và Phần III của `47_[DE-ZH]_Tuyen_tap_De_thi_thu_CSCA_Tong_hop.pdf`. Toàn bộ **144 câu** (Mock 1 mức 65, Mock 2 mức 75, Mock 3 mức 85) đều có đủ 4 lớp, gắn mã **Sổ tay 02** và **mẹo tính tay không máy tính**.
+> Dùng chung cho `42_[DE-EN]_Bo_03_De_Mock_CSCA_kem_dap_an.pdf`, `42_[ZH-VI]_Bo_03_De_Mock_CSCA_144_cau.pdf` và Phần III của `47_[DE-ZH]_Tuyen_tap_De_thi_thu_CSCA_Tong_hop.pdf`. Toàn bộ **144 câu** (Mock 1 mức 65, Mock 2 mức 75, Mock 3 mức 85) đều có đủ chi tiết, gắn mã **Sổ tay 02** và **mẹo tính tay không máy tính**.
 
 ---
 
@@ -23,7 +23,7 @@
 
 ---
 
-## Phần I: Giải chi tiết 4 lớp — Đề Mock 1 (48 Câu)
+## Phần I: Hướng dẫn giải chi tiết — Đề Mock 1 (48 Câu)
 
 ### M1.1–M1.10 (Tập hợp & Bất đẳng thức)
 1. **ĐA: C** ($0$) · `偶数` (*ǒushù*: số chẵn), `交集` ($\cap$) · **Sổ tay 02 — Mục 2.1, CT #3** · $A=\{-1,0,1,2,3\} \cap \text{chẵn} = \{0,2\} \implies 0$ thuộc $A \cap B$.
@@ -83,7 +83,7 @@
 
 ---
 
-## Phần II: Giải chi tiết 4 lớp — Đề Mock 2 (48 Câu)
+## Phần II: Hướng dẫn giải chi tiết — Đề Mock 2 (48 Câu)
 
 ### M2.1–M2.10 (Tập hợp & Bất đẳng thức)
 1. **ĐA: B** ($0$) · `偶数`, `交集` · **Mục 2.1, CT #3** · $A = \{-2,-1,0,1,2\}$, giao số chẵn là $\{-2, 0, 2\} \implies 0$ (B).
@@ -143,7 +143,7 @@
 
 ---
 
-## Phần III: Giải chi tiết 4 lớp — Đề Mock 3 (48 Câu)
+## Phần III: Hướng dẫn giải chi tiết — Đề Mock 3 (48 Câu)
 
 ### M3.1–M3.10 (Tập hợp & Bất đẳng thức)
 1. **ĐA: A/B** ($1$ hoặc $0$) · `交集` · **Mục 2.1, CT #3** · $A=(-1,3)$, $B=\{0,1,2,3,4\} \implies A \cap B = \{0, 1, 2\}$.

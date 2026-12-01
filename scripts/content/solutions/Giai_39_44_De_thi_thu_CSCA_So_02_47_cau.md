@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải chi tiết (4 Lớp) — File 39 & 44: Đề thi thử CSCA Số 02 (47 câu)
+# Đáp án & Hướng dẫn giải chi tiết — File 39 & 44: Đề thi thử CSCA Số 02 (47 câu)
 
 > Dùng cho `39_[DE-EN]_De_thi_thu_CSCA_Tong_hop_02.pdf`, `44_[GIAI-VI]_Ghi_chu_chua_De_tong_hop_02.pdf` và phần đề Tiếng Trung tương ứng ở cuối `47_[DE-ZH]_Tuyen_tap_De_thi_thu_CSCA_Tong_hop.pdf` (trang 60–66).
 
@@ -29,7 +29,7 @@
 
 ---
 
-## Hướng dẫn giải chi tiết 4 lớp từng câu
+## Hướng dẫn Hướng dẫn giải chi tiết từng câu
 
 ### Câu 1
 - **1. Đáp án đúng:** **A** ($\{1\}$)

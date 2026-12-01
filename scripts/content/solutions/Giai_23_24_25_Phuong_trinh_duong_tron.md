@@ -1,6 +1,6 @@
-# Đáp án & Hướng dẫn giải 4 lớp — File 23, 24 & 25: Phương trình đường tròn (57 câu)
+# Đáp án & Hướng dẫn Hướng dẫn giải — File 23, 24 & 25: Phương trình đường tròn (57 câu)
 
-> Bao gồm lời giải chi tiết 4 lớp cho:
+> Bao gồm lời Hướng dẫn giải chi tiết cho:
 > - **Phần A (17 câu):** `23_[VI]_Phuong_trinh_duong_tron.pdf` & `24_[EN]_Phuong_trinh_duong_tron.pdf` (cùng 17 câu VI–EN).
 > - **Phần B (40 câu):** `25_[ZH]_Bai_tap_Phuong_trinh_duong_tron.pdf` (bản tiếng Trung đã được chế bản sạch).
 

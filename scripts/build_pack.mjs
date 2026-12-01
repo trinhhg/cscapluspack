@@ -14,6 +14,7 @@ import {
 import { buildDashboardHtml } from './lib/build_dashboard.mjs';
 import { getFormulasForDay, buildSolutionFormulaBlockMd } from './lib/handbook_index.mjs';
 import { buildCbtBank } from './lib/cbt_builder.mjs';
+import { buildCbtPages } from './lib/build_cbt_pages.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -151,7 +152,7 @@ for (const sf of solutionFilesOnDisk) {
     mdName: sf,
     mdContent: mdText,
     title: firstHeading,
-    breadcrumb: 'Kho Lời Giải 4 Lớp • CSCA 75+',
+    breadcrumb: 'Kho Hướng Dẫn Giải • CSCA 75+',
     assetPrefix: '../assets',
     backHref: '../index.html'
   });
@@ -304,7 +305,7 @@ function buildDayMarkdown(d, filesForRoute, routeLabel, routeKey) {
 
   const formatFileRow = (m, stepTag) => {
     const ansCell = m.solRelFromRoot
-      ? `${m.ansStatus} — [Xem lời giải 4 lớp](../../${encodeURI(m.solRelFromRoot)})`
+      ? `${m.ansStatus} — [Xem hướng dẫn giải](../../${encodeURI(m.solRelFromRoot)})`
       : m.ansStatus;
     const pgTxt = m.pages ? `${m.pages} tr • ` : '';
     const fileHref = IS_WEB
@@ -350,7 +351,7 @@ function buildDayMarkdown(d, filesForRoute, routeLabel, routeKey) {
   }
 
   if (d.solutionFiles && d.solutionFiles.length > 0) {
-    mdLines.push(`### Kho Đáp án & Hướng dẫn giải 4 lớp dùng trong ngày`);
+    mdLines.push(`### Kho Đáp án & Hướng dẫn Hướng dẫn giải dùng trong ngày`);
     for (const sf of d.solutionFiles) {
       mdLines.push(`- [Dap_an_va_Loi_giai/${sf}](../../Dap_an_va_Loi_giai/${encodeURI(sf)})`);
     }
@@ -380,7 +381,7 @@ function buildDayMarkdown(d, filesForRoute, routeLabel, routeKey) {
     `## Checklist chốt ngày`,
     `- [ ] Đã đọc Mục Công thức Sổ tay \`02\` và thực hành mẹo tính tay không máy tính`,
     `- [ ] Đã hoàn thành định mức bài tập và đạt KPI (${d.kpi.passScore})`,
-    d.checkpointFile ? `- [ ] Đã hoàn thành và đạt KPI bài kiểm tra Checkpoint` : `- [ ] Đã đối chiếu lời giải 4 lớp & ghi chú lại các câu làm sai`,
+    d.checkpointFile ? `- [ ] Đã hoàn thành và đạt KPI bài kiểm tra Checkpoint` : `- [ ] Đã đối chiếu lời Hướng dẫn giải & ghi chú lại các câu làm sai`,
     `- [ ] Đã ôn và gõ kiểm tra ${dayVocab.length} từ vựng của Ngày ${String(d.day).padStart(2, '0')}`,
     '',
     `---`,
@@ -538,7 +539,7 @@ const linkTarget = (r) => (r.isExternalOnWeb ? r.externalUrl : `./${encodeURI(r.
 const readmeMd = [
   `# Lộ trình 21 Ngày Tự Học Toán CSCA 75+ (Phiên bản Thi Tiếng Trung & Không Máy Tính)`,
   '',
-  `> Đóng gói đầy đủ **${allRecords.length} tài liệu học tập** (gồm \`01\`–\`51\` đã chế bản sạch + **${bilingualCount} PDF Song ngữ Trung–Việt**) + **${solutionFilesOnDisk.length} file Giải chi tiết 4 lớp** (phủ 100% file có câu hỏi) + **4 Checkpoint** + **Sổ tay 136 CT & Cẩm nang Tính tay** + **2 bản Từ vựng (${VOCAB.length} từ tổng hợp + theo từng ngày)** + **50 Mẫu câu ZH**.`,
+  `> Đóng gói đầy đủ **${allRecords.length} tài liệu học tập** (gồm \`01\`–\`51\` đã chế bản sạch + **${bilingualCount} PDF Song ngữ Trung–Việt**) + **${solutionFilesOnDisk.length} file Hướng dẫn giải chi tiết** (phủ 100% file có câu hỏi) + **4 Checkpoint** + **Sổ tay 136 CT & Cẩm nang Tính tay** + **2 bản Từ vựng (${VOCAB.length} từ tổng hợp + theo từng ngày)** + **50 Mẫu câu ZH**.`,
   '',
   `## Bắt đầu nhanh trong 3 bước`,
   `1. **Mở giao diện học tập tổng hợp:** Truy cập [\`index.html\`](./index.html) — hỗ trợ chuyển **Đủ 3 Ngôn ngữ ↔ Việt–Trung**, thanh nhảy nhanh 21 ngày, Sổ tay \`02\` & Mẹo tính tay từng ngày, **${VOCAB.length} từ vựng + Pinyin**, đồng hồ thi **60:00** và Modal Reader.`,
@@ -557,7 +558,7 @@ const readmeMd = [
   `## Mục lục nhanh`,
   `- [📚 Phân loại theo Kiến thức / Chuyên đề](./00_Phan_loai_theo_kien_thuc.md)`,
   `- [🌐 Phân loại theo Ngôn ngữ (ZH–VI / VI / ZH / EN / IMG)](./00_Phan_loai_theo_ngon_ngu.md)`,
-  `- [📝 Kho ${solutionFilesOnDisk.length} file Đáp án & Giải chi tiết 4 Lớp](./Dap_an_va_Loi_giai/Giai_38_40_43_49_51_De_thi_that_12_2025_48_cau.md)`,
+  `- [📝 Kho ${solutionFilesOnDisk.length} file Đáp án & Hướng dẫn giải chi tiết](./Dap_an_va_Loi_giai/Giai_38_40_43_49_51_De_thi_that_12_2025_48_cau.md)`,
   '',
   `## Bản đồ lộ trình & KPI 21 ngày`,
   `| Ngày | Bài học | KPI Ngưỡng Đạt | Chi tiết (3 Ngôn ngữ) | Chi tiết (Việt–Trung) |`,
@@ -630,7 +631,7 @@ for (const b of langBuckets) {
   const list = allRecords.filter((r) => r.lang === b.key);
   if (list.length === 0) continue;
   langLines.push(`## ${b.label} — ${list.length} file`);
-  langLines.push(`| STT | File học tập | Chuyên đề | Vai trò | Ngày học | Giải 4 lớp |`);
+  langLines.push(`| STT | File học tập | Chuyên đề | Vai trò | Ngày học | Hướng dẫn giải |`);
   langLines.push(`| :---: | :--- | :--- | :--- | :---: | :--- |`);
   for (const r of list) {
     const solCell = r.solRelFromRoot ? `[Mở lời giải](./${encodeURI(r.solRelFromRoot)})` : r.ansStatus;
@@ -658,6 +659,7 @@ for (const [id, setObj] of Object.entries(cbtBank)) {
   cbtMeta[id] = {
     id: setObj.id,
     mode: setObj.mode,
+    slug: setObj.slug,
     count: (setObj.questions || []).length,
     timeMin: setObj.timeMin || 45,
     title: setObj.title
@@ -673,6 +675,20 @@ fs.writeFileSync(
   `window.CSCA_CBT_META = ${JSON.stringify(cbtMeta)};\n`,
   'utf8'
 );
+
+// Generate full-screen static CBT exam pages under thi-cbt/<slug>/index.html + thi-cbt/so-loi-sai/index.html
+const cbtPageCount = buildCbtPages(OUT_ROOT, cbtBank, { days: DAYS });
+
+// Clean static folder/query routing on Cloudflare Pages
+if (IS_WEB) {
+  const redirects = [
+    ...DAYS.map((d) => `/ngay-${String(d.day).padStart(2, '0')} /index.html?ngay=${d.folder} 200`),
+    ...DAYS.map((d) => `/${d.folder} /index.html?ngay=${d.folder} 200`),
+    '/so-loi-sai /index.html?view=mistakes 200',
+    '/tu-vung /index.html?view=vocab 200'
+  ].join('\n') + '\n';
+  fs.writeFileSync(path.join(OUT_ROOT, '_redirects'), redirects, 'utf8');
+}
 
 const dashboardPayload = {
   isWebTarget: IS_WEB,

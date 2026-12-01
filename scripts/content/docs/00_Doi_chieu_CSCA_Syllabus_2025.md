@@ -1,6 +1,6 @@
 # Đối Chiếu 100% Đề Cương Chính Thức CSCA Toán 2025 (考纲对照表)
 
-> **Mục đích:** Giúp bạn kiểm chứng 100% nội dung trong **CSCA Mathematics Examination Syllabus (2025 Edition)** (trích từ tài liệu gốc `49` trang 8–9 và `45` trang 5–6) đều đã có tài liệu, bài giảng, lời giải 4 lớp và bộ câu hỏi Song ngữ Trung–Việt trong **Lộ trình 21 ngày** — không sót bất kỳ chuyên đề nào!
+> **Mục đích:** Giúp bạn kiểm chứng 100% nội dung trong **CSCA Mathematics Examination Syllabus (2025 Edition)** (trích từ tài liệu gốc `49` trang 8–9 và `45` trang 5–6) đều đã có tài liệu, bài giảng, lời Hướng dẫn giải và bộ câu hỏi Song ngữ Trung–Việt trong **Lộ trình 21 ngày** — không sót bất kỳ chuyên đề nào!
 
 ---
 
@@ -19,7 +19,7 @@
 
 ## 2. Bảng đối chiếu chi tiết từng mục Syllabus $\leftrightarrow$ Lộ trình 21 Ngày
 
-| Học phần (Syllabus 2025) | Mục kiến thức chính thức (`考纲细目`) | Ngày học | Tài liệu cốt lõi (VI / ZH–VI) | Kho Giải 4 lớp / Đáp án |
+| Học phần (Syllabus 2025) | Mục kiến thức chính thức (`考纲细目`) | Ngày học | Tài liệu cốt lõi (VI / ZH–VI) | Kho Hướng dẫn giải / Đáp án |
 | :--- | :--- | :---: | :--- | :--- |
 | **I. Tập hợp & BĐT** (`集合与不等式`) | Định nghĩa, ký hiệu $\mathbb{N,Z,Q,R}$, $\in, \subseteq$, phép toán $\cap, \cup, \complement$ | **Ngày 01–02** | `01`, `03`, `04_[ZH]` (chế bản sạch) | Đáp án có sẵn + `31` (Tuần 1) |
 | **I. Tập hợp & BĐT** | Tính chất BĐT, BĐT AM–GM, giải BPT bậc 2, BPT phân thức, GTTĐ | **Ngày 03** | `02`, `05`, `06_[ZH]` (chế bản sạch) | `Giai_05_06`, `Bai_kiem_tra_Moc_01` |

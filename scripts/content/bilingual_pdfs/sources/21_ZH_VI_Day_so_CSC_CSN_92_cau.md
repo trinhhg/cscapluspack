@@ -1,6 +1,6 @@
 # 数列、等差数列与等比数列专项（92题）· Dãy số, Cấp số cộng & Cấp số nhân (Song ngữ ZH – VI)
 
-> **Tài liệu song ngữ Trung – Việt** biên soạn đầy đủ từ `21_[VI]_On_tap_chuong_Day_so.pdf` gồm **92 câu** (Bài 1: 20 câu + Bài 2: 32 câu + Bài 3: 40 câu). Tra giải 4 lớp chi tiết tại `Giai_21_Day_so_CSC_CSN_92_cau.md`.
+> **Tài liệu song ngữ Trung – Việt** biên soạn đầy đủ từ `21_[VI]_On_tap_chuong_Day_so.pdf` gồm **92 câu** (Bài 1: 20 câu + Bài 2: 32 câu + Bài 3: 40 câu). Tra Hướng dẫn giải chi tiết tại `Giai_21_Day_so_CSC_CSN_92_cau.md`.
 
 ---
 

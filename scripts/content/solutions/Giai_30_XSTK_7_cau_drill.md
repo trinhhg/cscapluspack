@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải chi tiết (4 Lớp) — File 30: Xác suất & Thống kê (7 câu drill)
+# Đáp án & Hướng dẫn giải chi tiết — File 30: Xác suất & Thống kê (7 câu drill)
 
 > Dùng cho `30_[VI]_Xac_suat_Thong_ke_Ly_thuyet_va_Bai_tap.pdf` (Phần III cuối file, sau 5 ví dụ đã có lời giải ở Phần I–II).
 
@@ -21,7 +21,7 @@
 
 ---
 
-## Hướng dẫn giải chi tiết 4 lớp từng câu
+## Hướng dẫn Hướng dẫn giải chi tiết từng câu
 
 ### Câu 1
 - **1. Đáp án đúng:** **D** ($36$)

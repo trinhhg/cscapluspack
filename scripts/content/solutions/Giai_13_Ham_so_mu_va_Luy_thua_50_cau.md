@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải chi tiết (4 Lớp) — File 13: Hàm số mũ & Hàm lũy thừa (50 câu)
+# Đáp án & Hướng dẫn giải chi tiết — File 13: Hàm số mũ & Hàm lũy thừa (50 câu)
 
 > Dùng cho `13_[EN]_Bai_tap_Ham_so_mu_va_Luy_thua.pdf` (và bản song ngữ `13_[ZH-VI]_Ham_so_mu_va_Luy_thua_50_cau.pdf`).
 
@@ -31,7 +31,7 @@
 
 ---
 
-## Hướng dẫn giải chi tiết 4 lớp từng câu
+## Hướng dẫn Hướng dẫn giải chi tiết từng câu
 
 ### Câu 1
 - **1. Đáp án đúng:** **C** ($\mathbb{R}$)

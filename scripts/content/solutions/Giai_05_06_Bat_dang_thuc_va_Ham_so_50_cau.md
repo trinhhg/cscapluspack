@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải chi tiết (4 Lớp) — File 05 & 06: Bất đẳng thức & Hàm số (50 câu)
+# Đáp án & Hướng dẫn giải chi tiết — File 05 & 06: Bất đẳng thức & Hàm số (50 câu)
 
 > Dùng chung cho `05_[EN]_Bai_tap_Bat_dang_thuc_va_Ham_so_50_cau.pdf` và `06_[ZH]_Bai_tap_Bat_dang_thuc_va_Ham_so.pdf` (cùng bộ 50 câu song ngữ Anh – Trung).
 
@@ -30,7 +30,7 @@
 
 ---
 
-## Hướng dẫn giải chi tiết 4 lớp từng câu
+## Hướng dẫn Hướng dẫn giải chi tiết từng câu
 
 ### Câu 1
 - **1. Đáp án đúng:** **A** ($\{2, 3\}$)

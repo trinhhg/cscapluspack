@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải 4 lớp — File 21: Dãy số, Cấp số cộng & Cấp số nhân (92 câu)
+# Đáp án & Hướng dẫn Hướng dẫn giải — File 21: Dãy số, Cấp số cộng & Cấp số nhân (92 câu)
 
 > Dùng cho `21_[VI]_On_tap_chuong_Day_so.pdf` và bản song ngữ `21_[ZH-VI]_Day_so_CSC_CSN_92_cau.pdf`. Gồm 3 bài: Bài 1 (Dãy số — 20 câu), Bài 2 (Cấp số cộng — 32 câu), Bài 3 (Cấp số nhân — 40 câu).
 

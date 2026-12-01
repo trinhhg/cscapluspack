@@ -1,6 +1,6 @@
 # 概率与统计专题（期望·方差·古典概型）· Xác suất & Thống kê (Lý thuyết & 7 câu Drill)
 
-> **Tài liệu song ngữ Trung – Việt** biên soạn từ `30_[VI]_Xac_suat_Thong_ke_Ly_thuyet_va_7_cau_drill.pdf`. Tra giải chi tiết 4 lớp tại `Giai_30_XSTK_7_cau_drill.md`.
+> **Tài liệu song ngữ Trung – Việt** biên soạn từ `30_[VI]_Xac_suat_Thong_ke_Ly_thuyet_va_7_cau_drill.pdf`. Tra Hướng dẫn giải chi tiết tại `Giai_30_XSTK_7_cau_drill.md`.
 
 ---
 

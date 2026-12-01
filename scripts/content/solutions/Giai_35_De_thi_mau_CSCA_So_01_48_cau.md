@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải chi tiết (4 Lớp) — File 35 & 35B: Đề thi mẫu CSCA Số 01 (48 câu)
+# Đáp án & Hướng dẫn giải chi tiết — File 35 & 35B: Đề thi mẫu CSCA Số 01 (48 câu)
 
 > Dùng chung cho `35_[DE-EN]_De_thi_mau_CSCA_So_01.pdf`, `35_[ZH-VI]_De_thi_mau_CSCA_So_01_48_cau.pdf` và `36_[GIAI-EN]_Loi_giai_De_mau_CSCA_So_01.pdf`. Toàn bộ lời giải đã tích hợp **mã Công thức Sổ tay 02** và **mẹo tính tay không máy tính**.
 
@@ -19,7 +19,7 @@
 
 ---
 
-## Hướng dẫn giải chi tiết 4 lớp (Câu 1 – Câu 48)
+## Hướng dẫn Hướng dẫn giải chi tiết (Câu 1 – Câu 48)
 
 ### Câu 1
 - **1. Đáp án đúng:** **D** ($\{-1, 0, 1, 2, 3\}$)

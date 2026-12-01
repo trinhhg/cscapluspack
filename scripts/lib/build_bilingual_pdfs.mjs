@@ -26,6 +26,8 @@ export function buildPdfHtml({ title, subtitle = '', badge = 'CSCA MATH 75+', bo
     margin: ${compact ? '9mm 10mm 10mm 10mm' : '15mm 14mm 16mm 14mm'};
   }
   * { box-sizing: border-box; }
+  .katex { white-space: nowrap; font-size: 0.98em; }
+  p, li, td, .li-main, .li-sub { overflow-wrap: break-word; }
   html, body {
     margin: 0; padding: 0;
     background: #ffffff;

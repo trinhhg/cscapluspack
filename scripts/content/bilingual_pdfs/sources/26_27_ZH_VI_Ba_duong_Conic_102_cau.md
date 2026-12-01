@@ -1,6 +1,6 @@
 # 圆锥曲线专项训练（102题：椭圆·双曲线·抛物线）· Ba đường Conic (Song ngữ ZH – VI)
 
-> **Tài liệu song ngữ Trung – Việt** biên soạn đầy đủ từ `26_[VI]_Ba_duong_Conic_Ly_thuyet_va_Bai_tap.pdf` & `27_[EN]_Bai_tap_Ba_duong_Conic.pdf` (**102 câu** chia thành 4 dạng: Elip nhận dạng 24, PT Elip 22, Hypebol 35, Parabol 21). Tra giải 4 lớp chi tiết tại `Giai_26_27_Ba_duong_Conic.md`.
+> **Tài liệu song ngữ Trung – Việt** biên soạn đầy đủ từ `26_[VI]_Ba_duong_Conic_Ly_thuyet_va_Bai_tap.pdf` & `27_[EN]_Bai_tap_Ba_duong_Conic.pdf` (**102 câu** chia thành 4 dạng: Elip nhận dạng 24, PT Elip 22, Hypebol 35, Parabol 21). Tra Hướng dẫn giải chi tiết tại `Giai_26_27_Ba_duong_Conic.md`.
 
 ---
 

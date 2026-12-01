@@ -24,6 +24,14 @@ const MANIFEST = [
     sol: 'Giai_38_40_43_49_51_De_thi_that_12_2025_48_cau.md'
   },
   {
+    src: '03B_ZH_VI_Tap_hop_Ly_thuyet_va_24_cau.md',
+    outFile: '03_[ZH-VI]_Tap_hop_Ly_thuyet_va_24_cau.pdf',
+    title: '集合与集合运算（核心理论 + 24道精选题 · 中越双语）',
+    subtitle: 'Ngày 02 · Tập hợp & Phép toán Tập hợp (Lý thuyết + 24 câu trắc nghiệm + 15 tự luận · Song ngữ ZH–VI)',
+    badge: 'NGÀY 02 · SONG NGỮ ZH–VI',
+    sol: 'Giai_03_04_Tap_hop_va_Phep_toan_tap_hop.md'
+  },
+  {
     src: '09_ZH_VI_Tinh_don_dieu_49_cau.md',
     outFile: '09_[ZH-VI]_Tinh_don_dieu_49_cau.pdf',
     title: '函数的单调性基础训练（49题 · 中越双语）',
@@ -161,6 +169,33 @@ const MANIFEST = [
     title: '《CSCA数学8套模拟卷》双语目录与页码指南（File 45）',
     subtitle: 'Ngày 18 · Hướng dẫn tra cứu nhanh Bộ 08 Đề Tiếng Việt & Tiếng Trung (244 trang — Lệch +1 trang PDF)',
     badge: 'NGÀY 18 · GUIDE FILE 45'
+  },
+  ...Array.from({ length: 8 }, (_, idx) => {
+    const n = String(idx + 1).padStart(2, '0');
+    return {
+      src: `45_${n}_ZH_VI_Bo_08_De_So_${n}.md`,
+      outFile: `45_${n}_[ZH-VI]_Bo_08_De_So_${n}.pdf`,
+      title: `CSCA 数学模拟试卷 ${idx + 1}（48题完整版 · Bộ 08 Đề Tự Luyện）`,
+      subtitle: `Ngày 18 · Bộ 08 Đề Tự Luyện CSCA — Đề Số ${n} (48 câu Tiếng Trung chuẩn + Bảng ĐA)`,
+      badge: `NGÀY 18 · ĐỀ ${n} (48 CÂU)`,
+      sol: `Giai_45_${n}_Bo_08_De_So_${n}.md`
+    };
+  }),
+  {
+    src: '46_ZH_VI_De_thi_thu_CSCA_So_03_48_cau.md',
+    outFile: '46_[ZH-VI]_De_thi_thu_CSCA_So_03_48_cau.pdf',
+    title: 'CSCA 数学模拟卷 3（48题完整版 · 中越双语清洁版）',
+    subtitle: 'Ngày 19 · Đề thi thử CSCA Số 03 Tiếng Trung (48 câu chuẩn KaTeX + Bảng ĐA · Từ File 46)',
+    badge: 'NGÀY 19 · SONG NGỮ ZH–VI',
+    sol: 'Giai_46_De_thi_thu_CSCA_So_03_ZH.md'
+  },
+  {
+    src: '50_ZH_VI_De_thi_that_03_2026_48_cau.md',
+    outFile: '50_[ZH-VI]_De_thi_that_03_2026_48_cau.pdf',
+    title: '2026年3月 CSCA 数学真题（48题 · 中越双语清洁版）',
+    subtitle: 'Ngày 20 · Đề thi thật CSCA Tháng 03/2026 (48 câu sạch watermark + Bảng ĐA · Từ File 50)',
+    badge: 'NGÀY 20 · ĐỀ THẬT 03/2026',
+    sol: 'Giai_50_De_thi_that_03_2026_48_cau.md'
   },
   {
     src: '48_ZH_VI_Muc_luc_Giao_trinh_202p.md',

@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải chi tiết (4 Lớp) — File 41: Đề thi thử CSCA Số 03 (47 câu)
+# Đáp án & Hướng dẫn giải chi tiết — File 41: Đề thi thử CSCA Số 03 (47 câu)
 
 > Dùng cho `41_[DE-EN]_De_thi_thu_CSCA_Tong_hop_03.pdf` (lưu ý PDF gốc đánh số nhảy từ Câu 14 sang Câu 16, thiếu Câu 15).
 
@@ -26,7 +26,7 @@
 
 ---
 
-## Hướng dẫn giải chi tiết 4 lớp từng câu
+## Hướng dẫn Hướng dẫn giải chi tiết từng câu
 
 ### Câu 1
 - **1. Đáp án đúng:** **A** ($A \subset B$)

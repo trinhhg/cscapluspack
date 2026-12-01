@@ -1,6 +1,6 @@
 # CSCA 数学全面综合复习（2024复旦·2025交大·样题，77题）· Ôn tập Tổng hợp CSCA (Song ngữ ZH – VI)
 
-> **Tài liệu song ngữ Trung – Việt** biên soạn sạch đẹp từ `32_[EN]_On_tap_tong_hop_kien_thuc_CSCA.pdf` và `33_[EN]_On_tap_tong_hop_kien_thuc_CSCA_ban_2.pdf` (trùng nội dung, 13 chuyên đề, tổng **77 câu**). Tra giải 4 lớp chi tiết tại `Giai_32_33_On_tap_tong_hop_CSCA.md`.
+> **Tài liệu song ngữ Trung – Việt** biên soạn sạch đẹp từ `32_[EN]_On_tap_tong_hop_kien_thuc_CSCA.pdf` và `33_[EN]_On_tap_tong_hop_kien_thuc_CSCA_ban_2.pdf` (trùng nội dung, 13 chuyên đề, tổng **77 câu**). Tra Hướng dẫn giải chi tiết tại `Giai_32_33_On_tap_tong_hop_CSCA.md`.
 
 ---
 

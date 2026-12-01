@@ -1,6 +1,6 @@
 # 任意角的三角函数（14题）· Giá trị lượng giác của 1 góc (Song ngữ ZH – VI)
 
-> **Tài liệu song ngữ Trung – Việt** biên soạn từ `15_[VI]_Gia_tri_luong_giac_cua_mot_goc.pdf` (14 câu). Giữ nguyên lý thuyết góc phần tư, bảng giá trị đặc biệt và 100% số câu hỏi. Tra giải 4 lớp chi tiết tại `Giai_15_Gia_tri_luong_giac_14_cau.md`.
+> **Tài liệu song ngữ Trung – Việt** biên soạn từ `15_[VI]_Gia_tri_luong_giac_cua_mot_goc.pdf` (14 câu). Giữ nguyên lý thuyết góc phần tư, bảng giá trị đặc biệt và 100% số câu hỏi. Tra Hướng dẫn giải chi tiết tại `Giai_15_Gia_tri_luong_giac_14_cau.md`.
 
 ---
 

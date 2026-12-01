@@ -1,5 +1,5 @@
 > **Bản số hóa sạch (Không watermark) — Đề thi thật CSCA Ngày 21/12/2025 (48 câu Song ngữ Anh – Trung) & Đề cương Chính thức CSCA Math Syllabus 2025**  
-> Giải chi tiết 4 lớp xem tại `Dap_an_va_Loi_giai/Giai_38_40_43_49_51_De_thi_that_12_2025_48_cau.md`.
+> Hướng dẫn giải chi tiết xem tại `Dap_an_va_Loi_giai/Giai_38_40_43_49_51_De_thi_that_12_2025_48_cau.md`.
 
 ---
 

@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải 4 lớp — File 16: Hàm số & Phương trình lượng giác (72 câu)
+# Đáp án & Hướng dẫn Hướng dẫn giải — File 16: Hàm số & Phương trình lượng giác (72 câu)
 
 > Dùng cho `16_[VI]_Chuong_1_Ham_so_luong_giac.pdf` và bản song ngữ `16_[ZH-VI]_Ham_so_va_PT_luong_giac_72_cau.pdf`. Gồm 4 phần: Phần 1 (Bài 1: Giá trị LG — 25 câu), Phần 2 (Bài 2 Dạng 1: Rút gọn — 13 câu), Phần 3 (Bài 2 Dạng 2: Giá trị biểu thức — 10 câu), Phần 4 (Bài 4: PTLG cơ bản — 24 câu).
 

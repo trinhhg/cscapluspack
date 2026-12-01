@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải 4 lớp — File 31: Weekly Drills (Weeks 1–6, 85 câu)
+# Đáp án & Hướng dẫn Hướng dẫn giải — File 31: Weekly Drills (Weeks 1–6, 85 câu)
 
 > Dùng cho `31_[EN]_Bai_tap_tuan_6_Chuong_trong_tam.pdf` và bản song ngữ `31_[ZH-VI]_Weekly_Drills_6_tuan_85_cau.pdf`.
 

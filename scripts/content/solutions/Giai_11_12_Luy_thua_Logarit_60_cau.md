@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải chi tiết (4 Lớp) — File 11 & 12: Lũy thừa & Logarit (60 câu)
+# Đáp án & Hướng dẫn giải chi tiết — File 11 & 12: Lũy thừa & Logarit (60 câu)
 
 > Dùng chung cho `11_[VI]_Ham_so_mu_va_Logarit_Phan_01.pdf`, `12_[VI]_Ham_so_mu_va_Logarit_Phan_02.pdf` và bản song ngữ `11_12_[ZH-VI]_Luy_thua_Logarit_60_cau.pdf` (Bài 01 Lũy thừa 24 câu + Bài 02 Logarit 25 câu + Bài 03 TXĐ Mũ & Logarit 11 câu).
 

@@ -93,7 +93,7 @@ const TACTICAL_PDFS = [
     src: '00_Doi_chieu_CSCA_Syllabus_2025.md',
     outFile: '00_Doi_chieu_CSCA_Syllabus_2025.pdf',
     title: 'Bảng Đối Chiếu 100% Đề Cương Chính Thức CSCA Toán 2025',
-    subtitle: 'Mapping CSCA Syllabus 2025 ↔ Lộ trình 21 Ngày, Kho Giải 4 Lớp & Bù lỗ hổng Giáo trình 48',
+    subtitle: 'Mapping CSCA Syllabus 2025 ↔ Lộ trình 21 Ngày, Kho Hướng dẫn giải & Bù lỗ hổng Giáo trình 48',
     badge: 'TÀI LIỆU CHIẾN THUẬT #02',
     compact: false
   },

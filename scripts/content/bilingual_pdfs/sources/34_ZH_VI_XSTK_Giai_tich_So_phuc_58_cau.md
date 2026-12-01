@@ -1,6 +1,6 @@
 # 概率统计、微积分与复数补充训练（58题）· XSTK, Giải tích & Số phức (Song ngữ ZH – VI)
 
-> **Tài liệu song ngữ Trung – Việt** biên soạn từ `34_[EN]_Bo_sung_XSTK_Giai_tich_So_phuc.pdf` (**58 câu**: XSTK 20, Giải tích/Đạo hàm 19 [bản gốc nhảy qua câu 13], Số phức 19 [bản gốc nhảy qua câu 3]). Tra giải 4 lớp chi tiết tại `Giai_34_Bo_sung_XSTK_Giai_tich_So_phuc.md`.
+> **Tài liệu song ngữ Trung – Việt** biên soạn từ `34_[EN]_Bo_sung_XSTK_Giai_tich_So_phuc.pdf` (**58 câu**: XSTK 20, Giải tích/Đạo hàm 19 [bản gốc nhảy qua câu 13], Số phức 19 [bản gốc nhảy qua câu 3]). Tra Hướng dẫn giải chi tiết tại `Giai_34_Bo_sung_XSTK_Giai_tich_So_phuc.md`.
 
 ---
 

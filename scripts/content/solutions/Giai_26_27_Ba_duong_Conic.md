@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải 4 lớp — File 26 & 27: Ba đường Conic (102 câu)
+# Đáp án & Hướng dẫn Hướng dẫn giải — File 26 & 27: Ba đường Conic (102 câu)
 
 > Dùng chung cho `26_[VI]_Ba_duong_Conic_Ly_thuyet.pdf`, `27_[EN]_Ba_duong_Conic_Luyen_tap.pdf` và bản song ngữ `26_27_[ZH-VI]_Ba_duong_Conic_102_cau.pdf`. Gồm 4 dạng: Elip Yếu tố (24 câu), Phương trình Elip (22 câu), Hypebol (35 câu), Parabol (21 câu).
 

@@ -1,6 +1,6 @@
 # 指数函数与幂函数专项训练（50题）· Luyện tập Hàm số mũ & Hàm lũy thừa
 
-> **Tài liệu song ngữ Trung – Việt** biên soạn từ bộ đề gốc (`13_[EN]_Bai_tap_Ham_so_mu_va_Luy_thua.pdf`, 50 câu) nhằm giúp bạn làm quen mặt chữ đề thi CSCA Tiếng Trung. Giữ nguyên 100% số liệu, câu hỏi và lựa chọn A/B/C/D. Tra giải 4 lớp chi tiết tại `Giai_13_Ham_so_mu_va_Luy_thua_50_cau.md`.
+> **Tài liệu song ngữ Trung – Việt** biên soạn từ bộ đề gốc (`13_[EN]_Bai_tap_Ham_so_mu_va_Luy_thua.pdf`, 50 câu) nhằm giúp bạn làm quen mặt chữ đề thi CSCA Tiếng Trung. Giữ nguyên 100% số liệu, câu hỏi và lựa chọn A/B/C/D. Tra Hướng dẫn giải chi tiết tại `Giai_13_Ham_so_mu_va_Luy_thua_50_cau.md`.
 
 ---
 

@@ -1,4 +1,4 @@
-# Đáp án & Hướng dẫn giải chi tiết (4 Lớp) — File 09: Tính đơn điệu của hàm số cơ bản (49 câu)
+# Đáp án & Hướng dẫn giải chi tiết — File 09: Tính đơn điệu của hàm số cơ bản (49 câu)
 
 > Dùng cho `09_[EN]_Bai_tap_Tinh_don_dieu_co_ban_49_cau.pdf` (và bản song ngữ `09_[ZH-VI]_Tinh_don_dieu_co_ban_49_cau.pdf`).
 
@@ -24,7 +24,7 @@
 
 ---
 
-## Hướng dẫn giải chi tiết 4 lớp từng câu
+## Hướng dẫn Hướng dẫn giải chi tiết từng câu
 
 ### Câu 1
 - **1. Đáp án đúng:** **A** (Đồng biến — Increasing)
