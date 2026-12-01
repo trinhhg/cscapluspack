@@ -1,0 +1,193 @@
+/* 3-Layer Design Token Architecture: Primitive -> Semantic -> Component */
+:root {
+  /* Layer 1: Primitive Tokens */
+  --p-blue-50: #eff6ff;
+  --p-blue-100: #dbeafe;
+  --p-blue-500: #3b82f6;
+  --p-blue-600: #2563eb;
+  --p-blue-700: #1d4ed8;
+  --p-blue-900: #1e3a8a;
+  --p-emerald-50: #ecfdf5;
+  --p-emerald-100: #dcfce7;
+  --p-emerald-600: #16a34a;
+  --p-emerald-800: #166534;
+  --p-rose-100: #fee2e2;
+  --p-rose-600: #dc2626;
+  --p-rose-800: #991b1b;
+  --p-amber-50: #fffbeb;
+  --p-amber-100: #fef3c7;
+  --p-amber-800: #92400e;
+  --p-indigo-100: #e0e7ff;
+  --p-indigo-800: #3730a3;
+  --p-slate-50: #f8fafc;
+  --p-slate-100: #f1f5f9;
+  --p-slate-200: #e2e8f0;
+  --p-slate-400: #94a3b8;
+  --p-slate-500: #64748b;
+  --p-slate-700: #334155;
+  --p-slate-800: #1e293b;
+  --p-slate-900: #0f172a;
+  --p-slate-950: #020617;
+
+  --p-font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --p-font-zh: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+  --p-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Layer 2: Semantic Tokens (Light default) */
+  --bg-canvas: #f4f7fb;
+  --bg-surface: #ffffff;
+  --bg-surface-subtle: #f8fafc;
+  --bg-surface-hover: #f1f5f9;
+  --text-primary: #111827;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --accent-primary: var(--p-blue-600);
+  --accent-primary-hover: var(--p-blue-700);
+  --accent-soft: var(--p-blue-50);
+  --accent-fg: var(--p-blue-900);
+  --status-ok-bg: var(--p-emerald-100);
+  --status-ok-fg: var(--p-emerald-800);
+  --status-bad-bg: var(--p-rose-100);
+  --status-bad-fg: var(--p-rose-800);
+  --status-warn-bg: var(--p-amber-100);
+  --status-warn-fg: var(--p-amber-800);
+
+  /* Layer 3: Component Tokens */
+  --card-radius: 14px;
+  --pill-radius: 8px;
+  --card-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+  --hero-gradient: linear-gradient(135deg, #0f2b6d, #2563eb 58%, #0ea5e9);
+  --badge-vi-bg: var(--p-emerald-100); --badge-vi-fg: var(--p-emerald-800);
+  --badge-en-bg: var(--p-blue-100); --badge-en-fg: var(--p-blue-900);
+  --badge-zh-bg: var(--p-rose-100); --badge-zh-fg: var(--p-rose-800);
+  --badge-zhvi-bg: var(--p-indigo-100); --badge-zhvi-fg: var(--p-indigo-800);
+  --badge-img-bg: var(--p-amber-100); --badge-img-fg: var(--p-amber-800);
+  --kpi-bg: var(--p-emerald-50);
+  --kpi-border: #bbf7d0;
+  --handbook-bg: #f0f9ff;
+  --handbook-border: #bae6fd;
+  --handcalc-bg: #fffbeb;
+  --handcalc-border: #fde68a;
+  --extra-bg: #f1f5f9;
+  --extra-fg: #475569;
+  --formula-bg: var(--p-slate-50);
+  --code-bg: var(--p-slate-100);
+  --input-bg: #ffffff;
+}
+
+:root[data-theme="dark"] {
+  --bg-canvas: #0b1120;
+  --bg-surface: #111827;
+  --bg-surface-subtle: #1e293b;
+  --bg-surface-hover: #263348;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --border-subtle: #273449;
+  --border-strong: #3b4b63;
+  --accent-primary: #3b82f6;
+  --accent-primary-hover: #60a5fa;
+  --accent-soft: rgba(37, 99, 235, 0.16);
+  --accent-fg: #93c5fd;
+  --status-ok-bg: rgba(22, 163, 74, 0.2);
+  --status-ok-fg: #86efac;
+  --status-bad-bg: rgba(220, 38, 38, 0.22);
+  --status-bad-fg: #fca5a5;
+  --status-warn-bg: rgba(217, 119, 6, 0.22);
+  --status-warn-fg: #fcd34d;
+
+  --card-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  --hero-gradient: linear-gradient(135deg, #09183f, #1d4ed8 58%, #0284c7);
+  --badge-vi-bg: rgba(22, 163, 74, 0.22); --badge-vi-fg: #86efac;
+  --badge-en-bg: rgba(37, 99, 235, 0.25); --badge-en-fg: #93c5fd;
+  --badge-zh-bg: rgba(220, 38, 38, 0.24); --badge-zh-fg: #fca5a5;
+  --badge-zhvi-bg: rgba(99, 102, 241, 0.25); --badge-zhvi-fg: #c7d2fe;
+  --badge-img-bg: rgba(217, 119, 6, 0.24); --badge-img-fg: #fcd34d;
+  --kpi-bg: rgba(22, 163, 74, 0.1);
+  --kpi-border: rgba(34, 197, 94, 0.35);
+  --handbook-bg: rgba(14, 165, 233, 0.12);
+  --handbook-border: rgba(56, 189, 248, 0.32);
+  --handcalc-bg: rgba(217, 119, 6, 0.12);
+  --handcalc-border: rgba(251, 191, 36, 0.32);
+  --extra-bg: rgba(148, 163, 184, 0.16);
+  --extra-fg: #cbd5e1;
+  --formula-bg: #172033;
+  --code-bg: #1e293b;
+  --input-bg: #0f172a;
+}
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--p-font-sans);
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+.zh { font-family: var(--p-font-zh); }
+code, pre { font-family: var(--p-font-mono); background: var(--code-bg); border-radius: 5px; }
+code { padding: 1px 6px; font-size: 0.88em; }
+pre { padding: 12px 14px; overflow-x: auto; border: 1px solid var(--border-subtle); }
+
+/* Standalone Document Page Layout */
+.doc-shell { max-width: 980px; margin: 0 auto; padding: 24px 18px 64px; }
+.doc-topbar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 12px 16px; margin-bottom: 18px;
+  background: var(--bg-surface); border: 1px solid var(--border-subtle);
+  border-radius: var(--card-radius); box-shadow: var(--card-shadow);
+}
+.doc-nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.86rem; }
+.doc-btn {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: var(--pill-radius);
+  border: 1px solid var(--border-subtle); background: var(--bg-surface-subtle);
+  color: var(--text-primary); text-decoration: none; font-weight: 600; font-size: 0.84rem; cursor: pointer;
+}
+.doc-btn:hover { border-color: var(--accent-primary); color: var(--accent-primary); }
+.doc-btn.primary { background: var(--accent-primary); border-color: var(--accent-primary); color: #fff; }
+.doc-card {
+  background: var(--bg-surface); border: 1px solid var(--border-subtle);
+  border-radius: var(--card-radius); padding: 26px 28px; box-shadow: var(--card-shadow);
+}
+.doc-card h1 { margin-top: 0; font-size: 1.55rem; color: var(--text-primary); border-bottom: 2px solid var(--border-subtle); padding-bottom: 10px; }
+.doc-card h2 { margin-top: 24px; font-size: 1.22rem; color: var(--accent-fg); border-left: 4px solid var(--accent-primary); padding-left: 10px; }
+.doc-card h3 { margin-top: 18px; font-size: 1.05rem; color: var(--text-primary); }
+.doc-card p, .doc-card li { color: var(--text-secondary); }
+.doc-card ol.q-list { padding-left: 26px; }
+.doc-card ol.q-list > li {
+  margin: 12px 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed var(--border-subtle);
+}
+.doc-card ol.q-list > li:nth-child(10n):not(:last-child) {
+  margin-bottom: 28px;
+  padding-bottom: 18px;
+  border-bottom: 2.5px solid var(--accent-primary);
+}
+.doc-card ol.q-list > li::marker { font-weight: 700; color: var(--accent-primary); }
+.doc-card .li-main { color: var(--text-primary); }
+.doc-card .li-sub { margin-top: 4px; color: var(--text-secondary); }
+.doc-card .li-sub.li-opts { margin-top: 5px; color: var(--text-primary); }
+.doc-card blockquote {
+  margin: 12px 0; padding: 10px 14px; border-left: 4px solid var(--accent-primary);
+  background: var(--accent-soft); border-radius: 0 10px 10px 0; color: var(--text-primary);
+}
+.doc-card a { color: var(--accent-primary); text-decoration: none; font-weight: 600; }
+.doc-card a:hover { text-decoration: underline; }
+.doc-card table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 0.88rem; }
+.doc-card th, .doc-card td { border: 1px solid var(--border-subtle); padding: 8px 10px; text-align: left; vertical-align: top; }
+.doc-card th { background: var(--bg-surface-subtle); color: var(--text-primary); font-weight: 700; }
+.doc-card details { margin: 8px 0; padding: 6px 10px; border: 1px solid var(--border-subtle); border-radius: 8px; background: var(--bg-surface-subtle); }
+.doc-card summary { cursor: pointer; font-weight: 700; color: var(--accent-primary); }
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: 6px 0; }
+.katex { font-size: 1.04em; }
+
+@media print {
+  body { background: #fff !important; color: #000 !important; }
+  .doc-topbar { display: none !important; }
+  .doc-shell { max-width: 100%; padding: 0; }
+  .doc-card { box-shadow: none; border: none; padding: 0; }
+}

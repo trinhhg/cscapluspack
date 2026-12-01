@@ -1,0 +1,3355 @@
+[
+  {
+    "day": "Ngày 01 - Số học",
+    "zh": "加",
+    "pinyin": "jiā",
+    "vi": "Cộng",
+    "alt": [
+      "cộng",
+      "phép cộng",
+      "dấu cộng"
+    ],
+    "en": "Plus / Add (+)",
+    "days": [
+      1
+    ]
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "zh": "和",
+    "pinyin": "hé",
+    "vi": "Tổng",
+    "alt": [
+      "tổng",
+      "tổng số"
+    ],
+    "en": "Sum",
+    "days": [
+      1
+    ]
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "zh": "减",
+    "pinyin": "jiǎn",
+    "vi": "Trừ",
+    "alt": [
+      "trừ",
+      "phép trừ"
+    ],
+    "en": "Minus / Subtract (-)",
+    "days": [
+      1
+    ]
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "zh": "差",
+    "pinyin": "chā",
+    "vi": "Hiệu",
+    "alt": [
+      "hiệu",
+      "hiệu số"
+    ],
+    "en": "Difference",
+    "days": [
+      1
+    ]
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "zh": "乘",
+    "pinyin": "chéng",
+    "vi": "Nhân",
+    "alt": [
+      "nhân",
+      "phép nhân"
+    ],
+    "en": "Multiply (×)",
+    "days": [
+      1
+    ]
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "zh": "积",
+    "pinyin": "jī",
+    "vi": "Tích",
+    "alt": [
+      "tích",
+      "tích số"
+    ],
+    "en": "Product",
+    "days": [
+      1
+    ]
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "zh": "除",
+    "pinyin": "chú",
+    "vi": "Chia",
+    "alt": [
+      "chia",
+      "phép chia"
+    ],
+    "en": "Divide (÷)",
+    "days": [
+      1
+    ]
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "zh": "商",
+    "pinyin": "shāng",
+    "vi": "Thương",
+    "alt": [
+      "thương",
+      "thương số"
+    ],
+    "en": "Quotient",
+    "days": [
+      1
+    ]
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "zh": "余数",
+    "pinyin": "yúshù",
+    "vi": "Số dư",
+    "alt": [
+      "số dư",
+      "dư"
+    ],
+    "en": "Remainder",
+    "days": [
+      1
+    ]
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "zh": "等于",
+    "pinyin": "děngyú",
+    "vi": "Bằng",
+    "alt": [
+      "bằng",
+      "dấu bằng"
+    ],
+    "en": "Equal to (=)",
+    "days": [
+      1
+    ]
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "zh": "平方",
+    "pinyin": "píngfāng",
+    "vi": "Bình phương",
+    "alt": [
+      "bình phương",
+      "mũ 2"
+    ],
+    "en": "Square (x²)",
+    "days": [
+      1
+    ]
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "zh": "立方",
+    "pinyin": "lìfāng",
+    "vi": "Lập phương",
+    "alt": [
+      "lập phương",
+      "mũ 3"
+    ],
+    "en": "Cube (x³)",
+    "days": [
+      1
+    ]
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "zh": "幂",
+    "pinyin": "mì",
+    "vi": "Lũy thừa",
+    "alt": [
+      "lũy thừa",
+      "luỹ thừa"
+    ],
+    "en": "Power (aⁿ)",
+    "days": [
+      1
+    ]
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "zh": "指数",
+    "pinyin": "zhǐshù",
+    "vi": "Số mũ",
+    "alt": [
+      "số mũ",
+      "mũ"
+    ],
+    "en": "Exponent",
+    "days": [
+      1
+    ]
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "zh": "平方根",
+    "pinyin": "píngfānggēn",
+    "vi": "Căn bậc hai",
+    "alt": [
+      "căn bậc hai",
+      "căn bậc 2"
+    ],
+    "en": "Square root (√x)",
+    "days": [
+      1
+    ]
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "zh": "比",
+    "pinyin": "bǐ",
+    "vi": "Tỷ lệ",
+    "alt": [
+      "tỷ lệ",
+      "tỉ lệ",
+      "tỷ số",
+      "tỉ số"
+    ],
+    "en": "Ratio (a:b)",
+    "days": [
+      1
+    ]
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "zh": "比率",
+    "pinyin": "bǐlǜ",
+    "vi": "Tỷ lệ / Tỉ số",
+    "alt": [
+      "tỷ lệ",
+      "tỉ số",
+      "tỉ lệ",
+      "tỷ số",
+      "tỷ lệ / tỉ số"
+    ],
+    "en": "Ratio / Rate",
+    "days": [
+      1
+    ]
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "zh": "求解",
+    "pinyin": "qiújiě",
+    "vi": "Giải (tìm nghiệm)",
+    "alt": [
+      "giải",
+      "tìm nghiệm",
+      "giải (tìm nghiệm)"
+    ],
+    "en": "Solve",
+    "days": [
+      1,
+      2,
+      3,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "zh": "求值",
+    "pinyin": "qiúzhí",
+    "vi": "Tính giá trị",
+    "alt": [
+      "tính giá trị",
+      "tìm giá trị"
+    ],
+    "en": "Evaluate",
+    "days": [
+      1,
+      2,
+      3,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "zh": "确定",
+    "pinyin": "quèdìng",
+    "vi": "Xác định",
+    "alt": [
+      "xác định"
+    ],
+    "en": "Determine",
+    "days": [
+      1,
+      2,
+      3,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "zh": "计算",
+    "pinyin": "jìsuàn",
+    "vi": "Tính toán",
+    "alt": [
+      "tính toán",
+      "tính"
+    ],
+    "en": "Calculate",
+    "days": [
+      1,
+      2,
+      3,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "zh": "化简",
+    "pinyin": "huàjiǎn",
+    "vi": "Rút gọn",
+    "alt": [
+      "rút gọn",
+      "đơn giản hóa"
+    ],
+    "en": "Simplify",
+    "days": [
+      1,
+      2,
+      3,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "zh": "证明",
+    "pinyin": "zhèngmíng",
+    "vi": "Chứng minh",
+    "alt": [
+      "chứng minh"
+    ],
+    "en": "Prove / Show that",
+    "days": [
+      1,
+      2,
+      3,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "zh": "假设",
+    "pinyin": "jiǎshè",
+    "vi": "Giả sử",
+    "alt": [
+      "giả sử",
+      "giả thiết"
+    ],
+    "en": "Assume / Suppose",
+    "days": [
+      1,
+      2,
+      3,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "zh": "定义",
+    "pinyin": "dìngyì",
+    "vi": "Định nghĩa",
+    "alt": [
+      "định nghĩa"
+    ],
+    "en": "Define / Definition",
+    "days": [
+      1,
+      2,
+      3,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "zh": "分别",
+    "pinyin": "fēnbié",
+    "vi": "Lần lượt",
+    "alt": [
+      "lần lượt",
+      "tương ứng"
+    ],
+    "en": "Respectively",
+    "days": [
+      1,
+      2,
+      3,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "zh": "已知",
+    "pinyin": "yǐzhī",
+    "vi": "Cho biết",
+    "alt": [
+      "cho biết",
+      "đã biết",
+      "giả thiết cho"
+    ],
+    "en": "Given",
+    "days": [
+      1,
+      2,
+      3,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  {
+    "day": "Ngày 02 - Tập hợp",
+    "zh": "自然数",
+    "pinyin": "zìránshù",
+    "vi": "Số tự nhiên",
+    "alt": [
+      "số tự nhiên"
+    ],
+    "en": "Natural number (ℕ)",
+    "days": [
+      2
+    ]
+  },
+  {
+    "day": "Ngày 02 - Tập hợp",
+    "zh": "整数",
+    "pinyin": "zhěngshù",
+    "vi": "Số nguyên",
+    "alt": [
+      "số nguyên"
+    ],
+    "en": "Integer (ℤ)",
+    "days": [
+      2
+    ]
+  },
+  {
+    "day": "Ngày 02 - Tập hợp",
+    "zh": "有理数",
+    "pinyin": "yǒulǐshù",
+    "vi": "Số hữu tỉ",
+    "alt": [
+      "số hữu tỉ",
+      "số hữu tỷ"
+    ],
+    "en": "Rational number (ℚ)",
+    "days": [
+      2
+    ]
+  },
+  {
+    "day": "Ngày 02 - Tập hợp",
+    "zh": "实数",
+    "pinyin": "shíshù",
+    "vi": "Số thực",
+    "alt": [
+      "số thực"
+    ],
+    "en": "Real number (ℝ)",
+    "days": [
+      2
+    ]
+  },
+  {
+    "day": "Ngày 02 - Tập hợp",
+    "zh": "集合",
+    "pinyin": "jíhé",
+    "vi": "Tập hợp",
+    "alt": [
+      "tập hợp",
+      "tập"
+    ],
+    "en": "Set",
+    "days": [
+      2
+    ]
+  },
+  {
+    "day": "Ngày 02 - Tập hợp",
+    "zh": "子集",
+    "pinyin": "zǐjí",
+    "vi": "Tập con",
+    "alt": [
+      "tập con",
+      "tập hợp con"
+    ],
+    "en": "Subset (⊂)",
+    "days": [
+      2
+    ]
+  },
+  {
+    "day": "Ngày 02 - Tập hợp",
+    "zh": "空集",
+    "pinyin": "kōngjí",
+    "vi": "Tập rỗng",
+    "alt": [
+      "tập rỗng"
+    ],
+    "en": "Empty set (∅)",
+    "days": [
+      2
+    ]
+  },
+  {
+    "day": "Ngày 02 - Tập hợp",
+    "zh": "并集",
+    "pinyin": "bìngjí",
+    "vi": "Hợp",
+    "alt": [
+      "hợp",
+      "phép hợp",
+      "tập hợp"
+    ],
+    "en": "Union (∪)",
+    "days": [
+      2
+    ]
+  },
+  {
+    "day": "Ngày 02 - Tập hợp",
+    "zh": "交集",
+    "pinyin": "jiāojí",
+    "vi": "Giao",
+    "alt": [
+      "giao",
+      "phép giao"
+    ],
+    "en": "Intersection (∩)",
+    "days": [
+      2
+    ]
+  },
+  {
+    "day": "Ngày 02 - Tập hợp",
+    "zh": "补集",
+    "pinyin": "bǔjí",
+    "vi": "Phần bù",
+    "alt": [
+      "phần bù",
+      "bù"
+    ],
+    "en": "Complement (∁)",
+    "days": [
+      2
+    ]
+  },
+  {
+    "day": "Ngày 02 - Tập hợp",
+    "zh": "全集",
+    "pinyin": "quánjí",
+    "vi": "Tập vũ trụ / Tập toàn phần",
+    "alt": [
+      "tập vũ trụ",
+      "tập toàn phần",
+      "tập mẹ"
+    ],
+    "en": "Universal set (U)",
+    "days": [
+      2
+    ]
+  },
+  {
+    "day": "Ngày 02 - Tập hợp",
+    "zh": "属于",
+    "pinyin": "shǔyú",
+    "vi": "Thuộc",
+    "alt": [
+      "thuộc",
+      "nằm trong"
+    ],
+    "en": "Belongs to (∈)",
+    "days": [
+      2
+    ]
+  },
+  {
+    "day": "Ngày 02 - Tập hợp",
+    "zh": "真子集",
+    "pinyin": "zhēnzǐjí",
+    "vi": "Tập con thực sự",
+    "alt": [
+      "tập con thực sự"
+    ],
+    "en": "Proper subset",
+    "days": [
+      2
+    ]
+  },
+  {
+    "day": "Ngày 03 - Bất phương trình",
+    "zh": "方程",
+    "pinyin": "fāngchéng",
+    "vi": "Phương trình",
+    "alt": [
+      "phương trình"
+    ],
+    "en": "Equation",
+    "days": [
+      3
+    ]
+  },
+  {
+    "day": "Ngày 03 - Bất phương trình",
+    "zh": "不等式",
+    "pinyin": "bùděngshì",
+    "vi": "Bất đẳng thức / Bất PT",
+    "alt": [
+      "bất đẳng thức",
+      "bất phương trình",
+      "bất đẳng thức / bất pt"
+    ],
+    "en": "Inequality",
+    "days": [
+      3
+    ]
+  },
+  {
+    "day": "Ngày 03 - Bất phương trình",
+    "zh": "变量",
+    "pinyin": "biànliàng",
+    "vi": "Biến số",
+    "alt": [
+      "biến số",
+      "biến"
+    ],
+    "en": "Variable",
+    "days": [
+      3
+    ]
+  },
+  {
+    "day": "Ngày 03 - Bất phương trình",
+    "zh": "常数",
+    "pinyin": "chángshù",
+    "vi": "Hằng số",
+    "alt": [
+      "hằng số"
+    ],
+    "en": "Constant",
+    "days": [
+      3
+    ]
+  },
+  {
+    "day": "Ngày 03 - Bất phương trình",
+    "zh": "系数",
+    "pinyin": "xìshù",
+    "vi": "Hệ số",
+    "alt": [
+      "hệ số"
+    ],
+    "en": "Coefficient",
+    "days": [
+      3
+    ]
+  },
+  {
+    "day": "Ngày 03 - Bất phương trình",
+    "zh": "解",
+    "pinyin": "jiě",
+    "vi": "Nghiệm",
+    "alt": [
+      "nghiệm",
+      "lời giải",
+      "giải"
+    ],
+    "en": "Root / Solution",
+    "days": [
+      3
+    ]
+  },
+  {
+    "day": "Ngày 03 - Bất phương trình",
+    "zh": "解集",
+    "pinyin": "jiějí",
+    "vi": "Tập nghiệm",
+    "alt": [
+      "tập nghiệm"
+    ],
+    "en": "Solution set",
+    "days": [
+      3,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  {
+    "day": "Ngày 03 - Bất phương trình",
+    "zh": "绝对值",
+    "pinyin": "juéduìzhí",
+    "vi": "Giá trị tuyệt đối",
+    "alt": [
+      "giá trị tuyệt đối",
+      "trị tuyệt đối"
+    ],
+    "en": "Absolute value (|x|)",
+    "days": [
+      3
+    ]
+  },
+  {
+    "day": "Ngày 03 - Bất phương trình",
+    "zh": "区间",
+    "pinyin": "qūjiān",
+    "vi": "Khoảng / Đoạn",
+    "alt": [
+      "khoảng",
+      "đoạn",
+      "khoảng / đoạn"
+    ],
+    "en": "Interval",
+    "days": [
+      3
+    ]
+  },
+  {
+    "day": "Ngày 03 - Bất phương trình",
+    "zh": "判别式",
+    "pinyin": "pànbiéshì",
+    "vi": "Biệt thức Delta",
+    "alt": [
+      "biệt thức",
+      "delta",
+      "biệt thức delta"
+    ],
+    "en": "Discriminant (Δ)",
+    "days": [
+      3
+    ]
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "zh": "函数",
+    "pinyin": "hánshù",
+    "vi": "Hàm số",
+    "alt": [
+      "hàm số",
+      "hàm"
+    ],
+    "en": "Function f(x)",
+    "days": [
+      4
+    ]
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "zh": "定义域",
+    "pinyin": "dìngyìyù",
+    "vi": "Tập xác định",
+    "alt": [
+      "tập xác định"
+    ],
+    "en": "Domain",
+    "days": [
+      4,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "zh": "值域",
+    "pinyin": "zhíyù",
+    "vi": "Tập giá trị",
+    "alt": [
+      "tập giá trị"
+    ],
+    "en": "Range",
+    "days": [
+      4,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "zh": "单调",
+    "pinyin": "dāndiào",
+    "vi": "Đơn điệu",
+    "alt": [
+      "đơn điệu",
+      "tính đơn điệu"
+    ],
+    "en": "Monotonic",
+    "days": [
+      4
+    ]
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "zh": "递增",
+    "pinyin": "dìzēng",
+    "vi": "Đồng biến",
+    "alt": [
+      "đồng biến",
+      "tăng"
+    ],
+    "en": "Increasing",
+    "days": [
+      4
+    ]
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "zh": "递减",
+    "pinyin": "dìjiǎn",
+    "vi": "Nghịch biến",
+    "alt": [
+      "nghịch biến",
+      "giảm"
+    ],
+    "en": "Decreasing",
+    "days": [
+      4
+    ]
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "zh": "偶函数",
+    "pinyin": "ǒuhánshù",
+    "vi": "Hàm chẵn",
+    "alt": [
+      "hàm chẵn",
+      "hàm số chẵn"
+    ],
+    "en": "Even function",
+    "days": [
+      4
+    ]
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "zh": "奇函数",
+    "pinyin": "jīhánshù",
+    "vi": "Hàm lẻ",
+    "alt": [
+      "hàm lẻ",
+      "hàm số lẻ"
+    ],
+    "en": "Odd function",
+    "days": [
+      4
+    ]
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "zh": "周期",
+    "pinyin": "zhōuqī",
+    "vi": "Chu kỳ",
+    "alt": [
+      "chu kỳ",
+      "chu kì"
+    ],
+    "en": "Period (T)",
+    "days": [
+      4
+    ]
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "zh": "反函数",
+    "pinyin": "fǎnhánshù",
+    "vi": "Hàm ngược",
+    "alt": [
+      "hàm ngược"
+    ],
+    "en": "Inverse function",
+    "days": [
+      4
+    ]
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "zh": "二次函数",
+    "pinyin": "èrcì hánshù",
+    "vi": "Hàm bậc hai",
+    "alt": [
+      "hàm bậc hai",
+      "hàm bậc 2"
+    ],
+    "en": "Quadratic function",
+    "days": [
+      4
+    ]
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "zh": "极大值",
+    "pinyin": "jídàzhí",
+    "vi": "Cực đại",
+    "alt": [
+      "cực đại",
+      "giá trị cực đại"
+    ],
+    "en": "Local maximum",
+    "days": [
+      4
+    ]
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "zh": "极小值",
+    "pinyin": "jíxiǎozhí",
+    "vi": "Cực tiểu",
+    "alt": [
+      "cực tiểu",
+      "giá trị cực tiểu"
+    ],
+    "en": "Local minimum",
+    "days": [
+      4
+    ]
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "zh": "最大值",
+    "pinyin": "zuìdàzhí",
+    "vi": "Giá trị lớn nhất",
+    "alt": [
+      "giá trị lớn nhất",
+      "gtln",
+      "max"
+    ],
+    "en": "Maximum value",
+    "days": [
+      4
+    ]
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "zh": "最小值",
+    "pinyin": "zuìxiǎozhí",
+    "vi": "Giá trị nhỏ nhất",
+    "alt": [
+      "giá trị nhỏ nhất",
+      "gtnn",
+      "min"
+    ],
+    "en": "Minimum value",
+    "days": [
+      4
+    ]
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "zh": "对称轴",
+    "pinyin": "duìchènzhóu",
+    "vi": "Trục đối xứng",
+    "alt": [
+      "trục đối xứng"
+    ],
+    "en": "Axis of symmetry",
+    "days": [
+      4
+    ]
+  },
+  {
+    "day": "Ngày 05 - Mũ & Logarit",
+    "zh": "指数函数",
+    "pinyin": "zhǐshù hánshù",
+    "vi": "Hàm mũ",
+    "alt": [
+      "hàm mũ",
+      "hàm số mũ"
+    ],
+    "en": "Exponential function",
+    "days": [
+      5
+    ]
+  },
+  {
+    "day": "Ngày 05 - Mũ & Logarit",
+    "zh": "对数函数",
+    "pinyin": "duìshù hánshù",
+    "vi": "Hàm logarit",
+    "alt": [
+      "hàm logarit",
+      "hàm số logarit"
+    ],
+    "en": "Logarithmic function",
+    "days": [
+      5
+    ]
+  },
+  {
+    "day": "Ngày 05 - Mũ & Logarit",
+    "zh": "对数",
+    "pinyin": "duìshù",
+    "vi": "Logarit",
+    "alt": [
+      "logarit"
+    ],
+    "en": "Logarithm",
+    "days": [
+      5
+    ]
+  },
+  {
+    "day": "Ngày 05 - Mũ & Logarit",
+    "zh": "底数",
+    "pinyin": "dǐshù",
+    "vi": "Cơ số",
+    "alt": [
+      "cơ số"
+    ],
+    "en": "Base",
+    "days": [
+      5
+    ]
+  },
+  {
+    "day": "Ngày 05 - Mũ & Logarit",
+    "zh": "幂函数",
+    "pinyin": "mìhánshù",
+    "vi": "Hàm lũy thừa",
+    "alt": [
+      "hàm lũy thừa",
+      "hàm số lũy thừa"
+    ],
+    "en": "Power function",
+    "days": [
+      5
+    ]
+  },
+  {
+    "day": "Ngày 06 - Lượng giác",
+    "zh": "三角函数",
+    "pinyin": "sānjiǎo hánshù",
+    "vi": "Hàm số lượng giác",
+    "alt": [
+      "hàm số lượng giác",
+      "hàm lượng giác"
+    ],
+    "en": "Trigonometric function",
+    "days": [
+      6,
+      7
+    ]
+  },
+  {
+    "day": "Ngày 06 - Lượng giác",
+    "zh": "弧度",
+    "pinyin": "húdù",
+    "vi": "Radian",
+    "alt": [
+      "radian",
+      "rađian"
+    ],
+    "en": "Radian",
+    "days": [
+      6,
+      7
+    ]
+  },
+  {
+    "day": "Ngày 06 - Lượng giác",
+    "zh": "象限",
+    "pinyin": "xiàngxiàn",
+    "vi": "Góc phần tư",
+    "alt": [
+      "góc phần tư",
+      "cung phần tư"
+    ],
+    "en": "Quadrant",
+    "days": [
+      6,
+      7
+    ]
+  },
+  {
+    "day": "Ngày 06 - Lượng giác",
+    "zh": "锐角",
+    "pinyin": "ruìjiǎo",
+    "vi": "Góc nhọn",
+    "alt": [
+      "góc nhọn"
+    ],
+    "en": "Acute angle",
+    "days": [
+      6,
+      7
+    ]
+  },
+  {
+    "day": "Ngày 06 - Lượng giác",
+    "zh": "钝角",
+    "pinyin": "dùnjiǎo",
+    "vi": "Góc tù",
+    "alt": [
+      "góc tù"
+    ],
+    "en": "Obtuse angle",
+    "days": [
+      6,
+      7
+    ]
+  },
+  {
+    "day": "Ngày 06 - Lượng giác",
+    "zh": "诱导公式",
+    "pinyin": "yòudǎo gōngshì",
+    "vi": "Công thức quy dẫn / góc liên quan",
+    "alt": [
+      "công thức quy dẫn",
+      "góc liên quan",
+      "công thức lượng giác liên quan"
+    ],
+    "en": "Reduction formula",
+    "days": [
+      6,
+      7
+    ]
+  },
+  {
+    "day": "Ngày 06 - Lượng giác",
+    "zh": "正弦",
+    "pinyin": "zhèngxián",
+    "vi": "Sin",
+    "alt": [
+      "sin",
+      "hàm sin"
+    ],
+    "en": "Sine",
+    "days": [
+      6,
+      7
+    ]
+  },
+  {
+    "day": "Ngày 06 - Lượng giác",
+    "zh": "余弦",
+    "pinyin": "yúxián",
+    "vi": "Cos",
+    "alt": [
+      "cos",
+      "cosin",
+      "hàm cos"
+    ],
+    "en": "Cosine",
+    "days": [
+      6,
+      7
+    ]
+  },
+  {
+    "day": "Ngày 06 - Lượng giác",
+    "zh": "正切",
+    "pinyin": "zhèngqiē",
+    "vi": "Tan",
+    "alt": [
+      "tan",
+      "tang"
+    ],
+    "en": "Tangent",
+    "days": [
+      6,
+      7
+    ]
+  },
+  {
+    "day": "Ngày 08 - Dãy số",
+    "zh": "数列",
+    "pinyin": "shùliè",
+    "vi": "Dãy số",
+    "alt": [
+      "dãy số"
+    ],
+    "en": "Sequence",
+    "days": [
+      8
+    ]
+  },
+  {
+    "day": "Ngày 08 - Dãy số",
+    "zh": "通项公式",
+    "pinyin": "tōngxiàng gōngshì",
+    "vi": "Công thức số hạng tổng quát",
+    "alt": [
+      "số hạng tổng quát",
+      "công thức số hạng tổng quát"
+    ],
+    "en": "General term formula",
+    "days": [
+      8
+    ]
+  },
+  {
+    "day": "Ngày 08 - Dãy số",
+    "zh": "等差数列",
+    "pinyin": "děngchā shùliè",
+    "vi": "Cấp số cộng",
+    "alt": [
+      "cấp số cộng",
+      "csc"
+    ],
+    "en": "Arithmetic progression",
+    "days": [
+      8
+    ]
+  },
+  {
+    "day": "Ngày 08 - Dãy số",
+    "zh": "公差",
+    "pinyin": "gōngchā",
+    "vi": "Công sai",
+    "alt": [
+      "công sai"
+    ],
+    "en": "Common difference (d)",
+    "days": [
+      8
+    ]
+  },
+  {
+    "day": "Ngày 08 - Dãy số",
+    "zh": "等比数列",
+    "pinyin": "děngbǐ shùliè",
+    "vi": "Cấp số nhân",
+    "alt": [
+      "cấp số nhân",
+      "csn"
+    ],
+    "en": "Geometric progression",
+    "days": [
+      8
+    ]
+  },
+  {
+    "day": "Ngày 08 - Dãy số",
+    "zh": "公比",
+    "pinyin": "gōngbǐ",
+    "vi": "Công bội",
+    "alt": [
+      "công bội"
+    ],
+    "en": "Common ratio (q)",
+    "days": [
+      8
+    ]
+  },
+  {
+    "day": "Ngày 08 - Dãy số",
+    "zh": "前n项和",
+    "pinyin": "qián n xiàng hé",
+    "vi": "Tổng n số hạng đầu",
+    "alt": [
+      "tổng n số hạng đầu",
+      "tổng n số hạng"
+    ],
+    "en": "Sum of first n terms (Sₙ)",
+    "days": [
+      8,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  {
+    "day": "Ngày 09 - Hình giải tích",
+    "zh": "坐标",
+    "pinyin": "zuòbiāo",
+    "vi": "Tọa độ",
+    "alt": [
+      "tọa độ",
+      "toạ độ"
+    ],
+    "en": "Coordinate",
+    "days": [
+      9
+    ]
+  },
+  {
+    "day": "Ngày 09 - Hình giải tích",
+    "zh": "原点",
+    "pinyin": "yuándiǎn",
+    "vi": "Gốc tọa độ",
+    "alt": [
+      "gốc tọa độ",
+      "gốc toạ độ"
+    ],
+    "en": "Origin O(0,0)",
+    "days": [
+      9
+    ]
+  },
+  {
+    "day": "Ngày 09 - Hình giải tích",
+    "zh": "斜率",
+    "pinyin": "xiélǜ",
+    "vi": "Hệ số góc",
+    "alt": [
+      "hệ số góc",
+      "độ dốc"
+    ],
+    "en": "Slope (k)",
+    "days": [
+      9
+    ]
+  },
+  {
+    "day": "Ngày 09 - Hình giải tích",
+    "zh": "倾斜角",
+    "pinyin": "qīngxiéjiǎo",
+    "vi": "Góc nghiêng",
+    "alt": [
+      "góc nghiêng"
+    ],
+    "en": "Angle of inclination",
+    "days": [
+      9
+    ]
+  },
+  {
+    "day": "Ngày 09 - Hình giải tích",
+    "zh": "垂直",
+    "pinyin": "chuízhí",
+    "vi": "Vuông góc",
+    "alt": [
+      "vuông góc"
+    ],
+    "en": "Perpendicular (⊥)",
+    "days": [
+      9
+    ]
+  },
+  {
+    "day": "Ngày 09 - Hình giải tích",
+    "zh": "平行",
+    "pinyin": "píngxíng",
+    "vi": "Song song",
+    "alt": [
+      "song song"
+    ],
+    "en": "Parallel (//)",
+    "days": [
+      9
+    ]
+  },
+  {
+    "day": "Ngày 09 - Hình giải tích",
+    "zh": "直线",
+    "pinyin": "zhíxiàn",
+    "vi": "Đường thẳng",
+    "alt": [
+      "đường thẳng"
+    ],
+    "en": "Straight line",
+    "days": [
+      9
+    ]
+  },
+  {
+    "day": "Ngày 09 - Hình giải tích",
+    "zh": "距离",
+    "pinyin": "jùlí",
+    "vi": "Khoảng cách",
+    "alt": [
+      "khoảng cách"
+    ],
+    "en": "Distance",
+    "days": [
+      9
+    ]
+  },
+  {
+    "day": "Ngày 10 - Đường tròn",
+    "zh": "圆",
+    "pinyin": "yuán",
+    "vi": "Đường tròn",
+    "alt": [
+      "đường tròn",
+      "hình tròn"
+    ],
+    "en": "Circle",
+    "days": [
+      10
+    ]
+  },
+  {
+    "day": "Ngày 10 - Đường tròn",
+    "zh": "圆心",
+    "pinyin": "yuánxīn",
+    "vi": "Tâm đường tròn",
+    "alt": [
+      "tâm đường tròn",
+      "tâm"
+    ],
+    "en": "Center of circle",
+    "days": [
+      10
+    ]
+  },
+  {
+    "day": "Ngày 10 - Đường tròn",
+    "zh": "半径",
+    "pinyin": "bànjìng",
+    "vi": "Bán kính",
+    "alt": [
+      "bán kính"
+    ],
+    "en": "Radius (R)",
+    "days": [
+      10
+    ]
+  },
+  {
+    "day": "Ngày 10 - Đường tròn",
+    "zh": "直径",
+    "pinyin": "zhíjìng",
+    "vi": "Đường kính",
+    "alt": [
+      "đường kính"
+    ],
+    "en": "Diameter",
+    "days": [
+      10
+    ]
+  },
+  {
+    "day": "Ngày 10 - Đường tròn",
+    "zh": "切线",
+    "pinyin": "qiēxiàn",
+    "vi": "Tiếp tuyến",
+    "alt": [
+      "tiếp tuyến"
+    ],
+    "en": "Tangent line",
+    "days": [
+      10
+    ]
+  },
+  {
+    "day": "Ngày 10 - Đường tròn",
+    "zh": "相切",
+    "pinyin": "xiāngqiē",
+    "vi": "Tiếp xúc",
+    "alt": [
+      "tiếp xúc"
+    ],
+    "en": "Tangent (to)",
+    "days": [
+      10
+    ]
+  },
+  {
+    "day": "Ngày 11 - Ba đường Conic",
+    "zh": "椭圆",
+    "pinyin": "tuǒyuán",
+    "vi": "Elip",
+    "alt": [
+      "elip",
+      "ellipse"
+    ],
+    "en": "Ellipse",
+    "days": [
+      11
+    ]
+  },
+  {
+    "day": "Ngày 11 - Ba đường Conic",
+    "zh": "双曲线",
+    "pinyin": "shuāngqūxiàn",
+    "vi": "Hyperbol",
+    "alt": [
+      "hyperbol",
+      "hypebol",
+      "hyperbola"
+    ],
+    "en": "Hyperbola",
+    "days": [
+      11
+    ]
+  },
+  {
+    "day": "Ngày 11 - Ba đường Conic",
+    "zh": "抛物线",
+    "pinyin": "pāowùxiàn",
+    "vi": "Parabol",
+    "alt": [
+      "parabol",
+      "parabola"
+    ],
+    "en": "Parabola",
+    "days": [
+      11
+    ]
+  },
+  {
+    "day": "Ngày 11 - Ba đường Conic",
+    "zh": "焦点",
+    "pinyin": "jiāodiǎn",
+    "vi": "Tiêu điểm",
+    "alt": [
+      "tiêu điểm"
+    ],
+    "en": "Focus (Foci)",
+    "days": [
+      11
+    ]
+  },
+  {
+    "day": "Ngày 11 - Ba đường Conic",
+    "zh": "顶点",
+    "pinyin": "dǐngdiǎn",
+    "vi": "Đỉnh",
+    "alt": [
+      "đỉnh"
+    ],
+    "en": "Vertex",
+    "days": [
+      11
+    ]
+  },
+  {
+    "day": "Ngày 11 - Ba đường Conic",
+    "zh": "离心率",
+    "pinyin": "líxīnlǜ",
+    "vi": "Tâm sai",
+    "alt": [
+      "tâm sai"
+    ],
+    "en": "Eccentricity (e)",
+    "days": [
+      11
+    ]
+  },
+  {
+    "day": "Ngày 11 - Ba đường Conic",
+    "zh": "准线",
+    "pinyin": "zhǔnxiàn",
+    "vi": "Đường chuẩn",
+    "alt": [
+      "đường chuẩn"
+    ],
+    "en": "Directrix",
+    "days": [
+      11
+    ]
+  },
+  {
+    "day": "Ngày 11 - Ba đường Conic",
+    "zh": "渐近线",
+    "pinyin": "jiànjìnxiàn",
+    "vi": "Đường tiệm cận",
+    "alt": [
+      "đường tiệm cận",
+      "tiệm cận"
+    ],
+    "en": "Asymptote",
+    "days": [
+      11
+    ]
+  },
+  {
+    "day": "Ngày 11 - Ba đường Conic",
+    "zh": "长轴",
+    "pinyin": "chángzhóu",
+    "vi": "Trục lớn",
+    "alt": [
+      "trục lớn"
+    ],
+    "en": "Major axis",
+    "days": [
+      11
+    ]
+  },
+  {
+    "day": "Ngày 11 - Ba đường Conic",
+    "zh": "短轴",
+    "pinyin": "duǎnzhóu",
+    "vi": "Trục nhỏ",
+    "alt": [
+      "trục nhỏ",
+      "trục bé"
+    ],
+    "en": "Minor axis",
+    "days": [
+      11
+    ]
+  },
+  {
+    "day": "Ngày 12 - Số phức",
+    "zh": "复数",
+    "pinyin": "fùshù",
+    "vi": "Số phức",
+    "alt": [
+      "số phức"
+    ],
+    "en": "Complex number",
+    "days": [
+      12
+    ]
+  },
+  {
+    "day": "Ngày 12 - Số phức",
+    "zh": "实部",
+    "pinyin": "shíbù",
+    "vi": "Phần thực",
+    "alt": [
+      "phần thực"
+    ],
+    "en": "Real part",
+    "days": [
+      12
+    ]
+  },
+  {
+    "day": "Ngày 12 - Số phức",
+    "zh": "虚部",
+    "pinyin": "xūbù",
+    "vi": "Phần ảo",
+    "alt": [
+      "phần ảo"
+    ],
+    "en": "Imaginary part",
+    "days": [
+      12
+    ]
+  },
+  {
+    "day": "Ngày 12 - Số phức",
+    "zh": "纯虚数",
+    "pinyin": "chúnxūshù",
+    "vi": "Số thuần ảo",
+    "alt": [
+      "số thuần ảo",
+      "thuần ảo"
+    ],
+    "en": "Purely imaginary number",
+    "days": [
+      12
+    ]
+  },
+  {
+    "day": "Ngày 12 - Số phức",
+    "zh": "共轭复数",
+    "pinyin": "gòng’è fùshù",
+    "vi": "Số phức liên hợp",
+    "alt": [
+      "số phức liên hợp",
+      "liên hợp"
+    ],
+    "en": "Complex conjugate",
+    "days": [
+      12,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  {
+    "day": "Ngày 12 - Số phức",
+    "zh": "模",
+    "pinyin": "mó",
+    "vi": "Môđun",
+    "alt": [
+      "môđun",
+      "mô đun",
+      "module",
+      "modulus"
+    ],
+    "en": "Modulus (|z|)",
+    "days": [
+      12
+    ]
+  },
+  {
+    "day": "Ngày 13 - XSTK",
+    "zh": "概率",
+    "pinyin": "gàilǜ",
+    "vi": "Xác suất",
+    "alt": [
+      "xác suất"
+    ],
+    "en": "Probability",
+    "days": [
+      13
+    ]
+  },
+  {
+    "day": "Ngày 13 - XSTK",
+    "zh": "期望",
+    "pinyin": "qīwàng",
+    "vi": "Kỳ vọng",
+    "alt": [
+      "kỳ vọng",
+      "kì vọng"
+    ],
+    "en": "Expectation E(X)",
+    "days": [
+      13
+    ]
+  },
+  {
+    "day": "Ngày 13 - XSTK",
+    "zh": "方差",
+    "pinyin": "fāngchā",
+    "vi": "Phương sai",
+    "alt": [
+      "phương sai"
+    ],
+    "en": "Variance D(X)",
+    "days": [
+      13
+    ]
+  },
+  {
+    "day": "Ngày 13 - XSTK",
+    "zh": "标准差",
+    "pinyin": "biāozhǔnchā",
+    "vi": "Độ lệch chuẩn",
+    "alt": [
+      "độ lệch chuẩn"
+    ],
+    "en": "Standard deviation (σ)",
+    "days": [
+      13
+    ]
+  },
+  {
+    "day": "Ngày 13 - XSTK",
+    "zh": "平均数",
+    "pinyin": "píngjūnshù",
+    "vi": "Số trung bình",
+    "alt": [
+      "trung bình",
+      "số trung bình",
+      "trung bình cộng"
+    ],
+    "en": "Mean",
+    "days": [
+      13
+    ]
+  },
+  {
+    "day": "Ngày 13 - XSTK",
+    "zh": "中位数",
+    "pinyin": "zhōngwèishù",
+    "vi": "Trung vị",
+    "alt": [
+      "trung vị"
+    ],
+    "en": "Median",
+    "days": [
+      13
+    ]
+  },
+  {
+    "day": "Ngày 13 - Giải tích",
+    "zh": "极限",
+    "pinyin": "jíxiàn",
+    "vi": "Giới hạn",
+    "alt": [
+      "giới hạn"
+    ],
+    "en": "Limit (lim)",
+    "days": [
+      14
+    ]
+  },
+  {
+    "day": "Ngày 13 - Giải tích",
+    "zh": "导数",
+    "pinyin": "dǎoshù",
+    "vi": "Đạo hàm",
+    "alt": [
+      "đạo hàm"
+    ],
+    "en": "Derivative f'(x)",
+    "days": [
+      14
+    ]
+  },
+  {
+    "day": "Ngày 13 - Giải tích",
+    "zh": "积分",
+    "pinyin": "jīfēn",
+    "vi": "Tích phân",
+    "alt": [
+      "tích phân"
+    ],
+    "en": "Integral (∫)",
+    "days": [
+      14
+    ]
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "days": [
+      1,
+      2
+    ],
+    "zh": "奇数",
+    "pinyin": "jīshù",
+    "vi": "Số lẻ",
+    "alt": [
+      "số lẻ"
+    ],
+    "en": "Odd number"
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "days": [
+      1,
+      2
+    ],
+    "zh": "偶数",
+    "pinyin": "ǒushù",
+    "vi": "Số chẵn",
+    "alt": [
+      "số chẵn"
+    ],
+    "en": "Even number"
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "days": [
+      1,
+      8
+    ],
+    "zh": "质数",
+    "pinyin": "zhìshù",
+    "vi": "Số nguyên tố",
+    "alt": [
+      "số nguyên tố"
+    ],
+    "en": "Prime number"
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "days": [
+      1,
+      3,
+      5
+    ],
+    "zh": "倒数",
+    "pinyin": "dàoshù",
+    "vi": "Số nghịch đảo",
+    "alt": [
+      "nghịch đảo",
+      "số nghịch đảo"
+    ],
+    "en": "Reciprocal (1/x)"
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "days": [
+      1,
+      3,
+      5
+    ],
+    "zh": "相反数",
+    "pinyin": "xiāngfǎnshù",
+    "vi": "Số đối",
+    "alt": [
+      "số đối"
+    ],
+    "en": "Opposite number (-x)"
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "days": [
+      1,
+      5
+    ],
+    "zh": "立方根",
+    "pinyin": "lìfānggēn",
+    "vi": "Căn bậc ba",
+    "alt": [
+      "căn bậc ba",
+      "căn bậc 3"
+    ],
+    "en": "Cube root (∛x)"
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "days": [
+      1,
+      3,
+      4
+    ],
+    "zh": "分母",
+    "pinyin": "fēnmǔ",
+    "vi": "Mẫu số",
+    "alt": [
+      "mẫu số",
+      "mẫu"
+    ],
+    "en": "Denominator"
+  },
+  {
+    "day": "Ngày 01 - Số học",
+    "days": [
+      1,
+      3,
+      4
+    ],
+    "zh": "分子",
+    "pinyin": "fēnzǐ",
+    "vi": "Tử số",
+    "alt": [
+      "tử số",
+      "tử"
+    ],
+    "en": "Numerator"
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "zh": "满足",
+    "pinyin": "mǎnzú",
+    "vi": "Thỏa mãn",
+    "alt": [
+      "thỏa mãn",
+      "thoả mãn"
+    ],
+    "en": "Satisfy"
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "days": [
+      1,
+      3,
+      4,
+      5,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "zh": "取值范围",
+    "pinyin": "qǔzhí fànwéi",
+    "vi": "Miền giá trị / Khoảng giá trị của tham số",
+    "alt": [
+      "miền giá trị",
+      "khoảng giá trị",
+      "tập giá trị tham số"
+    ],
+    "en": "Range of parameter values"
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "zh": "下列",
+    "pinyin": "xiàliè",
+    "vi": "Dưới đây / Sau đây",
+    "alt": [
+      "dưới đây",
+      "sau đây"
+    ],
+    "en": "The following"
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "zh": "错误",
+    "pinyin": "cuòwù",
+    "vi": "Sai / Khẳng định sai",
+    "alt": [
+      "sai",
+      "lỗi"
+    ],
+    "en": "Incorrect / False"
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "days": [
+      1,
+      4,
+      5,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "zh": "无法确定",
+    "pinyin": "wúfǎ quèdìng",
+    "vi": "Không thể xác định",
+    "alt": [
+      "không thể xác định",
+      "không xác định được"
+    ],
+    "en": "Cannot be determined"
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "days": [
+      1,
+      4,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "zh": "不存在",
+    "pinyin": "bù cúnzài",
+    "vi": "Không tồn tại",
+    "alt": [
+      "không tồn tại"
+    ],
+    "en": "Does not exist"
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "days": [
+      1,
+      3,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "zh": "至少",
+    "pinyin": "zhìshǎo",
+    "vi": "Ít nhất (≥)",
+    "alt": [
+      "ít nhất"
+    ],
+    "en": "At least"
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "days": [
+      1,
+      3,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "zh": "至多",
+    "pinyin": "zhìduō",
+    "vi": "Nhiều nhất / Tối đa (≤)",
+    "alt": [
+      "nhiều nhất",
+      "tối đa"
+    ],
+    "en": "At most"
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "days": [
+      1,
+      2,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "zh": "恰好",
+    "pinyin": "qiàhǎo",
+    "vi": "Đúng bằng / Vừa đúng",
+    "alt": [
+      "đúng bằng",
+      "vừa đúng",
+      "chính xác"
+    ],
+    "en": "Exactly"
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "days": [
+      1,
+      3,
+      4,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "zh": "恒成立",
+    "pinyin": "héng chénglì",
+    "vi": "Luôn đúng với mọi x",
+    "alt": [
+      "luôn đúng",
+      "nghiệm đúng với mọi x"
+    ],
+    "en": "Holds identically for all x"
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "days": [
+      1,
+      9,
+      10,
+      11,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "zh": "过点",
+    "pinyin": "guò diǎn",
+    "vi": "Đi qua điểm",
+    "alt": [
+      "đi qua điểm",
+      "qua điểm"
+    ],
+    "en": "Passes through point"
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "days": [
+      1,
+      2,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "zh": "命题",
+    "pinyin": "mìngtí",
+    "vi": "Mệnh đề",
+    "alt": [
+      "mệnh đề"
+    ],
+    "en": "Proposition"
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "days": [
+      1,
+      2,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "zh": "充分条件",
+    "pinyin": "chōngfèn tiáojiàn",
+    "vi": "Điều kiện đủ (A ⇒ B)",
+    "alt": [
+      "điều kiện đủ"
+    ],
+    "en": "Sufficient condition"
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "days": [
+      1,
+      2,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "zh": "必要条件",
+    "pinyin": "bìyào tiáojiàn",
+    "vi": "Điều kiện cần (B ⇒ A)",
+    "alt": [
+      "điều kiện cần"
+    ],
+    "en": "Necessary condition"
+  },
+  {
+    "day": "Ngày 01 - Lệnh đề bài",
+    "days": [
+      1,
+      2,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "zh": "充要条件",
+    "pinyin": "chōngyào tiáojiàn",
+    "vi": "Điều kiện cần và đủ (⇔)",
+    "alt": [
+      "điều kiện cần và đủ"
+    ],
+    "en": "Necessary and sufficient (iff)"
+  },
+  {
+    "day": "Ngày 02 - Tập hợp",
+    "days": [
+      2
+    ],
+    "zh": "非空集合",
+    "pinyin": "fēikōng jíhé",
+    "vi": "Tập hợp khác rỗng",
+    "alt": [
+      "tập khác rỗng",
+      "tập hợp khác rỗng"
+    ],
+    "en": "Non-empty set"
+  },
+  {
+    "day": "Ngày 02 - Tập hợp",
+    "days": [
+      2
+    ],
+    "zh": "有限集",
+    "pinyin": "yǒuxiànjí",
+    "vi": "Tập hữu hạn",
+    "alt": [
+      "tập hữu hạn"
+    ],
+    "en": "Finite set"
+  },
+  {
+    "day": "Ngày 02 - Tập hợp",
+    "days": [
+      2
+    ],
+    "zh": "列举法",
+    "pinyin": "lièjǔfǎ",
+    "vi": "Phương pháp liệt kê phần tử",
+    "alt": [
+      "liệt kê",
+      "phương pháp liệt kê"
+    ],
+    "en": "Roster / Listing method"
+  },
+  {
+    "day": "Ngày 02 - Tập hợp",
+    "days": [
+      2
+    ],
+    "zh": "正整数集",
+    "pinyin": "zhèngzhěngshùjí",
+    "vi": "Tập số nguyên dương (N*)",
+    "alt": [
+      "số nguyên dương",
+      "tập số nguyên dương"
+    ],
+    "en": "Positive integers (N*)"
+  },
+  {
+    "day": "Ngày 02 - Tập hợp",
+    "days": [
+      2
+    ],
+    "zh": "有理数集",
+    "pinyin": "yǒulǐshùjí",
+    "vi": "Tập số hữu tỉ (Q)",
+    "alt": [
+      "số hữu tỉ",
+      "tập số hữu tỉ"
+    ],
+    "en": "Rational numbers (Q)"
+  },
+  {
+    "day": "Ngày 02 - Tập hợp",
+    "days": [
+      2
+    ],
+    "zh": "公共元素",
+    "pinyin": "gōnggòng yuánsù",
+    "vi": "Phần tử chung",
+    "alt": [
+      "phần tử chung"
+    ],
+    "en": "Common element"
+  },
+  {
+    "day": "Ngày 03 - Bất phương trình",
+    "days": [
+      3
+    ],
+    "zh": "分式不等式",
+    "pinyin": "fēnshì bùděngshì",
+    "vi": "Bất phương trình phân thức",
+    "alt": [
+      "bất phương trình phân thức"
+    ],
+    "en": "Rational inequality"
+  },
+  {
+    "day": "Ngày 03 - Bất phương trình",
+    "days": [
+      3
+    ],
+    "zh": "一元二次不等式",
+    "pinyin": "yīyuán èrcì bùděngshì",
+    "vi": "Bất phương trình bậc hai một ẩn",
+    "alt": [
+      "bất phương trình bậc hai"
+    ],
+    "en": "Quadratic inequality"
+  },
+  {
+    "day": "Ngày 03 - Bất phương trình",
+    "days": [
+      3
+    ],
+    "zh": "均值不等式",
+    "pinyin": "jūnzhí bùděngshì",
+    "vi": "Bất đẳng thức Cô-si (AM-GM)",
+    "alt": [
+      "bất đẳng thức cô-si",
+      "am-gm",
+      "cauchy"
+    ],
+    "en": "AM-GM inequality"
+  },
+  {
+    "day": "Ngày 03 - Bất phương trình",
+    "days": [
+      3,
+      4
+    ],
+    "zh": "实根",
+    "pinyin": "shígēn",
+    "vi": "Nghiệm thực",
+    "alt": [
+      "nghiệm thực"
+    ],
+    "en": "Real root"
+  },
+  {
+    "day": "Ngày 03 - Bất phương trình",
+    "days": [
+      3
+    ],
+    "zh": "无解",
+    "pinyin": "wújiě",
+    "vi": "Vô nghiệm",
+    "alt": [
+      "vô nghiệm"
+    ],
+    "en": "No solution"
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "days": [
+      4
+    ],
+    "zh": "单调性",
+    "pinyin": "dāndiàoxìng",
+    "vi": "Tính đơn điệu",
+    "alt": [
+      "tính đơn điệu"
+    ],
+    "en": "Monotonicity"
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "days": [
+      4
+    ],
+    "zh": "非单调",
+    "pinyin": "fēidāndiào",
+    "vi": "Không đơn điệu",
+    "alt": [
+      "không đơn điệu"
+    ],
+    "en": "Non-monotonic"
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "days": [
+      4
+    ],
+    "zh": "先增后减",
+    "pinyin": "xiān zēng hòu jiǎn",
+    "vi": "Tăng rồi giảm (Đồng biến rồi nghịch biến)",
+    "alt": [
+      "tăng rồi giảm"
+    ],
+    "en": "Increases then decreases"
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "days": [
+      4
+    ],
+    "zh": "先减后增",
+    "pinyin": "xiān jiǎn hòu zēng",
+    "vi": "Giảm rồi tăng (Nghịch biến rồi đồng biến)",
+    "alt": [
+      "giảm rồi tăng"
+    ],
+    "en": "Decreases then increases"
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "days": [
+      4
+    ],
+    "zh": "常函数",
+    "pinyin": "chánghánshù",
+    "vi": "Hàm hằng (y = c)",
+    "alt": [
+      "hàm hằng"
+    ],
+    "en": "Constant function"
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "days": [
+      4
+    ],
+    "zh": "奇偶性",
+    "pinyin": "jī’ǒuxìng",
+    "vi": "Tính chẵn lẻ",
+    "alt": [
+      "tính chẵn lẻ"
+    ],
+    "en": "Parity (even/odd)"
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "days": [
+      4
+    ],
+    "zh": "递增区间",
+    "pinyin": "dìzēng qūjiān",
+    "vi": "Khoảng đồng biến",
+    "alt": [
+      "khoảng đồng biến"
+    ],
+    "en": "Increasing interval"
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "days": [
+      4
+    ],
+    "zh": "递减区间",
+    "pinyin": "dìjiǎn qūjiān",
+    "vi": "Khoảng nghịch biến",
+    "alt": [
+      "khoảng nghịch biến"
+    ],
+    "en": "Decreasing interval"
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "days": [
+      4
+    ],
+    "zh": "一次函数",
+    "pinyin": "yīcì hánshù",
+    "vi": "Hàm số bậc nhất",
+    "alt": [
+      "hàm bậc nhất"
+    ],
+    "en": "Linear function"
+  },
+  {
+    "day": "Ngày 04 - Hàm số",
+    "days": [
+      4
+    ],
+    "zh": "分段函数",
+    "pinyin": "fēnduàn hánshù",
+    "vi": "Hàm từng khúc (chia nhánh)",
+    "alt": [
+      "hàm từng khúc",
+      "hàm chia nhánh"
+    ],
+    "en": "Piecewise function"
+  },
+  {
+    "day": "Ngày 05 - Mũ & Logarit",
+    "days": [
+      5
+    ],
+    "zh": "真数",
+    "pinyin": "zhēnshù",
+    "vi": "Số bị lấy logarit (x trong log_a x > 0)",
+    "alt": [
+      "số dưới log",
+      "biểu thức trong log"
+    ],
+    "en": "Argument of log"
+  },
+  {
+    "day": "Ngày 05 - Mũ & Logarit",
+    "days": [
+      5
+    ],
+    "zh": "自然对数",
+    "pinyin": "zìrán duìshù",
+    "vi": "Logarit tự nhiên (ln x)",
+    "alt": [
+      "logarit tự nhiên",
+      "ln"
+    ],
+    "en": "Natural logarithm (ln)"
+  },
+  {
+    "day": "Ngày 05 - Mũ & Logarit",
+    "days": [
+      5
+    ],
+    "zh": "常用对数",
+    "pinyin": "chángyòng duìshù",
+    "vi": "Logarit thập phân (lg x / log10)",
+    "alt": [
+      "logarit thập phân",
+      "lg"
+    ],
+    "en": "Common logarithm (lg)"
+  },
+  {
+    "day": "Ngày 05 - Mũ & Logarit",
+    "days": [
+      5
+    ],
+    "zh": "换底公式",
+    "pinyin": "huàndǐ gōngshì",
+    "vi": "Công thức đổi cơ số logarit",
+    "alt": [
+      "đổi cơ số",
+      "công thức đổi cơ số"
+    ],
+    "en": "Change of base formula"
+  },
+  {
+    "day": "Ngày 05 - Mũ & Logarit",
+    "days": [
+      5
+    ],
+    "zh": "定点",
+    "pinyin": "dìngdiǎn",
+    "vi": "Điểm cố định (đồ thị luôn đi qua)",
+    "alt": [
+      "điểm cố định"
+    ],
+    "en": "Fixed point"
+  },
+  {
+    "day": "Ngày 06 - Lượng giác",
+    "days": [
+      6,
+      7
+    ],
+    "zh": "第一象限",
+    "pinyin": "dì-yī xiàngxiàn",
+    "vi": "Góc phần tư thứ I (x>0, y>0)",
+    "alt": [
+      "góc phần tư 1",
+      "góc phần tư thứ nhất"
+    ],
+    "en": "Quadrant I"
+  },
+  {
+    "day": "Ngày 06 - Lượng giác",
+    "days": [
+      6,
+      7
+    ],
+    "zh": "第三象限",
+    "pinyin": "dì-sān xiàngxiàn",
+    "vi": "Góc phần tư thứ III (x<0, y<0)",
+    "alt": [
+      "góc phần tư 3",
+      "góc phần tư thứ ba"
+    ],
+    "en": "Quadrant III"
+  },
+  {
+    "day": "Ngày 06 - Lượng giác",
+    "days": [
+      6,
+      7
+    ],
+    "zh": "终边",
+    "pinyin": "zhōngbiān",
+    "vi": "Cạnh cuối của góc lượng giác",
+    "alt": [
+      "cạnh cuối",
+      "tia cuối"
+    ],
+    "en": "Terminal side"
+  },
+  {
+    "day": "Ngày 06 - Lượng giác",
+    "days": [
+      7
+    ],
+    "zh": "二倍角",
+    "pinyin": "èrbèijiǎo",
+    "vi": "Góc nhân đôi (2α)",
+    "alt": [
+      "góc nhân đôi",
+      "nhân đôi"
+    ],
+    "en": "Double angle"
+  },
+  {
+    "day": "Ngày 06 - Lượng giác",
+    "days": [
+      7
+    ],
+    "zh": "最小正周期",
+    "pinyin": "zuìxiǎo zhèngzhōuqī",
+    "vi": "Chu kỳ dương nhỏ nhất (T)",
+    "alt": [
+      "chu kỳ dương nhỏ nhất",
+      "chu kỳ nhỏ nhất"
+    ],
+    "en": "Smallest positive period"
+  },
+  {
+    "day": "Ngày 06 - Lượng giác",
+    "days": [
+      7
+    ],
+    "zh": "振幅",
+    "pinyin": "zhènfú",
+    "vi": "Biên độ (|A|)",
+    "alt": [
+      "biên độ"
+    ],
+    "en": "Amplitude"
+  },
+  {
+    "day": "Ngày 06 - Lượng giác",
+    "days": [
+      7
+    ],
+    "zh": "正弦定理",
+    "pinyin": "zhèngxián dìnglǐ",
+    "vi": "Định lý Sin",
+    "alt": [
+      "định lý sin"
+    ],
+    "en": "Law of Sines"
+  },
+  {
+    "day": "Ngày 06 - Lượng giác",
+    "days": [
+      7
+    ],
+    "zh": "余弦定理",
+    "pinyin": "yúxián dìnglǐ",
+    "vi": "Định lý Cosin",
+    "alt": [
+      "định lý cos",
+      "định lý cosin"
+    ],
+    "en": "Law of Cosines"
+  },
+  {
+    "day": "Ngày 08 - Dãy số",
+    "days": [
+      8
+    ],
+    "zh": "等差中项",
+    "pinyin": "děngchā zhōngxiàng",
+    "vi": "Trung bình cộng (2b = a + c)",
+    "alt": [
+      "trung bình cộng"
+    ],
+    "en": "Arithmetic mean"
+  },
+  {
+    "day": "Ngày 08 - Dãy số",
+    "days": [
+      8
+    ],
+    "zh": "等比中项",
+    "pinyin": "děngbǐ zhōngxiàng",
+    "vi": "Trung bình nhân (b² = ac)",
+    "alt": [
+      "trung bình nhân"
+    ],
+    "en": "Geometric mean"
+  },
+  {
+    "day": "Ngày 08 - Dãy số",
+    "days": [
+      8
+    ],
+    "zh": "递推公式",
+    "pinyin": "dìtuī gōngshì",
+    "vi": "Công thức truy hồi",
+    "alt": [
+      "truy hồi",
+      "công thức truy hồi"
+    ],
+    "en": "Recurrence relation"
+  },
+  {
+    "day": "Ngày 08 - Dãy số",
+    "days": [
+      8
+    ],
+    "zh": "裂项相消",
+    "pinyin": "lièxiàng xiāngxiāo",
+    "vi": "Phương pháp tách sai phân khử liên tiếp",
+    "alt": [
+      "sai phân",
+      "tách sai phân"
+    ],
+    "en": "Telescoping sum"
+  },
+  {
+    "day": "Ngày 09 - Hình giải tích",
+    "days": [
+      9,
+      10
+    ],
+    "zh": "直线方程",
+    "pinyin": "zhíxiàn fāngchéng",
+    "vi": "Phương trình đường thẳng",
+    "alt": [
+      "phương trình đường thẳng"
+    ],
+    "en": "Equation of a line"
+  },
+  {
+    "day": "Ngày 09 - Hình giải tích",
+    "days": [
+      9,
+      10
+    ],
+    "zh": "截距",
+    "pinyin": "jiéjù",
+    "vi": "Giao điểm trục / Hệ số chắn (x_0, y_0)",
+    "alt": [
+      "hệ số chắn",
+      "đoạn chắn"
+    ],
+    "en": "Intercept"
+  },
+  {
+    "day": "Ngày 09 - Hình giải tích",
+    "days": [
+      9
+    ],
+    "zh": "向量",
+    "pinyin": "xiàngliàng",
+    "vi": "Vectơ",
+    "alt": [
+      "vectơ",
+      "vector"
+    ],
+    "en": "Vector"
+  },
+  {
+    "day": "Ngày 09 - Hình giải tích",
+    "days": [
+      9
+    ],
+    "zh": "数量积",
+    "pinyin": "shùliàngjī",
+    "vi": "Tích vô hướng (a·b = x1x2 + y1y2)",
+    "alt": [
+      "tích vô hướng"
+    ],
+    "en": "Dot product"
+  },
+  {
+    "day": "Ngày 09 - Hình giải tích",
+    "days": [
+      9
+    ],
+    "zh": "夹角",
+    "pinyin": "jiājiǎo",
+    "vi": "Góc giữa hai vectơ / hai đường thẳng",
+    "alt": [
+      "góc giữa hai đường",
+      "góc kẹp"
+    ],
+    "en": "Angle between"
+  },
+  {
+    "day": "Ngày 09 - Hình giải tích",
+    "days": [
+      9,
+      10
+    ],
+    "zh": "中点",
+    "pinyin": "zhōngdiǎn",
+    "vi": "Trung điểm",
+    "alt": [
+      "trung điểm"
+    ],
+    "en": "Midpoint"
+  },
+  {
+    "day": "Ngày 09 - Hình giải tích",
+    "days": [
+      9,
+      10,
+      11
+    ],
+    "zh": "交点",
+    "pinyin": "jiāodiǎn",
+    "vi": "Giao điểm",
+    "alt": [
+      "giao điểm"
+    ],
+    "en": "Intersection point"
+  },
+  {
+    "day": "Ngày 10 - Đường tròn",
+    "days": [
+      10,
+      11
+    ],
+    "zh": "弦长",
+    "pinyin": "xiáncháng",
+    "vi": "Độ dài dây cung",
+    "alt": [
+      "độ dài dây cung",
+      "dây cung"
+    ],
+    "en": "Chord length"
+  },
+  {
+    "day": "Ngày 10 - Đường tròn",
+    "days": [
+      10
+    ],
+    "zh": "一般方程",
+    "pinyin": "yībān fāngchéng",
+    "vi": "Phương trình dạng tổng quát",
+    "alt": [
+      "phương trình tổng quát"
+    ],
+    "en": "General equation"
+  },
+  {
+    "day": "Ngày 11 - Ba đường Conic",
+    "days": [
+      11,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "zh": "标准方程",
+    "pinyin": "biāozhǔn fāngchéng",
+    "vi": "Phương trình chính tắc",
+    "alt": [
+      "phương trình chính tắc"
+    ],
+    "en": "Standard equation"
+  },
+  {
+    "day": "Ngày 11 - Ba đường Conic",
+    "days": [
+      11,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "zh": "焦距",
+    "pinyin": "jiāojù",
+    "vi": "Tiêu cự (2c)",
+    "alt": [
+      "tiêu cự"
+    ],
+    "en": "Focal distance (2c)"
+  },
+  {
+    "day": "Ngày 11 - Ba đường Conic",
+    "days": [
+      11
+    ],
+    "zh": "通径",
+    "pinyin": "tōngjìng",
+    "vi": "Dây cung qua tiêu vuông góc trục (2b²/a hoặc 2p)",
+    "alt": [
+      "thông kinh"
+    ],
+    "en": "Latus rectum"
+  },
+  {
+    "day": "Ngày 11 - Ba đường Conic",
+    "days": [
+      11
+    ],
+    "zh": "实轴",
+    "pinyin": "shízhóu",
+    "vi": "Trục thực (Hypebol, độ dài 2a)",
+    "alt": [
+      "trục thực"
+    ],
+    "en": "Transverse axis (2a)"
+  },
+  {
+    "day": "Ngày 11 - Ba đường Conic",
+    "days": [
+      11
+    ],
+    "zh": "虚轴",
+    "pinyin": "xūzhóu",
+    "vi": "Trục ảo (Hypebol, độ dài 2b)",
+    "alt": [
+      "trục ảo"
+    ],
+    "en": "Conjugate axis (2b)"
+  },
+  {
+    "day": "Ngày 11 - Ba đường Conic",
+    "days": [
+      11
+    ],
+    "zh": "开口方向",
+    "pinyin": "kāikǒu fāngxiàng",
+    "vi": "Hướng bề lõm / hướng mở (Parabol)",
+    "alt": [
+      "hướng mở",
+      "hướng bề lõm"
+    ],
+    "en": "Opening direction"
+  },
+  {
+    "day": "Ngày 12 - Số phức",
+    "days": [
+      12
+    ],
+    "zh": "虚数单位",
+    "pinyin": "xūshù dānwèi",
+    "vi": "Đơn vị ảo (i, với i² = -1)",
+    "alt": [
+      "đơn vị ảo"
+    ],
+    "en": "Imaginary unit (i)"
+  },
+  {
+    "day": "Ngày 12 - Số phức",
+    "days": [
+      12
+    ],
+    "zh": "复平面",
+    "pinyin": "fùpíngmiàn",
+    "vi": "Mặt phẳng phức",
+    "alt": [
+      "mặt phẳng phức"
+    ],
+    "en": "Complex plane"
+  },
+  {
+    "day": "Ngày 12 - Số phức",
+    "days": [
+      12
+    ],
+    "zh": "实轴/虚轴",
+    "pinyin": "shízhóu / xūzhóu",
+    "vi": "Trục thực / Trục ảo (mặt phẳng phức)",
+    "alt": [
+      "trục thực / trục ảo"
+    ],
+    "en": "Real / Imaginary axis"
+  },
+  {
+    "day": "Ngày 13 - XSTK",
+    "days": [
+      13
+    ],
+    "zh": "样本空间",
+    "pinyin": "yàngběn kōngjiān",
+    "vi": "Không gian mẫu (Ω)",
+    "alt": [
+      "không gian mẫu"
+    ],
+    "en": "Sample space"
+  },
+  {
+    "day": "Ngày 13 - XSTK",
+    "days": [
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "zh": "古典概型",
+    "pinyin": "gǔdiǎn gàixíng",
+    "vi": "Xác suất cổ điển",
+    "alt": [
+      "xác suất cổ điển"
+    ],
+    "en": "Classical probability"
+  },
+  {
+    "day": "Ngày 13 - XSTK",
+    "days": [
+      13
+    ],
+    "zh": "互斥事件",
+    "pinyin": "hùchì shìjiàn",
+    "vi": "Biến cố xung khắc",
+    "alt": [
+      "xung khắc",
+      "biến cố xung khắc"
+    ],
+    "en": "Mutually exclusive events"
+  },
+  {
+    "day": "Ngày 13 - XSTK",
+    "days": [
+      13
+    ],
+    "zh": "独立事件",
+    "pinyin": "dúlì shìjiàn",
+    "vi": "Biến cố độc lập",
+    "alt": [
+      "độc lập",
+      "biến cố độc lập"
+    ],
+    "en": "Independent events"
+  },
+  {
+    "day": "Ngày 13 - XSTK",
+    "days": [
+      13
+    ],
+    "zh": "正态分布",
+    "pinyin": "zhèngtài fēnbù",
+    "vi": "Phân phối chuẩn N(μ, σ²)",
+    "alt": [
+      "phân phối chuẩn"
+    ],
+    "en": "Normal distribution"
+  },
+  {
+    "day": "Ngày 13 - XSTK",
+    "days": [
+      13
+    ],
+    "zh": "排列",
+    "pinyin": "páiliè",
+    "vi": "Chỉnh hợp / Hoán vị (A_n^m)",
+    "alt": [
+      "chỉnh hợp",
+      "hoán vị"
+    ],
+    "en": "Permutation"
+  },
+  {
+    "day": "Ngày 13 - XSTK",
+    "days": [
+      13
+    ],
+    "zh": "组合",
+    "pinyin": "zǔhé",
+    "vi": "Tổ hợp (C_n^m)",
+    "alt": [
+      "tổ hợp"
+    ],
+    "en": "Combination"
+  },
+  {
+    "day": "Ngày 13 - XSTK",
+    "days": [
+      13
+    ],
+    "zh": "频率分布直方图",
+    "pinyin": "pínlǜ fēnbù zhífāngtú",
+    "vi": "Biểu đồ tần suất hình cột",
+    "alt": [
+      "biểu đồ tần suất",
+      "histogram"
+    ],
+    "en": "Frequency histogram"
+  },
+  {
+    "day": "Ngày 13 - XSTK",
+    "days": [
+      9,
+      13
+    ],
+    "zh": "表面积",
+    "pinyin": "biǎomiànjī",
+    "vi": "Diện tích toàn phần / bề mặt",
+    "alt": [
+      "diện tích bề mặt",
+      "diện tích toàn phần"
+    ],
+    "en": "Surface area"
+  },
+  {
+    "day": "Ngày 13 - XSTK",
+    "days": [
+      9,
+      13
+    ],
+    "zh": "体积",
+    "pinyin": "tǐjī",
+    "vi": "Thể tích (khối không gian)",
+    "alt": [
+      "thể tích"
+    ],
+    "en": "Volume"
+  },
+  {
+    "day": "Ngày 13 - XSTK",
+    "days": [
+      9,
+      13
+    ],
+    "zh": "外接球",
+    "pinyin": "wàijiēqiú",
+    "vi": "Mặt cầu ngoại tiếp",
+    "alt": [
+      "mặt cầu ngoại tiếp",
+      "cầu ngoại tiếp"
+    ],
+    "en": "Circumscribed sphere"
+  },
+  {
+    "day": "Ngày 14 - Giải tích",
+    "days": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "zh": "极值点",
+    "pinyin": "jízhídiǎn",
+    "vi": "Điểm cực trị",
+    "alt": [
+      "điểm cực trị"
+    ],
+    "en": "Extremum point"
+  },
+  {
+    "day": "Ngày 14 - Giải tích",
+    "days": [
+      14
+    ],
+    "zh": "单调区间",
+    "pinyin": "dāndiào qūjiān",
+    "vi": "Khoảng đơn điệu",
+    "alt": [
+      "khoảng đơn điệu"
+    ],
+    "en": "Monotonic interval"
+  },
+  {
+    "day": "Ngày 14 - Giải tích",
+    "days": [
+      14
+    ],
+    "zh": "零点",
+    "pinyin": "língdiǎn",
+    "vi": "Không điểm / Nghiệm của f(x) = 0",
+    "alt": [
+      "không điểm",
+      "nghiệm phương trình"
+    ],
+    "en": "Zero / Root of f(x)=0"
+  },
+  {
+    "day": "Ngày 14 - Giải tích",
+    "days": [
+      14
+    ],
+    "zh": "切线斜率",
+    "pinyin": "qiēxiàn xiélǜ",
+    "vi": "Hệ số góc tiếp tuyến k = f'(x0)",
+    "alt": [
+      "hệ số góc tiếp tuyến"
+    ],
+    "en": "Slope of tangent"
+  },
+  {
+    "day": "Ngày 14 - Giải tích",
+    "days": [
+      14
+    ],
+    "zh": "定积分",
+    "pinyin": "dìngjīfēn",
+    "vi": "Tích phân xác định",
+    "alt": [
+      "tích phân xác định"
+    ],
+    "en": "Definite integral"
+  }
+]

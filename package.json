@@ -1,0 +1,19 @@
+{
+  "name": "csca-math-study-pack",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build_pack.mjs",
+    "build:web": "node scripts/build_pack.mjs --target=web",
+    "compile:docs": "node scripts/content/docs/build_tactical_docs.mjs",
+    "compile:pdfs": "node scripts/content/bilingual_pdfs/gen_retypeset_1.mjs && node scripts/content/bilingual_pdfs/compile_sources.mjs",
+    "verify": "node scripts/verify_pack.mjs --target=full",
+    "verify:web": "node scripts/verify_pack.mjs --target=web"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "katex": "^0.19.1",
+    "pdfjs-dist": "^6.5.438"
+  }
+}

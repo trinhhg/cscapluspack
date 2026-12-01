@@ -1,0 +1,9 @@
+node_modules/
+_downloads/
+dist/
+web_dist/
+*.zip
+.tmp*
+*.tmp
+.DS_Store
+Thumbs.db
