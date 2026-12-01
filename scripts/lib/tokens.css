@@ -1,16 +1,20 @@
-/* 3-Layer Design Token Architecture: Primitive -> Semantic -> Component */
+/* 3-Layer Design Token Architecture: Primitive -> Semantic -> Component (Emerald CSCA v3) */
 :root {
   /* Layer 1: Primitive Tokens */
+  --p-emerald-50: #ecfdf5;
+  --p-emerald-100: #d1fae5;
+  --p-emerald-200: #a7f3d0;
+  --p-emerald-500: #10b981;
+  --p-emerald-600: #059669;
+  --p-emerald-700: #047857;
+  --p-emerald-900: #064e3b;
+  --p-teal-600: #0d9488;
+  --p-teal-700: #0f766e;
+
   --p-blue-50: #eff6ff;
   --p-blue-100: #dbeafe;
-  --p-blue-500: #3b82f6;
   --p-blue-600: #2563eb;
-  --p-blue-700: #1d4ed8;
   --p-blue-900: #1e3a8a;
-  --p-emerald-50: #ecfdf5;
-  --p-emerald-100: #dcfce7;
-  --p-emerald-600: #16a34a;
-  --p-emerald-800: #166534;
   --p-rose-100: #fee2e2;
   --p-rose-600: #dc2626;
   --p-rose-800: #991b1b;
@@ -27,28 +31,28 @@
   --p-slate-700: #334155;
   --p-slate-800: #1e293b;
   --p-slate-900: #0f172a;
-  --p-slate-950: #020617;
 
   --p-font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
   --p-font-zh: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
   --p-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
-  /* Layer 2: Semantic Tokens (Light default) */
-  --bg-canvas: #f4f7fb;
+  /* Layer 2: Semantic Tokens (Light Emerald Default) */
+  --bg-canvas: #f2f7f4;
   --bg-surface: #ffffff;
-  --bg-surface-subtle: #f8fafc;
-  --bg-surface-hover: #f1f5f9;
-  --text-primary: #111827;
+  --bg-surface-subtle: #f7faf8;
+  --bg-surface-hover: #edf5f0;
+  --text-primary: #0f1f18;
   --text-secondary: #334155;
   --text-muted: #64748b;
-  --border-subtle: #e2e8f0;
-  --border-strong: #cbd5e1;
-  --accent-primary: var(--p-blue-600);
-  --accent-primary-hover: var(--p-blue-700);
-  --accent-soft: var(--p-blue-50);
-  --accent-fg: var(--p-blue-900);
+  --border-subtle: #dce7e1;
+  --border-strong: #bfd2c7;
+  --accent-primary: var(--p-emerald-600);
+  --accent-primary-hover: var(--p-emerald-700);
+  --accent-secondary: var(--p-teal-600);
+  --accent-soft: var(--p-emerald-50);
+  --accent-fg: var(--p-emerald-900);
   --status-ok-bg: var(--p-emerald-100);
-  --status-ok-fg: var(--p-emerald-800);
+  --status-ok-fg: var(--p-emerald-900);
   --status-bad-bg: var(--p-rose-100);
   --status-bad-fg: var(--p-rose-800);
   --status-warn-bg: var(--p-amber-100);
@@ -57,65 +61,66 @@
   /* Layer 3: Component Tokens */
   --card-radius: 14px;
   --pill-radius: 8px;
-  --card-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
-  --hero-gradient: linear-gradient(135deg, #0f2b6d, #2563eb 58%, #0ea5e9);
-  --badge-vi-bg: var(--p-emerald-100); --badge-vi-fg: var(--p-emerald-800);
+  --card-shadow: 0 4px 14px rgba(6, 78, 59, 0.06);
+  --hero-gradient: linear-gradient(135deg, #064e3b 0%, #059669 56%, #0d9488 100%);
+  --badge-vi-bg: var(--p-emerald-100); --badge-vi-fg: var(--p-emerald-900);
   --badge-en-bg: var(--p-blue-100); --badge-en-fg: var(--p-blue-900);
   --badge-zh-bg: var(--p-rose-100); --badge-zh-fg: var(--p-rose-800);
   --badge-zhvi-bg: var(--p-indigo-100); --badge-zhvi-fg: var(--p-indigo-800);
   --badge-img-bg: var(--p-amber-100); --badge-img-fg: var(--p-amber-800);
   --kpi-bg: var(--p-emerald-50);
-  --kpi-border: #bbf7d0;
-  --handbook-bg: #f0f9ff;
-  --handbook-border: #bae6fd;
+  --kpi-border: #a7f3d0;
+  --handbook-bg: #f0fdfa;
+  --handbook-border: #99f6e4;
   --handcalc-bg: #fffbeb;
   --handcalc-border: #fde68a;
   --extra-bg: #f1f5f9;
   --extra-fg: #475569;
-  --formula-bg: var(--p-slate-50);
+  --formula-bg: #f6fbf8;
   --code-bg: var(--p-slate-100);
   --input-bg: #ffffff;
 }
 
 :root[data-theme="dark"] {
-  --bg-canvas: #0b1120;
-  --bg-surface: #111827;
-  --bg-surface-subtle: #1e293b;
-  --bg-surface-hover: #263348;
-  --text-primary: #f1f5f9;
+  --bg-canvas: #071310;
+  --bg-surface: #0d1d18;
+  --bg-surface-subtle: #122620;
+  --bg-surface-hover: #19332b;
+  --text-primary: #ecfdf5;
   --text-secondary: #cbd5e1;
   --text-muted: #94a3b8;
-  --border-subtle: #273449;
-  --border-strong: #3b4b63;
-  --accent-primary: #3b82f6;
-  --accent-primary-hover: #60a5fa;
-  --accent-soft: rgba(37, 99, 235, 0.16);
-  --accent-fg: #93c5fd;
-  --status-ok-bg: rgba(22, 163, 74, 0.2);
-  --status-ok-fg: #86efac;
+  --border-subtle: #1f3b32;
+  --border-strong: #2d5347;
+  --accent-primary: #10b981;
+  --accent-primary-hover: #34d399;
+  --accent-secondary: #14b8a6;
+  --accent-soft: rgba(16, 185, 129, 0.16);
+  --accent-fg: #6ee7b7;
+  --status-ok-bg: rgba(16, 185, 129, 0.22);
+  --status-ok-fg: #6ee7b7;
   --status-bad-bg: rgba(220, 38, 38, 0.22);
   --status-bad-fg: #fca5a5;
   --status-warn-bg: rgba(217, 119, 6, 0.22);
   --status-warn-fg: #fcd34d;
 
-  --card-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
-  --hero-gradient: linear-gradient(135deg, #09183f, #1d4ed8 58%, #0284c7);
-  --badge-vi-bg: rgba(22, 163, 74, 0.22); --badge-vi-fg: #86efac;
+  --card-shadow: 0 6px 20px rgba(0, 0, 0, 0.42);
+  --hero-gradient: linear-gradient(135deg, #022c22 0%, #047857 58%, #0f766e 100%);
+  --badge-vi-bg: rgba(16, 185, 129, 0.22); --badge-vi-fg: #6ee7b7;
   --badge-en-bg: rgba(37, 99, 235, 0.25); --badge-en-fg: #93c5fd;
   --badge-zh-bg: rgba(220, 38, 38, 0.24); --badge-zh-fg: #fca5a5;
   --badge-zhvi-bg: rgba(99, 102, 241, 0.25); --badge-zhvi-fg: #c7d2fe;
   --badge-img-bg: rgba(217, 119, 6, 0.24); --badge-img-fg: #fcd34d;
-  --kpi-bg: rgba(22, 163, 74, 0.1);
-  --kpi-border: rgba(34, 197, 94, 0.35);
-  --handbook-bg: rgba(14, 165, 233, 0.12);
-  --handbook-border: rgba(56, 189, 248, 0.32);
+  --kpi-bg: rgba(16, 185, 129, 0.1);
+  --kpi-border: rgba(52, 211, 153, 0.32);
+  --handbook-bg: rgba(20, 184, 166, 0.12);
+  --handbook-border: rgba(45, 212, 191, 0.3);
   --handcalc-bg: rgba(217, 119, 6, 0.12);
   --handcalc-border: rgba(251, 191, 36, 0.32);
   --extra-bg: rgba(148, 163, 184, 0.16);
   --extra-fg: #cbd5e1;
-  --formula-bg: #172033;
-  --code-bg: #1e293b;
-  --input-bg: #0f172a;
+  --formula-bg: #11241e;
+  --code-bg: #162e27;
+  --input-bg: #0b1814;
 }
 
 * { box-sizing: border-box; }
@@ -131,6 +136,10 @@ html, body {
 code, pre { font-family: var(--p-font-mono); background: var(--code-bg); border-radius: 5px; }
 code { padding: 1px 6px; font-size: 0.88em; }
 pre { padding: 12px 14px; overflow-x: auto; border: 1px solid var(--border-subtle); }
+
+.ico { flex-shrink: 0; vertical-align: -0.18em; display: inline-block; }
+.flag-ico { flex-shrink: 0; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.14); display: inline-block; vertical-align: -0.1em; }
+.flag-pair { display: inline-flex; align-items: center; gap: 3px; vertical-align: middle; }
 
 /* Standalone Document Page Layout */
 .doc-shell { max-width: 980px; margin: 0 auto; padding: 24px 18px 64px; }

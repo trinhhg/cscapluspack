@@ -12,6 +12,8 @@ import {
   renderStandalonePage
 } from './lib/render_html.mjs';
 import { buildDashboardHtml } from './lib/build_dashboard.mjs';
+import { getFormulasForDay, buildSolutionFormulaBlockMd } from './lib/handbook_index.mjs';
+import { buildCbtBank } from './lib/cbt_builder.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -130,10 +132,19 @@ function getDayVocab(d) {
   );
 }
 
-// 3. Solutions -> Dap_an_va_Loi_giai/*.md + *.html
+// 3. Solutions -> Dap_an_va_Loi_giai/*.md + *.html (embed full cited Sổ tay 02 formulas so learners never look up codes blindly)
 const solutionFilesOnDisk = fs.readdirSync(SOL_SRC_DIR).filter((f) => f.endsWith('.md')).sort();
 for (const sf of solutionFilesOnDisk) {
-  const mdText = fs.readFileSync(path.join(SOL_SRC_DIR, sf), 'utf8');
+  let mdText = fs.readFileSync(path.join(SOL_SRC_DIR, sf), 'utf8');
+  const formulaBlock = buildSolutionFormulaBlockMd(mdText);
+  if (formulaBlock && !mdText.includes('Trích Nguyên Văn')) {
+    const insertAt = mdText.search(/\n##\s+(?:Bảng đáp án|Phần|Bài|Hướng dẫn)/i);
+    if (insertAt > 0) {
+      mdText = `${mdText.slice(0, insertAt)}\n${formulaBlock}${mdText.slice(insertAt)}`;
+    } else {
+      mdText = `${mdText}\n${formulaBlock}`;
+    }
+  }
   const firstHeading = (mdText.match(/^#\s+(.+)$/m) || [])[1] || sf.replace(/\.md$/i, '');
   writeMdAndHtml({
     outDir: path.join(OUT_ROOT, 'Dap_an_va_Loi_giai'),
@@ -196,8 +207,33 @@ function resolveSourceFile(f) {
   throw new Error(`Missing source file for ${f.num} (${f.cleanName})`);
 }
 
-function buildDayMarkdown(d, filesForRoute, routeLabel) {
+function classifyAndSortDayFiles(files, routeKey) {
+  const langScore = (f) => {
+    if (routeKey === 'vi_zh') {
+      return f.lang === 'ZH-VI' ? 1 : f.lang === 'VI' ? 2 : f.lang === 'ZH' ? 3 : f.lang === 'IMG' ? 4 : 5;
+    }
+    return f.lang === 'VI' ? 1 : f.lang === 'ZH-VI' ? 2 : f.lang === 'ZH' ? 3 : f.lang === 'IMG' ? 4 : 5;
+  };
+  const isPureTheory = (f) => ['01', '02', '14', '17', '18', '19', '20', '45G', '48G'].includes(f.num) || (/^Lý thuyết/i.test(f.role) && f.num === '23');
+  const isSolNote = (f) => ['36', '40', '44'].includes(f.num);
+  const rank = (f) => {
+    if (isPureTheory(f)) return 10 + langScore(f);
+    if (!f.extra && !isSolNote(f)) return 20 + langScore(f);
+    if (isSolNote(f)) return 30 + langScore(f);
+    return 40 + langScore(f);
+  };
+  const sorted = [...files].sort((a, b) => rank(a) - rank(b) || String(a.num).localeCompare(String(b.num)));
+  return {
+    theoryFiles: sorted.filter((f) => isPureTheory(f)),
+    coreDrills: sorted.filter((f) => !isPureTheory(f) && !f.extra),
+    extraDrills: sorted.filter((f) => !isPureTheory(f) && f.extra),
+  };
+}
+
+function buildDayMarkdown(d, filesForRoute, routeLabel, routeKey) {
   const dayVocab = getDayVocab(d);
+  const dayFormulas = getFormulasForDay(d.day, d.formulaIds);
+  const { theoryFiles, coreDrills, extraDrills } = classifyAndSortDayFiles(filesForRoute, routeKey);
   const mdLines = [
     `# ${d.title}`,
     '',
@@ -208,7 +244,7 @@ function buildDayMarkdown(d, filesForRoute, routeLabel) {
     `- **Thời lượng gợi ý:** ${d.duration}`,
     `- **Sổ tay 136 CT & Tính tay:** [02_So_tay_Toan_CSCA.md](../../02_So_tay_Toan_CSCA.md) | **Tổng hợp ${VOCAB.length} Từ vựng:** [01_Tu_vung_Toan_CSCA_Tong_hop.md](../../01_Tu_vung_Toan_CSCA_Tong_hop.md) | [Excel](../../00_Tu_vung_Toan_CSCA.xlsx)`,
     '',
-    `## 1. Mục tiêu & KPI Bắt Buộc Của Ngày`,
+    `## Mục tiêu & KPI Bắt Buộc Của Ngày`,
     `${d.goal}`,
     '',
     `| Chỉ tiêu | Yêu cầu cụ thể |`,
@@ -219,19 +255,35 @@ function buildDayMarkdown(d, filesForRoute, routeLabel) {
     ''
   ];
 
-  if (d.handbookRefs || d.handCalcGuide) {
-    mdLines.push(`## 2. Công thức Sổ tay 02 áp dụng & Quy trình Tính tay Không Máy Tính`);
-    if (d.handbookRefs) {
-      mdLines.push(`- **Tra cứu trực tiếp Sổ tay \`02\`:** **${d.handbookRefs.section}** (\`${d.handbookRefs.codes}\`) — *${d.handbookRefs.summary}* ([Mở Sổ tay 02](../../02_So_tay_Toan_CSCA.md))`);
+  mdLines.push(`## Bước 1: Công thức Sổ tay 02 (Trích nguyên văn), Mẹo Tính tay & Từ vựng Ngày ${String(d.day).padStart(2, '0')}`);
+  if (dayFormulas.length > 0) {
+    mdLines.push(`### 1.1 Công thức áp dụng trực tiếp trong Ngày ${String(d.day).padStart(2, '0')} (${dayFormulas.length} công thức — không cần tra ngược)`);
+    for (const fm of dayFormulas) {
+      mdLines.push(`- **CT #${fm.id} — ${fm.title}:** ${fm.bodyMd}`);
     }
-    if (d.handCalcGuide) {
-      mdLines.push('', d.handCalcGuide);
+    mdLines.push('');
+  }
+  if (d.handCalcGuide) {
+    mdLines.push(`### 1.2 Quy trình Giải nhanh & Tính tay Không Máy Tính`, d.handCalcGuide, '');
+  }
+  if (dayVocab.length > 0) {
+    mdLines.push(
+      `### 1.3 Từ vựng Tiếng Trung sẽ gặp hôm nay (${dayVocab.length} từ — Tự động hiện Pinyin)`,
+      `> Hiển thị đầy đủ Pinyin để bạn đọc hiểu ngay khi học bài; khi muốn tự kiểm tra gõ chữ hoặc lật Flashcard, dùng tab **Từ vựng & Flashcard** trên [\`index.html\`](../../index.html) hoặc [Excel](../../00_Tu_vung_Toan_CSCA.xlsx).`,
+      '',
+      `| Chữ Hán (ZH) | Pinyin | Nghĩa Tiếng Việt | Thuật ngữ Tiếng Anh |`,
+      `| :---: | :--- | :--- | :--- |`
+    );
+    for (const v of dayVocab) {
+      const viEsc = String(v.vi || '').replace(/\|/g, '\\|');
+      const enEsc = String(v.en || '').replace(/\|/g, '\\|');
+      mdLines.push(`| **${v.zh}** | \`${v.pinyin}\` | ${viEsc} | ${enEsc} |`);
     }
     mdLines.push('');
   }
 
   mdLines.push(
-    `## 3. Giảng giải lý thuyết, Ví dụ mẫu & Bẫy cần tránh`,
+    `## Bước 2: Lý thuyết trọng tâm, Ví dụ mẫu & Bẫy cần tránh`,
     d.theory,
     ''
   );
@@ -250,72 +302,78 @@ function buildDayMarkdown(d, filesForRoute, routeLabel) {
     );
   }
 
-  mdLines.push(
-    `## 4. Lộ trình tự học từng bước (${d.duration})`,
-    ...d.schedule.map((s, idx) => `${idx + 1}. ${s}`),
-    ''
-  );
+  const formatFileRow = (m, stepTag) => {
+    const ansCell = m.solRelFromRoot
+      ? `${m.ansStatus} — [Xem lời giải 4 lớp](../../${encodeURI(m.solRelFromRoot)})`
+      : m.ansStatus;
+    const pgTxt = m.pages ? `${m.pages} tr • ` : '';
+    const fileHref = IS_WEB
+      ? (m.isExternalOnWeb ? `${RELEASE_BASE_URL}/${encodeURI(m.cleanName)}` : `../../pdfs/${encodeURI(m.cleanName)}`)
+      : `./${encodeURI(m.cleanName)}`;
+    const extraTag = m.extra ? ` *(Mở rộng)*` : '';
+    return `| **${stepTag}** | [${m.cleanName}](${fileHref})${extraTag} | ${m.langLabel} | ${pgTxt}${m.sizeHuman} | ${ansCell} | ${m.outcomeText} |`;
+  };
 
-  mdLines.push(`## 5. Tài liệu trong ngày & Chuẩn đầu ra từng file (${filesForRoute.length} file)`);
-  if (filesForRoute.length > 0) {
+  if (theoryFiles.length > 0) {
     mdLines.push(
-      `| STT | File học tập | Ngôn ngữ | Dung lượng | Tình trạng đáp án | Học xong file này phải nhớ & làm được gì |`,
-      `| :---: | :--- | :---: | :---: | :--- | :--- |`
+      `### Tài liệu Lý thuyết & Bảng tra đọc theo thứ tự (${theoryFiles.length} file)`,
+      `| Thứ tự | File học tập | Ngôn ngữ | Dung lượng | Tình trạng đáp án | Chuẩn đầu ra |`,
+      `| :---: | :--- | :---: | :---: | :--- | :--- |`,
+      ...theoryFiles.map((m, idx) => formatFileRow(m, `2.${idx + 1}`)),
+      ''
     );
-    for (const m of filesForRoute) {
-      const ansCell = m.solRelFromRoot
-        ? `${m.ansStatus} — [Xem lời giải 4 lớp](../../${encodeURI(m.solRelFromRoot)})`
-        : m.ansStatus;
-      const pgTxt = m.pages ? `${m.pages} tr • ` : '';
-      const fileHref = IS_WEB
-        ? (m.isExternalOnWeb ? `${RELEASE_BASE_URL}/${encodeURI(m.cleanName)}` : `../../pdfs/${encodeURI(m.cleanName)}`)
-        : `./${encodeURI(m.cleanName)}`;
-      const extraTag = m.extra ? ` *(Mở rộng)*` : '';
-      mdLines.push(`| **${m.num}** | [${m.cleanName}](${fileHref})${extraTag} | ${m.langLabel} | ${pgTxt}${m.sizeHuman} | ${ansCell} | ${m.outcomeText} |`);
-    }
-  } else {
-    mdLines.push(`*(Ngày 21 luyện đề trực tuyến trên \`csca.app\`, rà soát lỗi sai cũ và tổng kiểm tra ${VOCAB.length} từ vựng + 50 Mẫu câu ZH.)*`);
+  }
+
+  mdLines.push(
+    `## Bước 3: Bài tập & Luyện đề theo thứ tự tuần tự (${coreDrills.length + extraDrills.length} file)`
+  );
+  if (coreDrills.length > 0) {
+    mdLines.push(
+      `### Phần 3A — Bắt buộc hoàn thành theo đúng thứ tự (${coreDrills.length} file)`,
+      `| Thứ tự | File bài tập / Đề thi | Ngôn ngữ | Dung lượng | Đáp án & Lời giải | Học xong phải làm được |`,
+      `| :---: | :--- | :---: | :---: | :--- | :--- |`,
+      ...coreDrills.map((m, idx) => formatFileRow(m, `3.${idx + 1}`)),
+      ''
+    );
+  }
+  if (extraDrills.length > 0) {
+    mdLines.push(
+      `### Phần 3B — Mở rộng tự luyện sau khi xong 3A (${extraDrills.length} file)`,
+      `| Thứ tự | File mở rộng | Ngôn ngữ | Dung lượng | Đáp án & Lời giải | Chuẩn đầu ra |`,
+      `| :---: | :--- | :---: | :---: | :--- | :--- |`,
+      ...extraDrills.map((m, idx) => formatFileRow(m, `3B.${idx + 1}`)),
+      ''
+    );
+  }
+  if (coreDrills.length === 0 && extraDrills.length === 0 && !(d.externalLinks && d.externalLinks.length)) {
+    mdLines.push(`*(Ngày 01 tập trung nắm vững Từ vựng, Công thức nền và Mẹo Tính tay ở Bước 1–2.)*`, '');
   }
 
   if (d.solutionFiles && d.solutionFiles.length > 0) {
-    mdLines.push('', `### File Đáp án & Hướng dẫn giải dùng trong ngày`);
+    mdLines.push(`### Kho Đáp án & Hướng dẫn giải 4 lớp dùng trong ngày`);
     for (const sf of d.solutionFiles) {
       mdLines.push(`- [Dap_an_va_Loi_giai/${sf}](../../Dap_an_va_Loi_giai/${encodeURI(sf)})`);
     }
-  }
-
-  if (d.checkpointFile) {
-    mdLines.push(
-      '',
-      `## 6. Bài kiểm tra đánh giá Checkpoint (Bắt buộc cuối ngày)`,
-      `> [${CHECKPOINT_LABELS[d.checkpointFile] || d.checkpointFile}](./${encodeURI(d.checkpointFile)})`,
-      `> Hãy bấm giờ 15–22 phút làm độc lập không máy tính trước khi đối chiếu Đáp án ở cuối file.`
-    );
+    mdLines.push('');
   }
 
   if (d.externalLinks && d.externalLinks.length > 0) {
-    mdLines.push('', `## Liên kết luyện tập trực tuyến`);
+    mdLines.push(`### Luyện đề trực tuyến CSCA`);
     for (const ext of d.externalLinks) {
       mdLines.push(`- [${ext.title}](${ext.url}) — *${ext.note}*`);
     }
+    mdLines.push('');
   }
 
-  if (dayVocab.length > 0) {
-    const secNo = d.checkpointFile ? '7' : '6';
+  mdLines.push(`## Bước 4: Checkpoint chốt ngày & Lộ trình thời gian`);
+  if (d.checkpointFile) {
     mdLines.push(
-      '',
-      `## ${secNo}. Từ vựng Toán Tiếng Trung sẽ gặp trong Ngày ${String(d.day).padStart(2, '0')} (${dayVocab.length} từ — Pinyin ẩn mặc định)`,
-      `> Đây là **Bản Từ vựng riêng của Ngày ${String(d.day).padStart(2, '0')}** (trích từ đề & bài tập hôm nay). Xem trọn bộ ${VOCAB.length} từ tại [Bản Tổng Hợp Từ Vựng](../../01_Tu_vung_Toan_CSCA_Tong_hop.md) hoặc gõ kiểm tra trên [Excel](../../00_Tu_vung_Toan_CSCA.xlsx).`,
-      '',
-      `| Chữ Hán (ZH) | Nghĩa Tiếng Việt | Thuật ngữ Tiếng Anh | Pinyin (Bấm để xem) |`,
-      `| :---: | :--- | :--- | :--- |`
+      `> [${CHECKPOINT_LABELS[d.checkpointFile] || d.checkpointFile}](./${encodeURI(d.checkpointFile)})`,
+      `> Hãy bấm giờ 15–22 phút làm độc lập không máy tính (hoặc thi trực tiếp CBT trên \`index.html\`) trước khi đối chiếu đáp án.`,
+      ''
     );
-    for (const v of dayVocab) {
-      const viEsc = String(v.vi || '').replace(/\|/g, '\\|');
-      const enEsc = String(v.en || '').replace(/\|/g, '\\|');
-      mdLines.push(`| **${v.zh}** | ${viEsc} | ${enEsc} | <details><summary>Xem</summary>\`${v.pinyin}\`</details> |`);
-    }
   }
+  mdLines.push(...d.schedule.map((s, idx) => `${idx + 1}. ${s}`), '');
 
   mdLines.push(
     '',
@@ -424,7 +482,7 @@ for (const d of DAYS) {
       });
     }
 
-    const baiHocMd = buildDayMarkdown(d, filteredRecords, route.label);
+    const baiHocMd = buildDayMarkdown(d, filteredRecords, route.label, route.key);
     writeMdAndHtml({
       outDir: dayDir,
       mdName: 'Bai_hoc.md',
@@ -447,6 +505,7 @@ for (const d of DAYS) {
     duration: d.duration,
     topicGroup: d.topicGroup,
     handbookRefs: d.handbookRefs || null,
+    formulas: getFormulasForDay(d.day, d.formulaIds).map((fm) => ({ id: fm.id, fullHtml: fm.fullHtml })),
     handCalcGuideHtml: d.handCalcGuide ? renderMathMarkdown(d.handCalcGuide, { rewriteMdLinks: false }) : '',
     vocabIndices: dayVocabIndices,
     goalText: d.goal,
@@ -589,12 +648,37 @@ writeMdAndHtml({
   backHref: './index.html'
 });
 
-// 7. Build index.html dashboard
+// 7. Build CBT Bank -> tiny metadata index (assets/cbt_data.js) + lazy per-set JS files (assets/cbt/*.js)
+const publicRecords = allRecords.map(({ _srcPath, ...pub }) => pub);
+const cbtBank = buildCbtBank(DAYS, publicRecords);
+const cbtDir = path.join(OUT_ROOT, 'assets', 'cbt');
+fs.mkdirSync(cbtDir, { recursive: true });
+const cbtMeta = {};
+for (const [id, setObj] of Object.entries(cbtBank)) {
+  cbtMeta[id] = {
+    id: setObj.id,
+    mode: setObj.mode,
+    count: (setObj.questions || []).length,
+    timeMin: setObj.timeMin || 45,
+    title: setObj.title
+  };
+  fs.writeFileSync(
+    path.join(cbtDir, `${id}.js`),
+    `window.CSCA_CBT_DATA = window.CSCA_CBT_DATA || {}; window.CSCA_CBT_DATA[${JSON.stringify(id)}] = ${JSON.stringify(setObj)};\n`,
+    'utf8'
+  );
+}
+fs.writeFileSync(
+  path.join(OUT_ROOT, 'assets', 'cbt_data.js'),
+  `window.CSCA_CBT_META = ${JSON.stringify(cbtMeta)};\n`,
+  'utf8'
+);
+
 const dashboardPayload = {
   isWebTarget: IS_WEB,
   releaseBaseUrl: RELEASE_BASE_URL,
   days: dayViewPayload,
-  records: allRecords.map(({ _srcPath, ...pub }) => pub),
+  records: publicRecords,
   vocab: VOCAB,
   patterns: PATTERNS,
   stats: {
@@ -602,7 +686,8 @@ const dashboardPayload = {
     totalMB: (totalBytes / (1024 * 1024)).toFixed(2),
     bilingualCount,
     solCount: solutionFilesOnDisk.length,
-    vocabCount: VOCAB.length
+    vocabCount: VOCAB.length,
+    cbtCount: Object.keys(cbtBank).length
   }
 };
 fs.writeFileSync(path.join(OUT_ROOT, 'index.html'), buildDashboardHtml(dashboardPayload, escapeHtml), 'utf8');

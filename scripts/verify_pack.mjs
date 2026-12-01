@@ -72,6 +72,9 @@ for (const hf of htmlFiles) {
   if (/<td>:?-{1,}:?<\/td>/i.test(html)) {
     fail(`Unparsed markdown table separator row in ${path.relative(OUT_ROOT, hf)}`);
   }
+  if (path.basename(hf) === 'Bai_hoc.html' && (/&lt;summary&gt;|<summary>Xem<\/summary>/i.test(html))) {
+    fail(`Escaped or hidden Pinyin <summary> leaked in ${path.relative(OUT_ROOT, hf)}`);
+  }
 
   const stripped = html
     .replace(/<script[\s\S]*?<\/script>/gi, '')
@@ -107,9 +110,14 @@ if (katexErrFiles === 0) pass(`HTML KaTeX check: ${htmlFiles.length} HTML files,
 if (rawDollarFiles === 0) pass(`HTML raw-$ check: 0 unrendered $...$ math expressions across ${htmlFiles.length} HTML files`);
 if (brokenLinks === 0) pass(`HTML local link audit: ${linkCount}/${linkCount} href/src links valid`);
 
-// 1b. Audit index.html embedded JSON rendered HTML fields (patterns + days + vocab)
+// 1b. Audit index.html embedded JSON rendered HTML fields (patterns + days + formulas + vocab) & SVG icons
 const indexHtml = fs.readFileSync(path.join(OUT_ROOT, 'index.html'), 'utf8');
-const dataMatch = indexHtml.match(/const DATA = (\{[\s\S]*?\});\r?\nlet currentView/);
+if (/🇻🇳|🇨🇳|🇬🇧/.test(indexHtml)) {
+  fail('OS country flag emoji found in index.html; expected inline SVG flags');
+} else {
+  pass('SVG Flag & Icon audit: 0 OS country flag emojis in index.html');
+}
+const dataMatch = indexHtml.match(/const DATA = (\{[\s\S]*?\});\r?\nconst ICO/);
 if (!dataMatch) {
   fail('Could not extract DATA payload from index.html');
 } else {
@@ -135,8 +143,12 @@ if (!dataMatch) {
     checkRenderedHtml(`day#${d.day}.titleHtml`, d.titleHtml);
     checkRenderedHtml(`day#${d.day}.goalHtml`, d.goalHtml);
     checkRenderedHtml(`day#${d.day}.theoryHtml`, d.theoryHtml);
-    checkRenderedHtml(`day#${d.day}.handbookRefsHtml`, d.handbookRefsHtml);
     checkRenderedHtml(`day#${d.day}.handCalcGuideHtml`, d.handCalcGuideHtml);
+    if (!Array.isArray(d.formulas) || d.formulas.length === 0) {
+      fail(`Day #${d.day} missing embedded full KaTeX formulas`);
+    } else {
+      for (const fm of d.formulas) checkRenderedHtml(`day#${d.day}.formula#${fm.id}`, fm.fullHtml);
+    }
     for (const f of d.files || []) checkRenderedHtml(`day#${d.day}.file#${f.num}.outcomeHtml`, f.outcomeHtml);
   }
   if ((dataObj.vocab || []).length !== VOCAB_DATA.length) {
@@ -145,6 +157,52 @@ if (!dataMatch) {
     pass(`index.html DATA.vocab verified: ${VOCAB_DATA.length} terms with per-day mapping`);
   }
   if (dataMathFails === 0) pass(`Dashboard DATA KaTeX audit: 0 unrendered $ or .katex-error across ${(dataObj.days || []).length} days & ${(dataObj.patterns || []).length} patterns`);
+
+  // 1c. Audit assets/cbt_data.js (CSCA_CBT_META) & per-set assets/cbt/*.js
+  const cbtJsPath = path.join(OUT_ROOT, 'assets', 'cbt_data.js');
+  const cbtDirPath = path.join(OUT_ROOT, 'assets', 'cbt');
+  if (!fs.existsSync(cbtJsPath) || !fs.existsSync(cbtDirPath)) {
+    fail('Missing assets/cbt_data.js or assets/cbt/ directory');
+  } else {
+    const metaRaw = fs.readFileSync(cbtJsPath, 'utf8').replace(/^window\.CSCA_CBT_META\s*=\s*/, '').replace(/;\s*$/, '');
+    const metaObj = JSON.parse(metaRaw);
+    const setIds = Object.keys(metaObj);
+    let cbtMathFails = 0;
+    const scanCbt = (ctx, v) => {
+      const plain = String(v || '')
+        .replace(/<pre[\s\S]*?<\/pre>/gi, '')
+        .replace(/<code[\s\S]*?<\/code>/gi, '')
+        .replace(/<[^>]+>/g, ' ');
+      const m = plain.match(/\$[^$\r\n]{1,120}\$/g);
+      if (m && m.some((s) => /[a-zA-Z\\^_=+\-*/{}()[\]<>]/.test(s.slice(1, -1)))) {
+        cbtMathFails++;
+        fail(`Unrendered $...$ in CBT (${ctx})`);
+      }
+      if (String(v || '').includes('katex-error')) {
+        cbtMathFails++;
+        fail(`katex-error in CBT (${ctx})`);
+      }
+    };
+    let totalCbtQ = 0;
+    for (const sid of setIds) {
+      const fPath = path.join(cbtDirPath, `${sid}.js`);
+      if (!fs.existsSync(fPath)) {
+        fail(`Missing lazy CBT file: assets/cbt/${sid}.js`);
+        continue;
+      }
+      const raw = fs.readFileSync(fPath, 'utf8');
+      const eqIdx = raw.indexOf('] = ');
+      if (eqIdx < 0) { fail(`Malformed CBT JS: ${sid}.js`); continue; }
+      const setObj = JSON.parse(raw.slice(eqIdx + 4).replace(/;\s*$/, ''));
+      for (const q of setObj.questions || []) {
+        totalCbtQ++;
+        scanCbt(`${sid}.q${q.seq}`, q.stemHtml);
+        for (const o of q.options || []) scanCbt(`${sid}.q${q.seq}.${o.key}`, o.html);
+        scanCbt(`${sid}.q${q.seq}.exp`, q.explainHtml);
+      }
+    }
+    if (cbtMathFails === 0) pass(`CBT Bank audit passed: ${setIds.length} lazy exam sets (${totalCbtQ} questions), 0 KaTeX errors`);
+  }
 }
 
 // 2. Dual Route hygiene & Solution Coverage

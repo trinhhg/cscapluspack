@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import katex from 'katex';
+import { ICONS } from './icons.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -77,8 +78,14 @@ function extractCodeAndMath(src) {
     return putToken(`<code>${escapeHtml(body)}</code>`);
   });
 
-  // 3. Inline HTML <details>...</details> blocks or standalone tags used in vocab sections
+  // 3. Inline HTML <details>...</details> blocks (keep <summary> tag unescaped)
   text = text.replace(/<details>([\s\S]*?)<\/details>/g, (_, inner) => {
+    const sumMatch = inner.match(/^(\s*<summary>([\s\S]*?)<\/summary>)([\s\S]*)$/i);
+    if (sumMatch) {
+      const sumHtml = `<summary>${renderInlineText(sumMatch[2])}</summary>`;
+      const restHtml = renderInlineText(sumMatch[3]);
+      return putToken(`<details>${sumHtml}${restHtml}</details>`);
+    }
     const renderedInner = renderInlineText(inner);
     return putToken(`<details>${renderedInner}</details>`);
   });
@@ -368,13 +375,13 @@ export function renderStandalonePage({
 <div class="doc-shell">
   <div class="doc-topbar">
     <div class="doc-nav">
-      <a class="doc-btn primary" href="${backHref}">🏠 Về Trang chủ</a>
+      <a class="doc-btn primary" href="${backHref}">${ICONS.home(15)} Về Trang chủ</a>
       <span style="color:var(--text-muted);font-weight:600;">${escapeHtml(breadcrumb)}</span>
     </div>
     <div class="doc-nav">
-      ${mdHref ? `<a class="doc-btn" href="${escapeHtml(mdHref)}" target="_blank">📄 Xem file .md gốc</a>` : ''}
-      <button class="doc-btn" type="button" onclick="window.print()">🖨️ In / Lưu PDF</button>
-      <button class="doc-btn" type="button" id="theme-toggle-btn">🌓 Đổi nền Sáng/Tối</button>
+      ${mdHref ? `<a class="doc-btn" href="${escapeHtml(mdHref)}" target="_blank">${ICONS.filePdf(15)} Xem file .md gốc</a>` : ''}
+      <button class="doc-btn" type="button" onclick="window.print()">${ICONS.printer(15)} In / Lưu PDF</button>
+      <button class="doc-btn" type="button" id="theme-toggle-btn">${ICONS.sunMoon(15)} Đổi nền Sáng/Tối</button>
     </div>
   </div>
   <article class="doc-card">

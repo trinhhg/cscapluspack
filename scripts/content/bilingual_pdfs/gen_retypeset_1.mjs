@@ -1,4 +1,7 @@
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { renderPdfDoc, appendQuickAnswerFromSolution } from '../../lib/build_bilingual_pdfs.mjs';
+import { renderMathMarkdown } from '../../lib/render_html.mjs';
 
 const pdf04 = `
 > **Tiếng Trung chuyên đề Tập hợp — 本文件专攻中文题型（集合与集合运算）**  
@@ -494,7 +497,13 @@ const pdf29 = `
 40. 已知 $z = 2 + i$。计算 $|z| + |\\overline{z}|$：（ ） A. $\\sqrt{5}$ &emsp; B. $2\\sqrt{5}$ &emsp; C. $5$ &emsp; D. $2$
 `;
 
-import { renderMathMarkdown } from '../../lib/render_html.mjs';
+export const RETYPESET_SOURCES = {
+  '04': pdf04,
+  '06': pdf06,
+  '08': pdf08,
+  '25': pdf25,
+  '29': pdf29,
+};
 
 const pdf17BodyHtml = renderMathMarkdown(pdf17Md, { rewriteMdLinks: false }).replace('<p>SVG_BLOCK_HERE</p>', trigSvgsHtml);
 
@@ -507,7 +516,10 @@ const jobs = [
   { outFile: '29_[ZH]_Bai_tap_So_phuc.pdf', badge: 'CHẾ BẢN SẠCH ZH • NGÀY 12', title: '复数练习（40 题）', subtitle: '40 câu Số phức Tiếng Trung (Chuẩn hóa ký hiệu i & công thức)', bodyMd: appendQuickAnswerFromSolution(pdf29, 'Giai_28_29_So_phuc_40_cau.md') },
 ];
 
-for (const job of jobs) {
-  const out = renderPdfDoc(job);
-  console.log('Generated:', out);
+const __selfPath = path.resolve(fileURLToPath(import.meta.url));
+if (process.argv[1] && path.resolve(process.argv[1]) === __selfPath) {
+  for (const job of jobs) {
+    const out = renderPdfDoc(job);
+    console.log('Generated:', out);
+  }
 }
